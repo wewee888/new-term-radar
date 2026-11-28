@@ -4,48 +4,38 @@
 
 | Term | Signals | Name score | Known | Search variants | Examples |
 |---|---|---|---|---|---|
-| **te pk minimax h3** | Hugging Face: new at #41 | — | none | — | Alissonerdx/TE-PK-Minimax-H3 (?, ♥84) |
-| **windows video downloader gui** 🎬 | GitHub breakout nocta1554/windows-video-downloader-gui ★988 (988/day) | — | none | nocta1554 windows video downloader gui | nocta1554/windows-video-downloader-gui: Free open- |
-| **windows modern media player** 🎬 | GitHub breakout leaf7684/windows-modern-media-player ★982 (982/day) | — | none | leaf7684 windows modern media player | leaf7684/windows-modern-media-player: Free open-so |
-| **windows image viewer** 🎬 | GitHub breakout Quill400/windows-image-viewer ★969 (969/day) | — | none | quill400 windows image viewer | Quill400/windows-image-viewer: Fast, free Windows  |
-| **windows explorer blur mica** 🖼 | GitHub breakout riveran0226/windows-explorer-blur-mica ★994 (994/day) | — | none | riveran0226 windows explorer blur mica | riveran0226/windows-explorer-blur-mica: Free Windo |
-| **waifu2x image upscaler windows** 🖼 | GitHub breakout Red2076-arch/waifu2x-image-upscaler-windows ★981 (981/day) | — | none | red2076-arch waifu2x image upscaler windows | Red2076-arch/waifu2x-image-upscaler-windows: Free  |
-| **gitdesk windows** | GitHub breakout flint63-code/gitdesk-windows ★992 (992/day) | — | none | flint63-code gitdesk windows | flint63-code/gitdesk-windows: Free open-source Git |
-| **windows mouse keyboard sharing kvm** | GitHub breakout mist-8659/windows-mouse-keyboard-sharing-kvm ★986 (986/day) | — | none | mist-8659 windows mouse keyboard sharing kvm | mist-8659/windows-mouse-keyboard-sharing-kvm: Free |
-| **windows keyboard manager** | GitHub breakout hollow-445/windows-keyboard-manager ★977 (977/day) | — | none | hollow-445 windows keyboard manager | hollow-445/windows-keyboard-manager: Free open-sou |
-| **windows dwm blur glass customizer** | GitHub breakout Riven-639/windows-dwm-blur-glass-customizer ★970 (970/day) | — | none | riven-639 windows dwm blur glass customizer | Riven-639/windows-dwm-blur-glass-customizer: Free  |
-| **windows hardware monitor** | GitHub breakout Ash793318/windows-hardware-monitor ★969 (969/day) | — | none | ash793318 windows hardware monitor | Ash793318/windows-hardware-monitor: Free open-sour |
+| **qwen3.8 flash next** 🖼 | Hugging Face: new at #40 | — | none | — | unsloth/Qwen3.8-Flash-Next-GGUF (image-text-to-tex |
+| **windows clipboard sync manager** 🖼 | GitHub breakout Codelab781/windows-clipboard-sync-manager ★1725 (1413/day, +767 in a day) | — | none | codelab781 windows clipboard sync manager | Codelab781/windows-clipboard-sync-manager: Free op |
+| **windows mica backdrop customizer** | GitHub breakout Leaf82770/windows-mica-backdrop-customizer ★1772 (1447/day, +809 in a day) | — | none | leaf82770 windows mica backdrop customizer | Leaf82770/windows-mica-backdrop-customizer: Free W |
+| **windows pdf editor** | GitHub breakout quartzdev666/windows-pdf-editor ★1772 (1434/day, +806 in a day) | — | none | quartzdev666 windows pdf editor | quartzdev666/windows-pdf-editor: Free open-source  |
+| **notebook fan control windows** | GitHub breakout Loris-593/notebook-fan-control-windows ★1285 (1042/day, +319 in a day) | — | none | loris-593 notebook fan control windows | Loris-593/notebook-fan-control-windows: Free open- |
 
 🎬 video · 🎙 voice · 🖼 image: what the thing makes, the usual order of what visitors pay for (video > voice > image > text). ⚡ = a post with 1,000+ likes walks through a manual workflow or rides a trend: a one-click tool nobody has built yet. Read the posts before acting on a tag.
 
 ### Topic: AI video
 
-- Candidate **windows video downloader gui**: GitHub breakout nocta1554/windows-video-downloader-gui ★988 (988/day)
-- Candidate **windows modern media player**: GitHub breakout leaf7684/windows-modern-media-player ★982 (982/day)
-- Candidate **windows image viewer**: GitHub breakout Quill400/windows-image-viewer ★969 (969/day)
-- Breakout repo [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) ★988 (988/day): Free open-source Windows video downloader GUI for YouTube an
-- Breakout repo [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) ★982 (982/day): Free open-source Windows media player with VLC playback, vid
-- Breakout repo [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) ★969 (969/day): Fast, free Windows image viewer with photo browsing, editing
+- Breakout repo [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) ★1620 (1332/day): Fast, free Windows image viewer with photo browsing, editing
+- Breakout repo [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) ★1321 (1088/day): Free open-source Windows video downloader GUI for YouTube an
 
 ### ② Single-repo breakouts (created in the last 14 days, by stars a day; 🆕 = first day above the bar)
 
 | Repo | ★ | Per day | Since yesterday | Age (days) | About |
 |---|---|---|---|---|---|
-| [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | 13908 | 3121 | +129 | 4.5 | An attempt at running GTA VI on PC |
-| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 4560 | 1915 | +1894 | 2.4 | VIctory (Xbox Series compatibility layer) tuned for NVIDIA R |
-| [xcl-dev/xcl](https://github.com/xcl-dev/xcl) | 8772 | 1165 | +49 | 7.5 | Xbox Series compatibility layer for Windows - runs console g |
-| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 6920 | 1082 | +264 | 6.4 | Does GTA VI run on PC yet? A live tracker of community recom |
-| [Pixel679-cmyk/windows-titlebar-blur-customizer](https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer) | 1507 | 1025 | +2 | 1.5 | Customize Windows 10 and 11 title bar effects with Aero, Acr |
-| 🆕 [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | 994 | 994 | — | 1.0 | Free Windows 10 & 11 Explorer customization tool for Acrylic |
-| 🆕 [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | 992 | 992 | — | 1.0 | Free open-source Git GUI client for Windows with visual comm |
-| 🆕 [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | 988 | 988 | — | 1.0 | Free open-source Windows video downloader GUI for YouTube an |
-| 🆕 [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | 986 | 986 | — | 1.0 | Free open-source KVM software to share one keyboard and mous |
-| 🆕 [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) | 982 | 982 | — | 1.0 | Free open-source Windows media player with VLC playback, vid |
-| 🆕 [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | 981 | 981 | — | 1.0 | Free AI image upscaler and photo denoiser for Windows powere |
-| 🆕 [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 977 | 977 | — | 1.0 | Free open-source keyboard remapping software for Windows wit |
-| 🆕 [Riven-639/windows-dwm-blur-glass-customizer](https://github.com/Riven-639/windows-dwm-blur-glass-customizer) | 970 | 970 | — | 1.0 | Free Windows 10 & 11 DWM customization tool for Aero, Acryli |
-| 🆕 [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) | 969 | 969 | — | 1.0 | Free open-source Windows hardware monitoring app for CPU, GP |
-| 🆕 [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | 969 | 969 | — | 1.0 | Fast, free Windows image viewer with photo browsing, editing |
+| [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | 14129 | 2849 | +221 | 5.0 | An attempt at running GTA VI on PC |
+| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 6539 | 2268 | +1979 | 2.9 | VIctory (Xbox Series compatibility layer) tuned for NVIDIA R |
+| 🆕 [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | 1772 | 1447 | +809 | 1.2 | Free Windows 11 desktop app to customize Mica, Acrylic, and  |
+| 🆕 [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | 1772 | 1434 | +806 | 1.2 | Free open-source Windows PDF editor to merge, split, rotate, |
+| 🆕 [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | 1725 | 1413 | +767 | 1.2 | Free open-source clipboard manager for Windows with cross-de |
+| [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | 1664 | 1352 | +687 | 1.2 | Free open-source keyboard remapping software for Windows wit |
+| [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | 1620 | 1332 | +651 | 1.2 | Fast, free Windows image viewer with photo browsing, editing |
+| [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | 1559 | 1272 | +565 | 1.2 | Free Windows 10 & 11 Explorer customization tool for Acrylic |
+| [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | 1550 | 1268 | +564 | 1.2 | Free open-source KVM software to share one keyboard and mous |
+| [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | 1421 | 1154 | +429 | 1.2 | Free open-source Git GUI client for Windows with visual comm |
+| [xcl-dev/xcl](https://github.com/xcl-dev/xcl) | 8799 | 1096 | +27 | 8.0 | Xbox Series compatibility layer for Windows - runs console g |
+| [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | 1321 | 1088 | +333 | 1.2 | Free open-source Windows video downloader GUI for YouTube an |
+| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | 7239 | 1050 | +319 | 6.9 | Does GTA VI run on PC yet? A live tracker of community recom |
+| 🆕 [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | 1285 | 1042 | +319 | 1.2 | Free open-source Windows laptop fan control software with cu |
+| [Riven-639/windows-dwm-blur-glass-customizer](https://github.com/Riven-639/windows-dwm-blur-glass-customizer) | 1240 | 1010 | +270 | 1.2 | Free Windows 10 & 11 DWM customization tool for Aero, Acryli |
 
 ### ⑤ Review (terms reported 14 days ago: did they rise in Google Trends?)
 

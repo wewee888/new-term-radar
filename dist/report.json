@@ -1,228 +1,102 @@
 {
  "leads": [
   {
-   "term": "te pk minimax h3",
+   "term": "qwen3.8 flash next",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #41"
+    "Hugging Face: new at #40"
    ],
    "examples": [
-    "Alissonerdx/TE-PK-Minimax-H3 (?, ♥84)"
+    "unsloth/Qwen3.8-Flash-Next-GGUF (image-text-to-text, ♥1998)"
    ],
    "variants": [],
    "posts": [],
    "known": "",
-   "format": "text",
+   "format": "image",
    "one_click": null
   },
   {
-   "term": "windows video downloader gui",
+   "term": "windows clipboard sync manager",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout nocta1554/windows-video-downloader-gui ★988 (988/day)"
+    "GitHub breakout Codelab781/windows-clipboard-sync-manager ★1725 (1413/day, +767 in a day)"
    ],
    "examples": [
-    "nocta1554/windows-video-downloader-gui: Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp."
+    "Codelab781/windows-clipboard-sync-manager: Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing"
    ],
    "variants": [
-    "windows video downloader gui",
-    "nocta1554 windows video downloader gui"
+    "windows clipboard sync manager",
+    "codelab781 windows clipboard sync manager"
    ],
    "posts": [],
-   "repo": "nocta1554/windows-video-downloader-gui",
-   "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "windows modern media player",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout leaf7684/windows-modern-media-player ★982 (982/day)"
-   ],
-   "examples": [
-    "leaf7684/windows-modern-media-player: Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture."
-   ],
-   "variants": [
-    "windows modern media player",
-    "leaf7684 windows modern media player"
-   ],
-   "posts": [],
-   "repo": "leaf7684/windows-modern-media-player",
-   "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "windows image viewer",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout Quill400/windows-image-viewer ★969 (969/day)"
-   ],
-   "examples": [
-    "Quill400/windows-image-viewer: Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback."
-   ],
-   "variants": [
-    "windows image viewer",
-    "quill400 windows image viewer"
-   ],
-   "posts": [],
-   "repo": "Quill400/windows-image-viewer",
-   "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "windows explorer blur mica",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout riveran0226/windows-explorer-blur-mica ★994 (994/day)"
-   ],
-   "examples": [
-    "riveran0226/windows-explorer-blur-mica: Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects."
-   ],
-   "variants": [
-    "windows explorer blur mica",
-    "riveran0226 windows explorer blur mica"
-   ],
-   "posts": [],
-   "repo": "riveran0226/windows-explorer-blur-mica",
+   "repo": "Codelab781/windows-clipboard-sync-manager",
    "known": "",
    "format": "image",
    "one_click": null
   },
   {
-   "term": "waifu2x image upscaler windows",
+   "term": "windows mica backdrop customizer",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout Red2076-arch/waifu2x-image-upscaler-windows ★981 (981/day)"
+    "GitHub breakout Leaf82770/windows-mica-backdrop-customizer ★1772 (1447/day, +809 in a day)"
    ],
    "examples": [
-    "Red2076-arch/waifu2x-image-upscaler-windows: Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks."
+    "Leaf82770/windows-mica-backdrop-customizer: Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
    ],
    "variants": [
-    "waifu2x image upscaler windows",
-    "red2076-arch waifu2x image upscaler windows"
+    "windows mica backdrop customizer",
+    "leaf82770 windows mica backdrop customizer"
    ],
    "posts": [],
-   "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
-   "known": "",
-   "format": "image",
-   "one_click": null
-  },
-  {
-   "term": "gitdesk windows",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout flint63-code/gitdesk-windows ★992 (992/day)"
-   ],
-   "examples": [
-    "flint63-code/gitdesk-windows: Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more."
-   ],
-   "variants": [
-    "gitdesk windows",
-    "flint63-code gitdesk windows"
-   ],
-   "posts": [],
-   "repo": "flint63-code/gitdesk-windows",
+   "repo": "Leaf82770/windows-mica-backdrop-customizer",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "windows mouse keyboard sharing kvm",
+   "term": "windows pdf editor",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout mist-8659/windows-mouse-keyboard-sharing-kvm ★986 (986/day)"
+    "GitHub breakout quartzdev666/windows-pdf-editor ★1772 (1434/day, +806 in a day)"
    ],
    "examples": [
-    "mist-8659/windows-mouse-keyboard-sharing-kvm: Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers."
+    "quartzdev666/windows-pdf-editor: Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interfac"
    ],
    "variants": [
-    "windows mouse keyboard sharing kvm",
-    "mist-8659 windows mouse keyboard sharing kvm"
+    "windows pdf editor",
+    "quartzdev666 windows pdf editor"
    ],
    "posts": [],
-   "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+   "repo": "quartzdev666/windows-pdf-editor",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "windows keyboard manager",
+   "term": "notebook fan control windows",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout hollow-445/windows-keyboard-manager ★977 (977/day)"
+    "GitHub breakout Loris-593/notebook-fan-control-windows ★1285 (1042/day, +319 in a day)"
    ],
    "examples": [
-    "hollow-445/windows-keyboard-manager: Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold act"
+    "Loris-593/notebook-fan-control-windows: Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management."
    ],
    "variants": [
-    "windows keyboard manager",
-    "hollow-445 windows keyboard manager"
+    "notebook fan control windows",
+    "loris-593 notebook fan control windows"
    ],
    "posts": [],
-   "repo": "hollow-445/windows-keyboard-manager",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "windows dwm blur glass customizer",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout Riven-639/windows-dwm-blur-glass-customizer ★970 (970/day)"
-   ],
-   "examples": [
-    "Riven-639/windows-dwm-blur-glass-customizer: Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects."
-   ],
-   "variants": [
-    "windows dwm blur glass customizer",
-    "riven-639 windows dwm blur glass customizer"
-   ],
-   "posts": [],
-   "repo": "Riven-639/windows-dwm-blur-glass-customizer",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "windows hardware monitor",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout Ash793318/windows-hardware-monitor ★969 (969/day)"
-   ],
-   "examples": [
-    "Ash793318/windows-hardware-monitor: Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance."
-   ],
-   "variants": [
-    "windows hardware monitor",
-    "ash793318 windows hardware monitor"
-   ],
-   "posts": [],
-   "repo": "Ash793318/windows-hardware-monitor",
+   "repo": "Loris-593/notebook-fan-control-windows",
    "known": "",
    "format": "text",
    "one_click": null
@@ -235,14 +109,14 @@
   "first_run": false,
   "terms": [
    {
-    "term": "te pk minimax h3",
-    "rank": 41,
+    "term": "qwen3.8 flash next",
+    "rank": 40,
     "copies": 1,
     "examples": [
-     "Alissonerdx/TE-PK-Minimax-H3 (?, ♥84)"
+     "unsloth/Qwen3.8-Flash-Next-GGUF (image-text-to-text, ♥1998)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #41"
+    "note": "Hugging Face: new at #40"
    }
   ],
   "models": 100,
@@ -256,10 +130,10 @@
     "repo": "Marvisak/VIctory",
     "owner": "Marvisak",
     "name": "VIctory",
-    "stars": 13908,
-    "velocity": 3121,
-    "delta": 129,
-    "age_days": 4.5,
+    "stars": 14129,
+    "velocity": 2849,
+    "delta": 221,
+    "age_days": 5.0,
     "description": "An attempt at running GTA VI on PC",
     "new": false
    },
@@ -267,326 +141,224 @@
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "owner": "trustno1-coder",
     "name": "VIctory-NVIDIA",
-    "stars": 4560,
-    "velocity": 1915,
-    "delta": 1894,
-    "age_days": 2.4,
+    "stars": 6539,
+    "velocity": 2268,
+    "delta": 1979,
+    "age_days": 2.9,
     "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps o",
     "new": false
    },
    {
-    "repo": "xcl-dev/xcl",
-    "owner": "xcl-dev",
-    "name": "xcl",
-    "stars": 8772,
-    "velocity": 1165,
-    "delta": 49,
-    "age_days": 7.5,
-    "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
-    "new": false
-   },
-   {
-    "repo": "4lwayz/portwatch-vi",
-    "owner": "4lwayz",
-    "name": "portwatch-vi",
-    "stars": 6920,
-    "velocity": 1082,
-    "delta": 264,
-    "age_days": 6.4,
-    "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-    "new": false
-   },
-   {
-    "repo": "Pixel679-cmyk/windows-titlebar-blur-customizer",
-    "owner": "Pixel679-cmyk",
-    "name": "windows-titlebar-blur-customizer",
-    "stars": 1507,
-    "velocity": 1025,
-    "delta": 2,
-    "age_days": 1.5,
-    "description": "Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advanced DWM blur effects.",
-    "new": false
-   },
-   {
-    "repo": "riveran0226/windows-explorer-blur-mica",
-    "owner": "riveran0226",
-    "name": "windows-explorer-blur-mica",
-    "stars": 994,
-    "velocity": 994,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+    "repo": "Leaf82770/windows-mica-backdrop-customizer",
+    "owner": "Leaf82770",
+    "name": "windows-mica-backdrop-customizer",
+    "stars": 1772,
+    "velocity": 1447,
+    "delta": 809,
+    "age_days": 1.2,
+    "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
     "new": true,
     "variants": [
-     "windows explorer blur mica",
-     "riveran0226 windows explorer blur mica"
+     "windows mica backdrop customizer",
+     "leaf82770 windows mica backdrop customizer"
     ]
    },
    {
-    "repo": "flint63-code/gitdesk-windows",
-    "owner": "flint63-code",
-    "name": "gitdesk-windows",
-    "stars": 992,
-    "velocity": 992,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+    "repo": "quartzdev666/windows-pdf-editor",
+    "owner": "quartzdev666",
+    "name": "windows-pdf-editor",
+    "stars": 1772,
+    "velocity": 1434,
+    "delta": 806,
+    "age_days": 1.2,
+    "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interfac",
     "new": true,
     "variants": [
-     "gitdesk windows",
-     "flint63-code gitdesk windows"
+     "windows pdf editor",
+     "quartzdev666 windows pdf editor"
     ]
    },
    {
-    "repo": "nocta1554/windows-video-downloader-gui",
-    "owner": "nocta1554",
-    "name": "windows-video-downloader-gui",
-    "stars": 988,
-    "velocity": 988,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+    "repo": "Codelab781/windows-clipboard-sync-manager",
+    "owner": "Codelab781",
+    "name": "windows-clipboard-sync-manager",
+    "stars": 1725,
+    "velocity": 1413,
+    "delta": 767,
+    "age_days": 1.2,
+    "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing",
     "new": true,
     "variants": [
-     "windows video downloader gui",
-     "nocta1554 windows video downloader gui"
-    ]
-   },
-   {
-    "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-    "owner": "mist-8659",
-    "name": "windows-mouse-keyboard-sharing-kvm",
-    "stars": 986,
-    "velocity": 986,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
-    "new": true,
-    "variants": [
-     "windows mouse keyboard sharing kvm",
-     "mist-8659 windows mouse keyboard sharing kvm"
-    ]
-   },
-   {
-    "repo": "leaf7684/windows-modern-media-player",
-    "owner": "leaf7684",
-    "name": "windows-modern-media-player",
-    "stars": 982,
-    "velocity": 982,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
-    "new": true,
-    "variants": [
-     "windows modern media player",
-     "leaf7684 windows modern media player"
-    ]
-   },
-   {
-    "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
-    "owner": "Red2076-arch",
-    "name": "waifu2x-image-upscaler-windows",
-    "stars": 981,
-    "velocity": 981,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-    "new": true,
-    "variants": [
-     "waifu2x image upscaler windows",
-     "red2076-arch waifu2x image upscaler windows"
+     "windows clipboard sync manager",
+     "codelab781 windows clipboard sync manager"
     ]
    },
    {
     "repo": "hollow-445/windows-keyboard-manager",
     "owner": "hollow-445",
     "name": "windows-keyboard-manager",
-    "stars": 977,
-    "velocity": 977,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 1664,
+    "velocity": 1352,
+    "delta": 687,
+    "age_days": 1.2,
     "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold act",
+    "new": false
+   },
+   {
+    "repo": "Quill400/windows-image-viewer",
+    "owner": "Quill400",
+    "name": "windows-image-viewer",
+    "stars": 1620,
+    "velocity": 1332,
+    "delta": 651,
+    "age_days": 1.2,
+    "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+    "new": false
+   },
+   {
+    "repo": "riveran0226/windows-explorer-blur-mica",
+    "owner": "riveran0226",
+    "name": "windows-explorer-blur-mica",
+    "stars": 1559,
+    "velocity": 1272,
+    "delta": 565,
+    "age_days": 1.2,
+    "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+    "new": false
+   },
+   {
+    "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+    "owner": "mist-8659",
+    "name": "windows-mouse-keyboard-sharing-kvm",
+    "stars": 1550,
+    "velocity": 1268,
+    "delta": 564,
+    "age_days": 1.2,
+    "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+    "new": false
+   },
+   {
+    "repo": "flint63-code/gitdesk-windows",
+    "owner": "flint63-code",
+    "name": "gitdesk-windows",
+    "stars": 1421,
+    "velocity": 1154,
+    "delta": 429,
+    "age_days": 1.2,
+    "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+    "new": false
+   },
+   {
+    "repo": "xcl-dev/xcl",
+    "owner": "xcl-dev",
+    "name": "xcl",
+    "stars": 8799,
+    "velocity": 1096,
+    "delta": 27,
+    "age_days": 8.0,
+    "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
+    "new": false
+   },
+   {
+    "repo": "nocta1554/windows-video-downloader-gui",
+    "owner": "nocta1554",
+    "name": "windows-video-downloader-gui",
+    "stars": 1321,
+    "velocity": 1088,
+    "delta": 333,
+    "age_days": 1.2,
+    "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+    "new": false
+   },
+   {
+    "repo": "4lwayz/portwatch-vi",
+    "owner": "4lwayz",
+    "name": "portwatch-vi",
+    "stars": 7239,
+    "velocity": 1050,
+    "delta": 319,
+    "age_days": 6.9,
+    "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "new": false
+   },
+   {
+    "repo": "Loris-593/notebook-fan-control-windows",
+    "owner": "Loris-593",
+    "name": "notebook-fan-control-windows",
+    "stars": 1285,
+    "velocity": 1042,
+    "delta": 319,
+    "age_days": 1.2,
+    "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
     "new": true,
     "variants": [
-     "windows keyboard manager",
-     "hollow-445 windows keyboard manager"
+     "notebook fan control windows",
+     "loris-593 notebook fan control windows"
     ]
    },
    {
     "repo": "Riven-639/windows-dwm-blur-glass-customizer",
     "owner": "Riven-639",
     "name": "windows-dwm-blur-glass-customizer",
-    "stars": 970,
-    "velocity": 970,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 1240,
+    "velocity": 1010,
+    "delta": 270,
+    "age_days": 1.2,
     "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
-    "new": true,
-    "variants": [
-     "windows dwm blur glass customizer",
-     "riven-639 windows dwm blur glass customizer"
-    ]
-   },
-   {
-    "repo": "Ash793318/windows-hardware-monitor",
-    "owner": "Ash793318",
-    "name": "windows-hardware-monitor",
-    "stars": 969,
-    "velocity": 969,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
-    "new": true,
-    "variants": [
-     "windows hardware monitor",
-     "ash793318 windows hardware monitor"
-    ]
-   },
-   {
-    "repo": "Quill400/windows-image-viewer",
-    "owner": "Quill400",
-    "name": "windows-image-viewer",
-    "stars": 969,
-    "velocity": 969,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
-    "new": true,
-    "variants": [
-     "windows image viewer",
-     "quill400 windows image viewer"
-    ]
+    "new": false
    }
   ],
   "terms": [
    {
-    "term": "windows explorer blur mica",
+    "term": "windows mica backdrop customizer",
     "recent": 1,
     "variants": [
-     "windows explorer blur mica",
-     "riveran0226 windows explorer blur mica"
+     "windows mica backdrop customizer",
+     "leaf82770 windows mica backdrop customizer"
     ],
-    "repo": "riveran0226/windows-explorer-blur-mica",
-    "note": "GitHub breakout riveran0226/windows-explorer-blur-mica ★994 (994/day)",
+    "repo": "Leaf82770/windows-mica-backdrop-customizer",
+    "note": "GitHub breakout Leaf82770/windows-mica-backdrop-customizer ★1772 (1447/day, +809 in a day)",
     "examples": [
-     "riveran0226/windows-explorer-blur-mica: Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects."
+     "Leaf82770/windows-mica-backdrop-customizer: Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
     ]
    },
    {
-    "term": "gitdesk windows",
+    "term": "windows pdf editor",
     "recent": 1,
     "variants": [
-     "gitdesk windows",
-     "flint63-code gitdesk windows"
+     "windows pdf editor",
+     "quartzdev666 windows pdf editor"
     ],
-    "repo": "flint63-code/gitdesk-windows",
-    "note": "GitHub breakout flint63-code/gitdesk-windows ★992 (992/day)",
+    "repo": "quartzdev666/windows-pdf-editor",
+    "note": "GitHub breakout quartzdev666/windows-pdf-editor ★1772 (1434/day, +806 in a day)",
     "examples": [
-     "flint63-code/gitdesk-windows: Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more."
+     "quartzdev666/windows-pdf-editor: Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interfac"
     ]
    },
    {
-    "term": "windows video downloader gui",
+    "term": "windows clipboard sync manager",
     "recent": 1,
     "variants": [
-     "windows video downloader gui",
-     "nocta1554 windows video downloader gui"
+     "windows clipboard sync manager",
+     "codelab781 windows clipboard sync manager"
     ],
-    "repo": "nocta1554/windows-video-downloader-gui",
-    "note": "GitHub breakout nocta1554/windows-video-downloader-gui ★988 (988/day)",
+    "repo": "Codelab781/windows-clipboard-sync-manager",
+    "note": "GitHub breakout Codelab781/windows-clipboard-sync-manager ★1725 (1413/day, +767 in a day)",
     "examples": [
-     "nocta1554/windows-video-downloader-gui: Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp."
+     "Codelab781/windows-clipboard-sync-manager: Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing"
     ]
    },
    {
-    "term": "windows mouse keyboard sharing kvm",
+    "term": "notebook fan control windows",
     "recent": 1,
     "variants": [
-     "windows mouse keyboard sharing kvm",
-     "mist-8659 windows mouse keyboard sharing kvm"
+     "notebook fan control windows",
+     "loris-593 notebook fan control windows"
     ],
-    "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-    "note": "GitHub breakout mist-8659/windows-mouse-keyboard-sharing-kvm ★986 (986/day)",
+    "repo": "Loris-593/notebook-fan-control-windows",
+    "note": "GitHub breakout Loris-593/notebook-fan-control-windows ★1285 (1042/day, +319 in a day)",
     "examples": [
-     "mist-8659/windows-mouse-keyboard-sharing-kvm: Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers."
-    ]
-   },
-   {
-    "term": "windows modern media player",
-    "recent": 1,
-    "variants": [
-     "windows modern media player",
-     "leaf7684 windows modern media player"
-    ],
-    "repo": "leaf7684/windows-modern-media-player",
-    "note": "GitHub breakout leaf7684/windows-modern-media-player ★982 (982/day)",
-    "examples": [
-     "leaf7684/windows-modern-media-player: Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture."
-    ]
-   },
-   {
-    "term": "waifu2x image upscaler windows",
-    "recent": 1,
-    "variants": [
-     "waifu2x image upscaler windows",
-     "red2076-arch waifu2x image upscaler windows"
-    ],
-    "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
-    "note": "GitHub breakout Red2076-arch/waifu2x-image-upscaler-windows ★981 (981/day)",
-    "examples": [
-     "Red2076-arch/waifu2x-image-upscaler-windows: Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks."
-    ]
-   },
-   {
-    "term": "windows keyboard manager",
-    "recent": 1,
-    "variants": [
-     "windows keyboard manager",
-     "hollow-445 windows keyboard manager"
-    ],
-    "repo": "hollow-445/windows-keyboard-manager",
-    "note": "GitHub breakout hollow-445/windows-keyboard-manager ★977 (977/day)",
-    "examples": [
-     "hollow-445/windows-keyboard-manager: Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold act"
-    ]
-   },
-   {
-    "term": "windows dwm blur glass customizer",
-    "recent": 1,
-    "variants": [
-     "windows dwm blur glass customizer",
-     "riven-639 windows dwm blur glass customizer"
-    ],
-    "repo": "Riven-639/windows-dwm-blur-glass-customizer",
-    "note": "GitHub breakout Riven-639/windows-dwm-blur-glass-customizer ★970 (970/day)",
-    "examples": [
-     "Riven-639/windows-dwm-blur-glass-customizer: Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects."
-    ]
-   },
-   {
-    "term": "windows hardware monitor",
-    "recent": 1,
-    "variants": [
-     "windows hardware monitor",
-     "ash793318 windows hardware monitor"
-    ],
-    "repo": "Ash793318/windows-hardware-monitor",
-    "note": "GitHub breakout Ash793318/windows-hardware-monitor ★969 (969/day)",
-    "examples": [
-     "Ash793318/windows-hardware-monitor: Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance."
-    ]
-   },
-   {
-    "term": "windows image viewer",
-    "recent": 1,
-    "variants": [
-     "windows image viewer",
-     "quill400 windows image viewer"
-    ],
-    "repo": "Quill400/windows-image-viewer",
-    "note": "GitHub breakout Quill400/windows-image-viewer ★969 (969/day)",
-    "examples": [
-     "Quill400/windows-image-viewer: Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback."
+     "Loris-593/notebook-fan-control-windows: Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management."
     ]
    }
   ],
@@ -615,7 +387,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 227,
+  "pending": 232,
   "window_days": 60
  },
  "keywords": {
