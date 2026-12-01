@@ -1,15 +1,67 @@
 {
  "leads": [
   {
-   "term": "xing4.1 nvfp4",
+   "term": "duplex v0",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #27"
+    "Hugging Face: new at #37"
    ],
    "examples": [
-    "XingChen-AGI/Xing4.1-Preview-NVFP4 (text-generation, ♥231)"
+    "RightNowAI/duplex-v0 (audio-to-audio, ♥83)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "granite docling v2",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #19"
+   ],
+   "examples": [
+    "ibm-granite/granite-docling-v2-2b (image-text-to-text, ♥127)",
+    "ibm-granite/granite-docling-v2-playground (gradio, ♥45)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "granite docling v2 500m",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #35"
+   ],
+   "examples": [
+    "ibm-granite/granite-docling-v2-500m (image-text-to-text, ♥87)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "mistral multimodal embed",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #21"
+   ],
+   "examples": [
+    "mistralai/Mistral-Multimodal-Embed-1B (feature-extraction, ♥106)"
    ],
    "variants": [],
    "posts": [],
@@ -18,65 +70,78 @@
    "one_click": null
   },
   {
-   "term": "pro tools audio x64",
+   "term": "inkling 2 mini tweet v5",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout oatraven/pro-tools-audio-x64 ★788 (788/day)"
+    "Hugging Face: new at #29"
    ],
    "examples": [
-    "oatraven/pro-tools-audio-x64: Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6)."
+    "poseljacob/Inkling-2-Mini-tweet-v5 (?, ♥74)"
    ],
-   "variants": [
-    "pro tools audio x64",
-    "oatraven pro tools audio x64"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "oatraven/pro-tools-audio-x64",
-   "known": "",
-   "format": "voice",
-   "one_click": null
-  },
-  {
-   "term": "f ck data brokers",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout gary23w/f-ck_data_brokers ★2628 (719/day, +789 in a day)"
-   ],
-   "examples": [
-    "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo"
-   ],
-   "variants": [
-    "f ck data brokers",
-    "gary23w f ck data brokers",
-    "garrett f ck data brokers"
-   ],
-   "posts": [],
-   "repo": "gary23w/f-ck_data_brokers",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "roblox executor x64",
+   "term": "papers",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face Spaces: new at #48"
+   ],
+   "examples": [
+    "Neurips-2026-MLIntern-Repro/papers (static, ♥19)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "foxhound",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout AttilaHuff/roblox-executor-x64 ★774 (774/day)"
+    "GitHub breakout readmet3xt-lab/foxhound ★1863 (437/day, +1411 in a day)"
    ],
    "examples": [
-    "AttilaHuff/roblox-executor-x64: Roblox — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.6.2)."
+    "readmet3xt-lab/foxhound: Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on t"
    ],
    "variants": [
-    "roblox executor x64",
-    "attilahuff roblox executor x64"
+    "foxhound",
+    "readmet3xt-lab foxhound"
    ],
    "posts": [],
-   "repo": "AttilaHuff/roblox-executor-x64",
+   "repo": "readmet3xt-lab/foxhound",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "ebti",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout Wangdev0/ebti ★768 (768/day)"
+   ],
+   "examples": [
+    "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, "
+   ],
+   "variants": [
+    "ebti",
+    "wangdev0 ebti",
+    "ebti ebti"
+   ],
+   "posts": [],
+   "repo": "Wangdev0/ebti",
    "known": "",
    "format": "text",
    "one_click": null
@@ -87,80 +152,39 @@
     "breakout"
    ],
    "signals": [
-    "GitHub breakout syscall879/nsp-box-emulator-x64 ★764 (764/day)"
+    "GitHub breakout stonemillkeystone33/nsp-box-emulator-x64 ★686 (686/day)"
    ],
    "examples": [
-    "syscall879/nsp-box-emulator-x64: NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1)."
+    "stonemillkeystone33/nsp-box-emulator-x64: NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator"
    ],
    "variants": [
     "nsp box emulator x64",
-    "syscall879 nsp box emulator x64"
+    "stonemillkeystone33 nsp box emulator x64"
    ],
    "posts": [],
-   "repo": "syscall879/nsp-box-emulator-x64",
+   "repo": "stonemillkeystone33/nsp-box-emulator-x64",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "gemma 3 local ai win64",
+   "term": "kstuff ng",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout chunkbuffer/gemma-3-local-ai-win64 ★747 (747/day)"
+    "GitHub breakout EchoStretch/kstuff-ng ★708 (659/day)"
    ],
    "examples": [
-    "chunkbuffer/gemma-3-local-ai-win64: Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3."
+    "EchoStretch/kstuff-ng: "
    ],
    "variants": [
-    "gemma 3 local ai win64",
-    "chunkbuffer gemma 3 local ai win64"
+    "kstuff ng",
+    "echostretch kstuff ng",
+    "echo kstuff ng"
    ],
    "posts": [],
-   "repo": "chunkbuffer/gemma-3-local-ai-win64",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "solana bot cli",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout egretprairie62787/solana-bot-cli ★711 (711/day)"
-   ],
-   "examples": [
-    "egretprairie62787/solana-bot-cli: Solana — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.4."
-   ],
-   "variants": [
-    "solana bot cli",
-    "egretprairie62787 solana bot cli"
-   ],
-   "posts": [],
-   "repo": "egretprairie62787/solana-bot-cli",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "uniswap v4 mev bot",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout douglas3554/uniswap-v4-mev-bot ★698 (698/day)"
-   ],
-   "examples": [
-    "douglas3554/uniswap-v4-mev-bot: Uniswap V4 MEV Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Window"
-   ],
-   "variants": [
-    "uniswap v4 mev bot",
-    "douglas3554 uniswap v4 mev bot"
-   ],
-   "posts": [],
-   "repo": "douglas3554/uniswap-v4-mev-bot",
+   "repo": "EchoStretch/kstuff-ng",
    "known": "",
    "format": "text",
    "one_click": null
@@ -173,14 +197,65 @@
   "first_run": false,
   "terms": [
    {
-    "term": "xing4.1 nvfp4",
-    "rank": 27,
+    "term": "granite docling v2",
+    "rank": 19,
     "copies": 1,
     "examples": [
-     "XingChen-AGI/Xing4.1-Preview-NVFP4 (text-generation, ♥231)"
+     "ibm-granite/granite-docling-v2-2b (image-text-to-text, ♥127)",
+     "ibm-granite/granite-docling-v2-playground (gradio, ♥45)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #27"
+    "note": "Hugging Face: new at #19"
+   },
+   {
+    "term": "mistral multimodal embed",
+    "rank": 21,
+    "copies": 1,
+    "examples": [
+     "mistralai/Mistral-Multimodal-Embed-1B (feature-extraction, ♥106)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #21"
+   },
+   {
+    "term": "inkling 2 mini tweet v5",
+    "rank": 29,
+    "copies": 1,
+    "examples": [
+     "poseljacob/Inkling-2-Mini-tweet-v5 (?, ♥74)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #29"
+   },
+   {
+    "term": "granite docling v2 500m",
+    "rank": 35,
+    "copies": 1,
+    "examples": [
+     "ibm-granite/granite-docling-v2-500m (image-text-to-text, ♥87)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #35"
+   },
+   {
+    "term": "duplex v0",
+    "rank": 37,
+    "copies": 1,
+    "examples": [
+     "RightNowAI/duplex-v0 (audio-to-audio, ♥83)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #37"
+   },
+   {
+    "term": "papers",
+    "rank": 48,
+    "copies": 1,
+    "examples": [
+     "Neurips-2026-MLIntern-Repro/papers (static, ♥19)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #48"
    }
   ],
   "models": 100,
@@ -194,10 +269,10 @@
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "owner": "trustno1-coder",
     "name": "VIctory-NVIDIA",
-    "stars": 10014,
-    "velocity": 2268,
-    "delta": 907,
-    "age_days": 4.4,
+    "stars": 10992,
+    "velocity": 2127,
+    "delta": 978,
+    "age_days": 5.2,
     "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps o",
     "new": false
    },
@@ -205,21 +280,36 @@
     "repo": "Marvisak/VIctory",
     "owner": "Marvisak",
     "name": "VIctory",
-    "stars": 14491,
-    "velocity": 2233,
-    "delta": 126,
-    "age_days": 6.5,
+    "stars": 14624,
+    "velocity": 2019,
+    "delta": 133,
+    "age_days": 7.2,
     "description": "An attempt at running GTA VI on PC",
     "new": false
+   },
+   {
+    "repo": "readmet3xt-lab/foxhound",
+    "owner": "readmet3xt-lab",
+    "name": "foxhound",
+    "stars": 1863,
+    "velocity": 437,
+    "delta": 1411,
+    "age_days": 4.3,
+    "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on t",
+    "new": true,
+    "variants": [
+     "foxhound",
+     "readmet3xt-lab foxhound"
+    ]
    },
    {
     "repo": "xcl-dev/xcl",
     "owner": "xcl-dev",
     "name": "xcl",
-    "stars": 8896,
-    "velocity": 930,
-    "delta": 32,
-    "age_days": 9.6,
+    "stars": 8938,
+    "velocity": 866,
+    "delta": 42,
+    "age_days": 10.3,
     "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
     "new": false
    },
@@ -227,203 +317,164 @@
     "repo": "4lwayz/portwatch-vi",
     "owner": "4lwayz",
     "name": "portwatch-vi",
-    "stars": 7776,
-    "velocity": 923,
-    "delta": 156,
-    "age_days": 8.4,
+    "stars": 7952,
+    "velocity": 866,
+    "delta": 176,
+    "age_days": 9.2,
     "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-    "new": false
-   },
-   {
-    "repo": "erkamyaman/rust-anything",
-    "owner": "erkamyaman",
-    "name": "rust-anything",
-    "stars": 11764,
-    "velocity": 847,
-    "delta": 241,
-    "age_days": 13.9,
-    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript,",
     "new": false
    },
    {
     "repo": "Reukix/Reloc",
     "owner": "Reukix",
     "name": "Reloc",
-    "stars": 3752,
-    "velocity": 803,
-    "delta": 536,
-    "age_days": 4.7,
+    "stars": 4204,
+    "velocity": 775,
+    "delta": 452,
+    "age_days": 5.4,
     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
     "new": false
+   },
+   {
+    "repo": "Wangdev0/ebti",
+    "owner": "Wangdev0",
+    "name": "ebti",
+    "stars": 768,
+    "velocity": 768,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, ",
+    "new": true,
+    "variants": [
+     "ebti",
+     "wangdev0 ebti",
+     "ebti ebti"
+    ]
    },
    {
     "repo": "gary23w/f-ck_data_brokers",
     "owner": "gary23w",
     "name": "f-ck_data_brokers",
-    "stars": 2628,
-    "velocity": 719,
-    "delta": 789,
-    "age_days": 3.7,
+    "stars": 3352,
+    "velocity": 761,
+    "delta": 724,
+    "age_days": 4.4,
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
-    "new": true,
-    "variants": [
-     "f ck data brokers",
-     "gary23w f ck data brokers",
-     "garrett f ck data brokers"
-    ]
+    "new": false
    },
    {
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 3904,
-    "velocity": 788,
-    "delta": 421,
-    "age_days": 5.0,
+    "stars": 4195,
+    "velocity": 735,
+    "delta": 291,
+    "age_days": 5.7,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
     "new": false
+   },
+   {
+    "repo": "alesha-pro/llm.asm",
+    "owner": "alesha-pro",
+    "name": "llm.asm",
+    "stars": 4265,
+    "velocity": 730,
+    "delta": 382,
+    "age_days": 5.8,
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+    "new": false
+   },
+   {
+    "repo": "stonemillkeystone33/nsp-box-emulator-x64",
+    "owner": "stonemillkeystone33",
+    "name": "nsp-box-emulator-x64",
+    "stars": 686,
+    "velocity": 686,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+    "new": true,
+    "variants": [
+     "nsp box emulator x64",
+     "stonemillkeystone33 nsp box emulator x64"
+    ]
    },
    {
     "repo": "oatraven/pro-tools-audio-x64",
     "owner": "oatraven",
     "name": "pro-tools-audio-x64",
-    "stars": 788,
-    "velocity": 788,
-    "delta": null,
+    "stars": 675,
+    "velocity": 675,
+    "delta": -113,
     "age_days": 1.0,
-    "description": "Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6).",
+    "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+    "new": false
+   },
+   {
+    "repo": "EchoStretch/kstuff-ng",
+    "owner": "EchoStretch",
+    "name": "kstuff-ng",
+    "stars": 708,
+    "velocity": 659,
+    "delta": null,
+    "age_days": 1.1,
+    "description": "",
     "new": true,
     "variants": [
-     "pro tools audio x64",
-     "oatraven pro tools audio x64"
+     "kstuff ng",
+     "echostretch kstuff ng",
+     "echo kstuff ng"
     ]
    },
    {
     "repo": "AttilaHuff/roblox-executor-x64",
     "owner": "AttilaHuff",
     "name": "roblox-executor-x64",
-    "stars": 774,
-    "velocity": 774,
-    "delta": null,
+    "stars": 640,
+    "velocity": 640,
+    "delta": -134,
     "age_days": 1.0,
-    "description": "Roblox — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.6.2).",
-    "new": true,
-    "variants": [
-     "roblox executor x64",
-     "attilahuff roblox executor x64"
-    ]
-   },
-   {
-    "repo": "syscall879/nsp-box-emulator-x64",
-    "owner": "syscall879",
-    "name": "nsp-box-emulator-x64",
-    "stars": 764,
-    "velocity": 764,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1).",
-    "new": true,
-    "variants": [
-     "nsp box emulator x64",
-     "syscall879 nsp box emulator x64"
-    ]
-   },
-   {
-    "repo": "alesha-pro/llm.asm",
-    "owner": "alesha-pro",
-    "name": "llm.asm",
-    "stars": 3883,
-    "velocity": 763,
-    "delta": 249,
-    "age_days": 5.1,
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+    "description": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
     "new": false
    },
    {
-    "repo": "chunkbuffer/gemma-3-local-ai-win64",
-    "owner": "chunkbuffer",
-    "name": "gemma-3-local-ai-win64",
-    "stars": 747,
-    "velocity": 747,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.",
-    "new": true,
-    "variants": [
-     "gemma 3 local ai win64",
-     "chunkbuffer gemma 3 local ai win64"
-    ]
-   },
-   {
-    "repo": "egretprairie62787/solana-bot-cli",
-    "owner": "egretprairie62787",
-    "name": "solana-bot-cli",
-    "stars": 711,
-    "velocity": 711,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Solana — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.4.",
-    "new": true,
-    "variants": [
-     "solana bot cli",
-     "egretprairie62787 solana bot cli"
-    ]
-   },
-   {
-    "repo": "douglas3554/uniswap-v4-mev-bot",
-    "owner": "douglas3554",
-    "name": "uniswap-v4-mev-bot",
-    "stars": 698,
-    "velocity": 698,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Uniswap V4 MEV Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Window",
-    "new": true,
-    "variants": [
-     "uniswap v4 mev bot",
-     "douglas3554 uniswap v4 mev bot"
-    ]
+    "repo": "Leaf82770/windows-mica-backdrop-customizer",
+    "owner": "Leaf82770",
+    "name": "windows-mica-backdrop-customizer",
+    "stars": 2160,
+    "velocity": 615,
+    "delta": 258,
+    "age_days": 3.5,
+    "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+    "new": false
    }
   ],
   "terms": [
    {
-    "term": "f ck data brokers",
+    "term": "foxhound",
     "recent": 1,
     "variants": [
-     "f ck data brokers",
-     "gary23w f ck data brokers",
-     "garrett f ck data brokers"
+     "foxhound",
+     "readmet3xt-lab foxhound"
     ],
-    "repo": "gary23w/f-ck_data_brokers",
-    "note": "GitHub breakout gary23w/f-ck_data_brokers ★2628 (719/day, +789 in a day)",
+    "repo": "readmet3xt-lab/foxhound",
+    "note": "GitHub breakout readmet3xt-lab/foxhound ★1863 (437/day, +1411 in a day)",
     "examples": [
-     "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo"
+     "readmet3xt-lab/foxhound: Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on t"
     ]
    },
    {
-    "term": "pro tools audio x64",
+    "term": "ebti",
     "recent": 1,
     "variants": [
-     "pro tools audio x64",
-     "oatraven pro tools audio x64"
+     "ebti",
+     "wangdev0 ebti",
+     "ebti ebti"
     ],
-    "repo": "oatraven/pro-tools-audio-x64",
-    "note": "GitHub breakout oatraven/pro-tools-audio-x64 ★788 (788/day)",
+    "repo": "Wangdev0/ebti",
+    "note": "GitHub breakout Wangdev0/ebti ★768 (768/day)",
     "examples": [
-     "oatraven/pro-tools-audio-x64: Pro Tools — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.8.6)."
-    ]
-   },
-   {
-    "term": "roblox executor x64",
-    "recent": 1,
-    "variants": [
-     "roblox executor x64",
-     "attilahuff roblox executor x64"
-    ],
-    "repo": "AttilaHuff/roblox-executor-x64",
-    "note": "GitHub breakout AttilaHuff/roblox-executor-x64 ★774 (774/day)",
-    "examples": [
-     "AttilaHuff/roblox-executor-x64: Roblox — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.6.2)."
+     "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, "
     ]
    },
    {
@@ -431,51 +482,26 @@
     "recent": 1,
     "variants": [
      "nsp box emulator x64",
-     "syscall879 nsp box emulator x64"
+     "stonemillkeystone33 nsp box emulator x64"
     ],
-    "repo": "syscall879/nsp-box-emulator-x64",
-    "note": "GitHub breakout syscall879/nsp-box-emulator-x64 ★764 (764/day)",
+    "repo": "stonemillkeystone33/nsp-box-emulator-x64",
+    "note": "GitHub breakout stonemillkeystone33/nsp-box-emulator-x64 ★686 (686/day)",
     "examples": [
-     "syscall879/nsp-box-emulator-x64: NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1)."
+     "stonemillkeystone33/nsp-box-emulator-x64: NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator"
     ]
    },
    {
-    "term": "gemma 3 local ai win64",
+    "term": "kstuff ng",
     "recent": 1,
     "variants": [
-     "gemma 3 local ai win64",
-     "chunkbuffer gemma 3 local ai win64"
+     "kstuff ng",
+     "echostretch kstuff ng",
+     "echo kstuff ng"
     ],
-    "repo": "chunkbuffer/gemma-3-local-ai-win64",
-    "note": "GitHub breakout chunkbuffer/gemma-3-local-ai-win64 ★747 (747/day)",
+    "repo": "EchoStretch/kstuff-ng",
+    "note": "GitHub breakout EchoStretch/kstuff-ng ★708 (659/day)",
     "examples": [
-     "chunkbuffer/gemma-3-local-ai-win64: Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3."
-    ]
-   },
-   {
-    "term": "solana bot cli",
-    "recent": 1,
-    "variants": [
-     "solana bot cli",
-     "egretprairie62787 solana bot cli"
-    ],
-    "repo": "egretprairie62787/solana-bot-cli",
-    "note": "GitHub breakout egretprairie62787/solana-bot-cli ★711 (711/day)",
-    "examples": [
-     "egretprairie62787/solana-bot-cli: Solana — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Windows x64 (v2.4."
-    ]
-   },
-   {
-    "term": "uniswap v4 mev bot",
-    "recent": 1,
-    "variants": [
-     "uniswap v4 mev bot",
-     "douglas3554 uniswap v4 mev bot"
-    ],
-    "repo": "douglas3554/uniswap-v4-mev-bot",
-    "note": "GitHub breakout douglas3554/uniswap-v4-mev-bot ★698 (698/day)",
-    "examples": [
-     "douglas3554/uniswap-v4-mev-bot: Uniswap V4 MEV Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and risk management CLI/GUI for Window"
+     "EchoStretch/kstuff-ng: "
     ]
    }
   ],
@@ -504,7 +530,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 243,
+  "pending": 252,
   "window_days": 60
  },
  "keywords": {
