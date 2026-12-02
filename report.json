@@ -1,15 +1,15 @@
 {
  "leads": [
   {
-   "term": "duplex v0",
+   "term": "libra tts",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #37"
+    "Hugging Face: new at #24"
    ],
    "examples": [
-    "RightNowAI/duplex-v0 (audio-to-audio, ♥83)"
+    "Ekam/Libra-TTS (text-to-speech, ♥121)"
    ],
    "variants": [],
    "posts": [],
@@ -18,16 +18,15 @@
    "one_click": null
   },
   {
-   "term": "granite docling v2",
+   "term": "inkling 2 mini ora",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #19"
+    "Hugging Face: new at #23"
    ],
    "examples": [
-    "ibm-granite/granite-docling-v2-2b (image-text-to-text, ♥127)",
-    "ibm-granite/granite-docling-v2-playground (gradio, ♥45)"
+    "oracomputing/Inkling-2-Mini-Ora-GGUF (image-text-to-text, ♥128)"
    ],
    "variants": [],
    "posts": [],
@@ -36,15 +35,16 @@
    "one_click": null
   },
   {
-   "term": "granite docling v2 500m",
+   "term": "caveling 2 mini",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #35"
+    "Hugging Face: new at #37, 2 versions"
    ],
    "examples": [
-    "ibm-granite/granite-docling-v2-500m (image-text-to-text, ♥87)"
+    "caveman-so/caveling-2-mini (image-text-to-text, ♥173)",
+    "caveman-so/caveling-2-mini-GGUF (image-text-to-text, ♥51)"
    ],
    "variants": [],
    "posts": [],
@@ -53,15 +53,34 @@
    "one_click": null
   },
   {
-   "term": "mistral multimodal embed",
+   "term": "lumine2",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #21"
+    "Hugging Face: new at #39"
    ],
    "examples": [
-    "mistralai/Mistral-Multimodal-Embed-1B (feature-extraction, ♥106)"
+    "LumineResearch/Lumine2 (image-text-to-text, ♥58)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "ergo",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #1, 3 versions"
+   ],
+   "examples": [
+    "Amazon-FMR/Ergo (text-generation, ♥1134)",
+    "OpenUncensored/Ergo-Uncensored (text-generation, ♥75)",
+    "Amazon-FMR/Ergo-bf16 (text-generation, ♥52)"
    ],
    "variants": [],
    "posts": [],
@@ -70,15 +89,15 @@
    "one_click": null
   },
   {
-   "term": "inkling 2 mini tweet v5",
+   "term": "cellgemma e4b",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #29"
+    "Hugging Face: new at #12"
    ],
    "examples": [
-    "poseljacob/Inkling-2-Mini-tweet-v5 (?, ♥74)"
+    "google/cellgemma-e4b (text-generation, ♥231)"
    ],
    "variants": [],
    "posts": [],
@@ -87,15 +106,15 @@
    "one_click": null
   },
   {
-   "term": "papers",
+   "term": "looped qwen3.8 flash next",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #48"
+    "Hugging Face: new at #31"
    ],
    "examples": [
-    "Neurips-2026-MLIntern-Repro/papers (static, ♥19)"
+    "alesha-pro/Looped-Qwen3.8-Flash-Next (?, ♥72)"
    ],
    "variants": [],
    "posts": [],
@@ -104,87 +123,176 @@
    "one_click": null
   },
   {
-   "term": "foxhound",
+   "term": "unlimited svg",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout readmet3xt-lab/foxhound ★1863 (437/day, +1411 in a day)"
+    "Hugging Face Spaces: new at #6"
    ],
    "examples": [
-    "readmet3xt-lab/foxhound: Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on t"
+    "baidu/Unlimited-SVG (gradio, ♥69)"
    ],
-   "variants": [
-    "foxhound",
-    "readmet3xt-lab foxhound"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "readmet3xt-lab/foxhound",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "ebti",
+   "term": "harness leaderboard",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout Wangdev0/ebti ★768 (768/day)"
+    "Hugging Face Spaces: new at #12"
    ],
    "examples": [
-    "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, "
+    "harness-hub/harness-leaderboard (docker, ♥602)"
    ],
-   "variants": [
-    "ebti",
-    "wangdev0 ebti",
-    "ebti ebti"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "Wangdev0/ebti",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "nsp box emulator x64",
+   "term": "cellgemma",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout stonemillkeystone33/nsp-box-emulator-x64 ★686 (686/day)"
+    "Hugging Face Spaces: new at #19"
    ],
    "examples": [
-    "stonemillkeystone33/nsp-box-emulator-x64: NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator"
+    "google/cellgemma (gradio, ♥36)"
    ],
-   "variants": [
-    "nsp box emulator x64",
-    "stonemillkeystone33 nsp box emulator x64"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "stonemillkeystone33/nsp-box-emulator-x64",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "kstuff ng",
+   "term": "hub galaxy",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face Spaces: new at #44"
+   ],
+   "examples": [
+    "thomwolf/hub-galaxy (static, ♥16)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "h3 ncnn vulkan",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout EchoStretch/kstuff-ng ★708 (659/day)"
+    "GitHub breakout nihui/h3-ncnn-vulkan ★1345 (102/day, +484 in a day)"
    ],
    "examples": [
-    "EchoStretch/kstuff-ng: "
+    "nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references"
    ],
    "variants": [
-    "kstuff ng",
-    "echostretch kstuff ng",
-    "echo kstuff ng"
+    "h3 ncnn vulkan",
+    "nihui h3 ncnn vulkan"
    ],
    "posts": [],
-   "repo": "EchoStretch/kstuff-ng",
+   "repo": "nihui/h3-ncnn-vulkan",
+   "known": "",
+   "format": "video",
+   "one_click": null
+  },
+  {
+   "term": "nvdriver",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout QuixiAI/nvdriver ★4861 (1052/day, +2876 in a day)"
+   ],
+   "examples": [
+    "QuixiAI/nvdriver: "
+   ],
+   "variants": [
+    "nvdriver",
+    "quixiai nvdriver",
+    "quixi nvdriver"
+   ],
+   "posts": [],
+   "repo": "QuixiAI/nvdriver",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "uncensored nsfw ai zh",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout paipiange/uncensored-nsfw-ai-zh ★649 (649/day)"
+   ],
+   "examples": [
+    "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+   ],
+   "variants": [
+    "uncensored nsfw ai zh",
+    "paipiange uncensored nsfw ai zh"
+   ],
+   "posts": [],
+   "repo": "paipiange/uncensored-nsfw-ai-zh",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "reims go",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout Nwflower/Reims-Go ★1666 (412/day, +561 in a day)"
+   ],
+   "examples": [
+    "Nwflower/Reims-Go: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+   ],
+   "variants": [
+    "reims go",
+    "nwflower reims go"
+   ],
+   "posts": [],
+   "repo": "Nwflower/Reims-Go",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "100x engineer skill",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout DeadInternetStudios/100x-engineer-skill ★3458 (383/day, +534 in a day)"
+   ],
+   "examples": [
+    "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+   ],
+   "variants": [
+    "100x engineer skill",
+    "deadinternetstudios 100x engineer skill",
+    "numbers 100x engineer skill"
+   ],
+   "posts": [],
+   "repo": "DeadInternetStudios/100x-engineer-skill",
    "known": "",
    "format": "text",
    "one_click": null
@@ -197,65 +305,117 @@
   "first_run": false,
   "terms": [
    {
-    "term": "granite docling v2",
+    "term": "ergo",
+    "rank": 1,
+    "copies": 3,
+    "examples": [
+     "Amazon-FMR/Ergo (text-generation, ♥1134)",
+     "OpenUncensored/Ergo-Uncensored (text-generation, ♥75)",
+     "Amazon-FMR/Ergo-bf16 (text-generation, ♥52)"
+    ],
+    "recent": 3,
+    "note": "Hugging Face: new at #1, 3 versions"
+   },
+   {
+    "term": "cellgemma e4b",
+    "rank": 12,
+    "copies": 1,
+    "examples": [
+     "google/cellgemma-e4b (text-generation, ♥231)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #12"
+   },
+   {
+    "term": "inkling 2 mini ora",
+    "rank": 23,
+    "copies": 1,
+    "examples": [
+     "oracomputing/Inkling-2-Mini-Ora-GGUF (image-text-to-text, ♥128)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #23"
+   },
+   {
+    "term": "libra tts",
+    "rank": 24,
+    "copies": 1,
+    "examples": [
+     "Ekam/Libra-TTS (text-to-speech, ♥121)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #24"
+   },
+   {
+    "term": "looped qwen3.8 flash next",
+    "rank": 31,
+    "copies": 1,
+    "examples": [
+     "alesha-pro/Looped-Qwen3.8-Flash-Next (?, ♥72)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #31"
+   },
+   {
+    "term": "caveling 2 mini",
+    "rank": 37,
+    "copies": 2,
+    "examples": [
+     "caveman-so/caveling-2-mini (image-text-to-text, ♥173)",
+     "caveman-so/caveling-2-mini-GGUF (image-text-to-text, ♥51)"
+    ],
+    "recent": 2,
+    "note": "Hugging Face: new at #37, 2 versions"
+   },
+   {
+    "term": "lumine2",
+    "rank": 39,
+    "copies": 1,
+    "examples": [
+     "LumineResearch/Lumine2 (image-text-to-text, ♥58)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #39"
+   },
+   {
+    "term": "unlimited svg",
+    "rank": 6,
+    "copies": 1,
+    "examples": [
+     "baidu/Unlimited-SVG (gradio, ♥69)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #6"
+   },
+   {
+    "term": "harness leaderboard",
+    "rank": 12,
+    "copies": 1,
+    "examples": [
+     "harness-hub/harness-leaderboard (docker, ♥602)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #12"
+   },
+   {
+    "term": "cellgemma",
     "rank": 19,
     "copies": 1,
     "examples": [
-     "ibm-granite/granite-docling-v2-2b (image-text-to-text, ♥127)",
-     "ibm-granite/granite-docling-v2-playground (gradio, ♥45)"
+     "google/cellgemma (gradio, ♥36)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #19"
+    "note": "Hugging Face Spaces: new at #19"
    },
    {
-    "term": "mistral multimodal embed",
-    "rank": 21,
+    "term": "hub galaxy",
+    "rank": 44,
     "copies": 1,
     "examples": [
-     "mistralai/Mistral-Multimodal-Embed-1B (feature-extraction, ♥106)"
+     "thomwolf/hub-galaxy (static, ♥16)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #21"
-   },
-   {
-    "term": "inkling 2 mini tweet v5",
-    "rank": 29,
-    "copies": 1,
-    "examples": [
-     "poseljacob/Inkling-2-Mini-tweet-v5 (?, ♥74)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #29"
-   },
-   {
-    "term": "granite docling v2 500m",
-    "rank": 35,
-    "copies": 1,
-    "examples": [
-     "ibm-granite/granite-docling-v2-500m (image-text-to-text, ♥87)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #35"
-   },
-   {
-    "term": "duplex v0",
-    "rank": 37,
-    "copies": 1,
-    "examples": [
-     "RightNowAI/duplex-v0 (audio-to-audio, ♥83)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #37"
-   },
-   {
-    "term": "papers",
-    "rank": 48,
-    "copies": 1,
-    "examples": [
-     "Neurips-2026-MLIntern-Repro/papers (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #48"
+    "note": "Hugging Face Spaces: new at #44"
    }
   ],
   "models": 100,
@@ -266,50 +426,51 @@
   "first_run": false,
   "repos": [
    {
-    "repo": "trustno1-coder/VIctory-NVIDIA",
-    "owner": "trustno1-coder",
-    "name": "VIctory-NVIDIA",
-    "stars": 10992,
-    "velocity": 2127,
-    "delta": 978,
-    "age_days": 5.2,
-    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps o",
-    "new": false
-   },
-   {
-    "repo": "Marvisak/VIctory",
-    "owner": "Marvisak",
-    "name": "VIctory",
-    "stars": 14624,
-    "velocity": 2019,
-    "delta": 133,
-    "age_days": 7.2,
-    "description": "An attempt at running GTA VI on PC",
-    "new": false
+    "repo": "QuixiAI/nvdriver",
+    "owner": "QuixiAI",
+    "name": "nvdriver",
+    "stars": 4861,
+    "velocity": 1052,
+    "delta": 2876,
+    "age_days": 4.6,
+    "description": "",
+    "new": true,
+    "variants": [
+     "nvdriver",
+     "quixiai nvdriver",
+     "quixi nvdriver"
+    ]
    },
    {
     "repo": "readmet3xt-lab/foxhound",
     "owner": "readmet3xt-lab",
     "name": "foxhound",
-    "stars": 1863,
-    "velocity": 437,
-    "delta": 1411,
-    "age_days": 4.3,
-    "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on t",
-    "new": true,
-    "variants": [
-     "foxhound",
-     "readmet3xt-lab foxhound"
-    ]
+    "stars": 3041,
+    "velocity": 544,
+    "delta": 1178,
+    "age_days": 5.6,
+    "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated",
+    "new": false
+   },
+   {
+    "repo": "ProjectLeonida/mandy",
+    "owner": "ProjectLeonida",
+    "name": "mandy",
+    "stars": 4830,
+    "velocity": 569,
+    "delta": 960,
+    "age_days": 8.5,
+    "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+    "new": false
    },
    {
     "repo": "xcl-dev/xcl",
     "owner": "xcl-dev",
     "name": "xcl",
-    "stars": 8938,
-    "velocity": 866,
-    "delta": 42,
-    "age_days": 10.3,
+    "stars": 8989,
+    "velocity": 772,
+    "delta": 51,
+    "age_days": 11.6,
     "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
     "new": false
    },
@@ -317,191 +478,207 @@
     "repo": "4lwayz/portwatch-vi",
     "owner": "4lwayz",
     "name": "portwatch-vi",
-    "stars": 7952,
-    "velocity": 866,
-    "delta": 176,
-    "age_days": 9.2,
+    "stars": 8120,
+    "velocity": 772,
+    "delta": 168,
+    "age_days": 10.5,
     "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-    "new": false
-   },
-   {
-    "repo": "Reukix/Reloc",
-    "owner": "Reukix",
-    "name": "Reloc",
-    "stars": 4204,
-    "velocity": 775,
-    "delta": 452,
-    "age_days": 5.4,
-    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-    "new": false
-   },
-   {
-    "repo": "Wangdev0/ebti",
-    "owner": "Wangdev0",
-    "name": "ebti",
-    "stars": 768,
-    "velocity": 768,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, ",
-    "new": true,
-    "variants": [
-     "ebti",
-     "wangdev0 ebti",
-     "ebti ebti"
-    ]
-   },
-   {
-    "repo": "gary23w/f-ck_data_brokers",
-    "owner": "gary23w",
-    "name": "f-ck_data_brokers",
-    "stars": 3352,
-    "velocity": 761,
-    "delta": 724,
-    "age_days": 4.4,
-    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
     "new": false
    },
    {
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 4195,
-    "velocity": 735,
-    "delta": 291,
-    "age_days": 5.7,
+    "stars": 4777,
+    "velocity": 678,
+    "delta": 582,
+    "age_days": 7.0,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+    "new": false
+   },
+   {
+    "repo": "Reukix/Reloc",
+    "owner": "Reukix",
+    "name": "Reloc",
+    "stars": 4581,
+    "velocity": 678,
+    "delta": 377,
+    "age_days": 6.8,
+    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "new": false
+   },
+   {
+    "repo": "gary23w/f-ck_data_brokers",
+    "owner": "gary23w",
+    "name": "f-ck_data_brokers",
+    "stars": 3875,
+    "velocity": 675,
+    "delta": 523,
+    "age_days": 5.7,
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
     "new": false
    },
    {
     "repo": "alesha-pro/llm.asm",
     "owner": "alesha-pro",
     "name": "llm.asm",
-    "stars": 4265,
-    "velocity": 730,
-    "delta": 382,
-    "age_days": 5.8,
+    "stars": 4696,
+    "velocity": 655,
+    "delta": 431,
+    "age_days": 7.2,
     "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
     "new": false
    },
    {
-    "repo": "stonemillkeystone33/nsp-box-emulator-x64",
-    "owner": "stonemillkeystone33",
-    "name": "nsp-box-emulator-x64",
-    "stars": 686,
-    "velocity": 686,
+    "repo": "paipiange/uncensored-nsfw-ai-zh",
+    "owner": "paipiange",
+    "name": "uncensored-nsfw-ai-zh",
+    "stars": 649,
+    "velocity": 649,
     "delta": null,
     "age_days": 1.0,
-    "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
     "new": true,
     "variants": [
-     "nsp box emulator x64",
-     "stonemillkeystone33 nsp box emulator x64"
+     "uncensored nsfw ai zh",
+     "paipiange uncensored nsfw ai zh"
     ]
    },
    {
-    "repo": "oatraven/pro-tools-audio-x64",
-    "owner": "oatraven",
-    "name": "pro-tools-audio-x64",
-    "stars": 675,
-    "velocity": 675,
-    "delta": -113,
-    "age_days": 1.0,
-    "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+    "repo": "Wangdev0/ebti",
+    "owner": "Wangdev0",
+    "name": "ebti",
+    "stars": 1161,
+    "velocity": 642,
+    "delta": 393,
+    "age_days": 1.8,
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, ",
     "new": false
    },
    {
-    "repo": "EchoStretch/kstuff-ng",
-    "owner": "EchoStretch",
-    "name": "kstuff-ng",
-    "stars": 708,
-    "velocity": 659,
-    "delta": null,
-    "age_days": 1.1,
-    "description": "",
+    "repo": "Nwflower/Reims-Go",
+    "owner": "Nwflower",
+    "name": "Reims-Go",
+    "stars": 1666,
+    "velocity": 412,
+    "delta": 561,
+    "age_days": 4.0,
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
     "new": true,
     "variants": [
-     "kstuff ng",
-     "echostretch kstuff ng",
-     "echo kstuff ng"
+     "reims go",
+     "nwflower reims go"
     ]
    },
    {
-    "repo": "AttilaHuff/roblox-executor-x64",
-    "owner": "AttilaHuff",
-    "name": "roblox-executor-x64",
-    "stars": 640,
-    "velocity": 640,
-    "delta": -134,
-    "age_days": 1.0,
-    "description": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
+    "repo": "DeadInternetStudios/100x-engineer-skill",
+    "owner": "DeadInternetStudios",
+    "name": "100x-engineer-skill",
+    "stars": 3458,
+    "velocity": 383,
+    "delta": 534,
+    "age_days": 9.0,
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "new": true,
+    "variants": [
+     "100x engineer skill",
+     "deadinternetstudios 100x engineer skill",
+     "numbers 100x engineer skill"
+    ]
+   },
+   {
+    "repo": "EL4CTEO/fast-anything",
+    "owner": "EL4CTEO",
+    "name": "fast-anything",
+    "stars": 5412,
+    "velocity": 498,
+    "delta": 269,
+    "age_days": 10.9,
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p",
     "new": false
    },
    {
-    "repo": "Leaf82770/windows-mica-backdrop-customizer",
-    "owner": "Leaf82770",
-    "name": "windows-mica-backdrop-customizer",
-    "stars": 2160,
-    "velocity": 615,
-    "delta": 258,
-    "age_days": 3.5,
-    "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-    "new": false
+    "repo": "nihui/h3-ncnn-vulkan",
+    "owner": "nihui",
+    "name": "h3-ncnn-vulkan",
+    "stars": 1345,
+    "velocity": 102,
+    "delta": 484,
+    "age_days": 13.2,
+    "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+    "new": true,
+    "variants": [
+     "h3 ncnn vulkan",
+     "nihui h3 ncnn vulkan"
+    ]
    }
   ],
   "terms": [
    {
-    "term": "foxhound",
+    "term": "nvdriver",
     "recent": 1,
     "variants": [
-     "foxhound",
-     "readmet3xt-lab foxhound"
+     "nvdriver",
+     "quixiai nvdriver",
+     "quixi nvdriver"
     ],
-    "repo": "readmet3xt-lab/foxhound",
-    "note": "GitHub breakout readmet3xt-lab/foxhound ★1863 (437/day, +1411 in a day)",
+    "repo": "QuixiAI/nvdriver",
+    "note": "GitHub breakout QuixiAI/nvdriver ★4861 (1052/day, +2876 in a day)",
     "examples": [
-     "readmet3xt-lab/foxhound: Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on t"
+     "QuixiAI/nvdriver: "
     ]
    },
    {
-    "term": "ebti",
+    "term": "uncensored nsfw ai zh",
     "recent": 1,
     "variants": [
-     "ebti",
-     "wangdev0 ebti",
-     "ebti ebti"
+     "uncensored nsfw ai zh",
+     "paipiange uncensored nsfw ai zh"
     ],
-    "repo": "Wangdev0/ebti",
-    "note": "GitHub breakout Wangdev0/ebti ★768 (768/day)",
+    "repo": "paipiange/uncensored-nsfw-ai-zh",
+    "note": "GitHub breakout paipiange/uncensored-nsfw-ai-zh ★649 (649/day)",
     "examples": [
-     "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, "
+     "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     ]
    },
    {
-    "term": "nsp box emulator x64",
+    "term": "reims go",
     "recent": 1,
     "variants": [
-     "nsp box emulator x64",
-     "stonemillkeystone33 nsp box emulator x64"
+     "reims go",
+     "nwflower reims go"
     ],
-    "repo": "stonemillkeystone33/nsp-box-emulator-x64",
-    "note": "GitHub breakout stonemillkeystone33/nsp-box-emulator-x64 ★686 (686/day)",
+    "repo": "Nwflower/Reims-Go",
+    "note": "GitHub breakout Nwflower/Reims-Go ★1666 (412/day, +561 in a day)",
     "examples": [
-     "stonemillkeystone33/nsp-box-emulator-x64: NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator"
+     "Nwflower/Reims-Go: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     ]
    },
    {
-    "term": "kstuff ng",
+    "term": "100x engineer skill",
     "recent": 1,
     "variants": [
-     "kstuff ng",
-     "echostretch kstuff ng",
-     "echo kstuff ng"
+     "100x engineer skill",
+     "deadinternetstudios 100x engineer skill",
+     "numbers 100x engineer skill"
     ],
-    "repo": "EchoStretch/kstuff-ng",
-    "note": "GitHub breakout EchoStretch/kstuff-ng ★708 (659/day)",
+    "repo": "DeadInternetStudios/100x-engineer-skill",
+    "note": "GitHub breakout DeadInternetStudios/100x-engineer-skill ★3458 (383/day, +534 in a day)",
     "examples": [
-     "EchoStretch/kstuff-ng: "
+     "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+    ]
+   },
+   {
+    "term": "h3 ncnn vulkan",
+    "recent": 1,
+    "variants": [
+     "h3 ncnn vulkan",
+     "nihui h3 ncnn vulkan"
+    ],
+    "repo": "nihui/h3-ncnn-vulkan",
+    "note": "GitHub breakout nihui/h3-ncnn-vulkan ★1345 (102/day, +484 in a day)",
+    "examples": [
+     "nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references"
     ]
    }
   ],
@@ -530,7 +707,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 252,
+  "pending": 268,
   "window_days": 60
  },
  "keywords": {
