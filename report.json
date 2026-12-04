@@ -1,143 +1,202 @@
 {
  "leads": [
   {
-   "term": "minicpm5",
+   "term": "qwen4",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #32"
+    "Hugging Face: new at #1, 5 versions"
    ],
    "examples": [
-    "openbmb/MiniCPM5-15B-A2.5B (text-generation, ♥129)"
+    "Qwen/Qwen4-35B-A3B (image-text-to-text, ♥3154)",
+    "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text, ♥947)",
+    "Qwen/Qwen4-35B-A3B-FP8 (image-text-to-text, ♥233)",
+    "orcarouter/Qwen4-35B-A3B-abliterated-GGUF (text-generation, ♥142)",
+    "OpenUncensored/Qwen4-35B-A3B-Uncensored (image-text-to-text, ♥98)"
    ],
    "variants": [],
    "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "flint v1.1",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #50"
-   ],
-   "examples": [
-    "RecursiveSI/flint-v1.1 (text-generation, ♥92)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "wsm",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout mxhm11cr/WSM ★1903 (1469/day)"
-   ],
-   "examples": [
-    "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
-   ],
-   "variants": [
-    "wsm",
-    "mxhm11cr wsm",
-    "leminos wsm"
-   ],
-   "posts": [],
-   "repo": "mxhm11cr/WSM",
    "known": "",
    "format": "image",
    "one_click": null
   },
   {
-   "term": "forma",
+   "term": "medgemma 2",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout wrong-nebula/forma ★3556 (3556/day)"
+    "Hugging Face: new at #22"
    ],
    "examples": [
-    "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+    "google/medgemma-2-26B-A4B-it (image-text-to-text, ♥196)"
    ],
-   "variants": [
-    "forma",
-    "wrong-nebula forma",
-    "nebula forma"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "wrong-nebula/forma",
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "medgemma 2 e4b",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #33"
+   ],
+   "examples": [
+    "google/medgemma-2-E4B-it (any-to-any, ♥124)"
+   ],
+   "variants": [],
+   "posts": [],
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "unlimited svg",
+   "term": "minicpm5",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout baidu/Unlimited-SVG ★2436 (286/day, +666 in a day)"
+    "Hugging Face: new at #46"
    ],
    "examples": [
-    "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything"
+    "openbmb/MiniCPM5-15B-A2.5B-GGUF (text-generation, ♥72)"
    ],
-   "variants": [
-    "unlimited svg",
-    "baidu unlimited svg"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "baidu/Unlimited-SVG",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "americaslauncher",
+   "term": "nvdriver",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout isaac-btw/AmericasLauncher ★1085 (132/day, +635 in a day)"
+    "GitHub breakout nvdriver/nvdriver ★6516 (973/day)"
    ],
    "examples": [
-    "isaac-btw/AmericasLauncher: A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility "
+    "nvdriver/nvdriver: "
    ],
    "variants": [
-    "americaslauncher",
-    "isaac-btw americaslauncher"
+    "nvdriver",
+    "nvdriver nvdriver"
    ],
    "posts": [],
-   "repo": "isaac-btw/AmericasLauncher",
+   "repo": "nvdriver/nvdriver",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "victory xmem",
+   "term": "lyra",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout lobomfz/VIctory-xmem ★1733 (312/day, +513 in a day)"
+    "GitHub breakout luka0x12/Lyra ★1127 (666/day)"
    ],
    "examples": [
-    "lobomfz/VIctory-xmem: "
+    "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f"
    ],
    "variants": [
-    "victory xmem",
-    "lobomfz victory xmem",
-    "lobo victory xmem"
+    "lyra",
+    "luka0x12 lyra",
+    "luka lyra"
    ],
    "posts": [],
-   "repo": "lobomfz/VIctory-xmem",
+   "repo": "luka0x12/Lyra",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "g1 multiline research",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout RX-003/g1-multiline-research ★643 (643/day)"
+   ],
+   "examples": [
+    "RX-003/g1-multiline-research: Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
+   ],
+   "variants": [
+    "g1 multiline research",
+    "rx-003 g1 multiline research"
+   ],
+   "posts": [],
+   "repo": "RX-003/g1-multiline-research",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "minimax m4",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout MiniMax-AI/MiniMax-M4 ★801 (632/day)"
+   ],
+   "examples": [
+    "MiniMax-AI/MiniMax-M4: "
+   ],
+   "variants": [
+    "minimax m4",
+    "minimax-ai minimax m4",
+    "minimax minimax m4"
+   ],
+   "posts": [],
+   "repo": "MiniMax-AI/MiniMax-M4",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "darner",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout tyr0nsur/Darner ★933 (98/day, +508 in a day)"
+   ],
+   "examples": [
+    "tyr0nsur/Darner: Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submi"
+   ],
+   "variants": [
+    "darner",
+    "tyr0nsur darner"
+   ],
+   "posts": [],
+   "repo": "tyr0nsur/Darner",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "dictator win",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout sarvarbekabdupattoyev/dictator-win ★487 (450/day)"
+   ],
+   "examples": [
+    "sarvarbekabdupattoyev/dictator-win: Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under y"
+   ],
+   "variants": [
+    "dictator win",
+    "sarvarbekabdupattoyev dictator win",
+    "sarvarbek dictator win"
+   ],
+   "posts": [],
+   "repo": "sarvarbekabdupattoyev/dictator-win",
    "known": "",
    "format": "text",
    "one_click": null
@@ -150,24 +209,48 @@
   "first_run": false,
   "terms": [
    {
-    "term": "minicpm5",
-    "rank": 32,
-    "copies": 1,
+    "term": "qwen4",
+    "rank": 1,
+    "copies": 5,
     "examples": [
-     "openbmb/MiniCPM5-15B-A2.5B (text-generation, ♥129)"
+     "Qwen/Qwen4-35B-A3B (image-text-to-text, ♥3154)",
+     "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text, ♥947)",
+     "Qwen/Qwen4-35B-A3B-FP8 (image-text-to-text, ♥233)",
+     "orcarouter/Qwen4-35B-A3B-abliterated-GGUF (text-generation, ♥142)",
+     "OpenUncensored/Qwen4-35B-A3B-Uncensored (image-text-to-text, ♥98)"
     ],
-    "recent": 1,
-    "note": "Hugging Face: new at #32"
+    "recent": 5,
+    "note": "Hugging Face: new at #1, 5 versions"
    },
    {
-    "term": "flint v1.1",
-    "rank": 50,
+    "term": "medgemma 2",
+    "rank": 22,
     "copies": 1,
     "examples": [
-     "RecursiveSI/flint-v1.1 (text-generation, ♥92)"
+     "google/medgemma-2-26B-A4B-it (image-text-to-text, ♥196)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #50"
+    "note": "Hugging Face: new at #22"
+   },
+   {
+    "term": "medgemma 2 e4b",
+    "rank": 33,
+    "copies": 1,
+    "examples": [
+     "google/medgemma-2-E4B-it (any-to-any, ♥124)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #33"
+   },
+   {
+    "term": "minicpm5",
+    "rank": 46,
+    "copies": 1,
+    "examples": [
+     "openbmb/MiniCPM5-15B-A2.5B-GGUF (text-generation, ♥72)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #46"
    }
   ],
   "models": 100,
@@ -181,127 +264,138 @@
     "repo": "wrong-nebula/forma",
     "owner": "wrong-nebula",
     "name": "forma",
-    "stars": 3556,
-    "velocity": 3556,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 6766,
+    "velocity": 3745,
+    "delta": 3210,
+    "age_days": 1.8,
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "new": true,
-    "variants": [
-     "forma",
-     "wrong-nebula forma",
-     "nebula forma"
-    ]
+    "new": false
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 1903,
-    "velocity": 1469,
-    "delta": null,
-    "age_days": 1.3,
+    "stars": 2843,
+    "velocity": 1290,
+    "delta": 940,
+    "age_days": 2.2,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "new": false
+   },
+   {
+    "repo": "nvdriver/nvdriver",
+    "owner": "nvdriver",
+    "name": "nvdriver",
+    "stars": 6516,
+    "velocity": 973,
+    "delta": null,
+    "age_days": 6.7,
+    "description": "",
     "new": true,
     "variants": [
-     "wsm",
-     "mxhm11cr wsm",
-     "leminos wsm"
+     "nvdriver",
+     "nvdriver nvdriver"
     ]
-   },
-   {
-    "repo": "QuixiAI/nvdriver",
-    "owner": "QuixiAI",
-    "name": "nvdriver",
-    "stars": 6105,
-    "velocity": 1054,
-    "delta": 1244,
-    "age_days": 5.8,
-    "description": "",
-    "new": false
-   },
-   {
-    "repo": "alesha-pro/llm.asm",
-    "owner": "alesha-pro",
-    "name": "llm.asm",
-    "stars": 5432,
-    "velocity": 651,
-    "delta": 736,
-    "age_days": 8.3,
-    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
-    "new": false
    },
    {
     "repo": "4lwayz/portwatch-vi",
     "owner": "4lwayz",
     "name": "portwatch-vi",
-    "stars": 8285,
-    "velocity": 709,
-    "delta": 165,
-    "age_days": 11.7,
+    "stars": 8407,
+    "velocity": 668,
+    "delta": 122,
+    "age_days": 12.6,
     "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
     "new": false
    },
    {
-    "repo": "xcl-dev/xcl",
-    "owner": "xcl-dev",
-    "name": "xcl",
-    "stars": 9078,
-    "velocity": 708,
-    "delta": 89,
-    "age_days": 12.8,
-    "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries",
+    "repo": "luka0x12/Lyra",
+    "owner": "luka0x12",
+    "name": "Lyra",
+    "stars": 1127,
+    "velocity": 666,
+    "delta": null,
+    "age_days": 1.7,
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
+    "new": true,
+    "variants": [
+     "lyra",
+     "luka0x12 lyra",
+     "luka lyra"
+    ]
+   },
+   {
+    "repo": "RX-003/g1-multiline-research",
+    "owner": "RX-003",
+    "name": "g1-multiline-research",
+    "stars": 643,
+    "velocity": 643,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "new": true,
+    "variants": [
+     "g1 multiline research",
+     "rx-003 g1 multiline research"
+    ]
+   },
+   {
+    "repo": "MiniMax-AI/MiniMax-M4",
+    "owner": "MiniMax-AI",
+    "name": "MiniMax-M4",
+    "stars": 801,
+    "velocity": 632,
+    "delta": null,
+    "age_days": 1.3,
+    "description": "",
+    "new": true,
+    "variants": [
+     "minimax m4",
+     "minimax-ai minimax m4",
+     "minimax minimax m4"
+    ]
+   },
+   {
+    "repo": "alesha-pro/llm.asm",
+    "owner": "alesha-pro",
+    "name": "llm.asm",
+    "stars": 5701,
+    "velocity": 616,
+    "delta": 269,
+    "age_days": 9.3,
+    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
     "new": false
-   },
-   {
-    "repo": "baidu/Unlimited-SVG",
-    "owner": "baidu",
-    "name": "Unlimited-SVG",
-    "stars": 2436,
-    "velocity": 286,
-    "delta": 666,
-    "age_days": 8.5,
-    "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-    "new": true,
-    "variants": [
-     "unlimited svg",
-     "baidu unlimited svg"
-    ]
-   },
-   {
-    "repo": "isaac-btw/AmericasLauncher",
-    "owner": "isaac-btw",
-    "name": "AmericasLauncher",
-    "stars": 1085,
-    "velocity": 132,
-    "delta": 635,
-    "age_days": 8.2,
-    "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility ",
-    "new": true,
-    "variants": [
-     "americaslauncher",
-     "isaac-btw americaslauncher"
-    ]
    },
    {
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 5182,
-    "velocity": 631,
-    "delta": 405,
-    "age_days": 8.2,
+    "stars": 5381,
+    "velocity": 590,
+    "delta": 199,
+    "age_days": 9.1,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+    "new": false
+   },
+   {
+    "repo": "EL4CTEO/fast-anything",
+    "owner": "EL4CTEO",
+    "name": "fast-anything",
+    "stars": 6264,
+    "velocity": 484,
+    "delta": 585,
+    "age_days": 13.0,
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p",
     "new": false
    },
    {
     "repo": "gary23w/f-ck_data_brokers",
     "owner": "gary23w",
     "name": "f-ck_data_brokers",
-    "stars": 4276,
-    "velocity": 619,
-    "delta": 401,
-    "age_days": 6.9,
+    "stars": 4474,
+    "velocity": 572,
+    "delta": 198,
+    "age_days": 7.8,
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
     "new": false
    },
@@ -309,130 +403,136 @@
     "repo": "Reukix/Reloc",
     "owner": "Reukix",
     "name": "Reloc",
-    "stars": 4716,
-    "velocity": 595,
-    "delta": 135,
-    "age_days": 7.9,
+    "stars": 4820,
+    "velocity": 546,
+    "delta": 104,
+    "age_days": 8.8,
     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
     "new": false
    },
    {
-    "repo": "ProjectLeonida/mandy",
-    "owner": "ProjectLeonida",
-    "name": "mandy",
-    "stars": 5335,
-    "velocity": 552,
-    "delta": 505,
-    "age_days": 9.7,
-    "description": "A port interface for running Xbox games on PC",
-    "new": false
-   },
-   {
-    "repo": "lobomfz/VIctory-xmem",
-    "owner": "lobomfz",
-    "name": "VIctory-xmem",
-    "stars": 1733,
-    "velocity": 312,
-    "delta": 513,
-    "age_days": 5.6,
-    "description": "",
+    "repo": "tyr0nsur/Darner",
+    "owner": "tyr0nsur",
+    "name": "Darner",
+    "stars": 933,
+    "velocity": 98,
+    "delta": 508,
+    "age_days": 9.6,
+    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submi",
     "new": true,
     "variants": [
-     "victory xmem",
-     "lobomfz victory xmem",
-     "lobo victory xmem"
+     "darner",
+     "tyr0nsur darner"
+    ]
+   },
+   {
+    "repo": "sarvarbekabdupattoyev/dictator-win",
+    "owner": "sarvarbekabdupattoyev",
+    "name": "dictator-win",
+    "stars": 487,
+    "velocity": 450,
+    "delta": null,
+    "age_days": 1.1,
+    "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under y",
+    "new": true,
+    "variants": [
+     "dictator win",
+     "sarvarbekabdupattoyev dictator win",
+     "sarvarbek dictator win"
     ]
    },
    {
     "repo": "readmet3xt-lab/foxhound",
     "owner": "readmet3xt-lab",
     "name": "foxhound",
-    "stars": 3358,
-    "velocity": 497,
-    "delta": 317,
-    "age_days": 6.8,
+    "stars": 3447,
+    "velocity": 449,
+    "delta": 89,
+    "age_days": 7.7,
     "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated",
-    "new": false
-   },
-   {
-    "repo": "paipiange/uncensored-nsfw-ai-zh",
-    "owner": "paipiange",
-    "name": "uncensored-nsfw-ai-zh",
-    "stars": 1049,
-    "velocity": 485,
-    "delta": 400,
-    "age_days": 2.2,
-    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "forma",
+    "term": "nvdriver",
     "recent": 1,
     "variants": [
-     "forma",
-     "wrong-nebula forma",
-     "nebula forma"
+     "nvdriver",
+     "nvdriver nvdriver"
     ],
-    "repo": "wrong-nebula/forma",
-    "note": "GitHub breakout wrong-nebula/forma ★3556 (3556/day)",
+    "repo": "nvdriver/nvdriver",
+    "note": "GitHub breakout nvdriver/nvdriver ★6516 (973/day)",
     "examples": [
-     "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+     "nvdriver/nvdriver: "
     ]
    },
    {
-    "term": "wsm",
+    "term": "lyra",
     "recent": 1,
     "variants": [
-     "wsm",
-     "mxhm11cr wsm",
-     "leminos wsm"
+     "lyra",
+     "luka0x12 lyra",
+     "luka lyra"
     ],
-    "repo": "mxhm11cr/WSM",
-    "note": "GitHub breakout mxhm11cr/WSM ★1903 (1469/day)",
+    "repo": "luka0x12/Lyra",
+    "note": "GitHub breakout luka0x12/Lyra ★1127 (666/day)",
     "examples": [
-     "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+     "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f"
     ]
    },
    {
-    "term": "unlimited svg",
+    "term": "g1 multiline research",
     "recent": 1,
     "variants": [
-     "unlimited svg",
-     "baidu unlimited svg"
+     "g1 multiline research",
+     "rx-003 g1 multiline research"
     ],
-    "repo": "baidu/Unlimited-SVG",
-    "note": "GitHub breakout baidu/Unlimited-SVG ★2436 (286/day, +666 in a day)",
+    "repo": "RX-003/g1-multiline-research",
+    "note": "GitHub breakout RX-003/g1-multiline-research ★643 (643/day)",
     "examples": [
-     "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything"
+     "RX-003/g1-multiline-research: Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
     ]
    },
    {
-    "term": "americaslauncher",
+    "term": "minimax m4",
     "recent": 1,
     "variants": [
-     "americaslauncher",
-     "isaac-btw americaslauncher"
+     "minimax m4",
+     "minimax-ai minimax m4",
+     "minimax minimax m4"
     ],
-    "repo": "isaac-btw/AmericasLauncher",
-    "note": "GitHub breakout isaac-btw/AmericasLauncher ★1085 (132/day, +635 in a day)",
+    "repo": "MiniMax-AI/MiniMax-M4",
+    "note": "GitHub breakout MiniMax-AI/MiniMax-M4 ★801 (632/day)",
     "examples": [
-     "isaac-btw/AmericasLauncher: A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility "
+     "MiniMax-AI/MiniMax-M4: "
     ]
    },
    {
-    "term": "victory xmem",
+    "term": "darner",
     "recent": 1,
     "variants": [
-     "victory xmem",
-     "lobomfz victory xmem",
-     "lobo victory xmem"
+     "darner",
+     "tyr0nsur darner"
     ],
-    "repo": "lobomfz/VIctory-xmem",
-    "note": "GitHub breakout lobomfz/VIctory-xmem ★1733 (312/day, +513 in a day)",
+    "repo": "tyr0nsur/Darner",
+    "note": "GitHub breakout tyr0nsur/Darner ★933 (98/day, +508 in a day)",
     "examples": [
-     "lobomfz/VIctory-xmem: "
+     "tyr0nsur/Darner: Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submi"
+    ]
+   },
+   {
+    "term": "dictator win",
+    "recent": 1,
+    "variants": [
+     "dictator win",
+     "sarvarbekabdupattoyev dictator win",
+     "sarvarbek dictator win"
+    ],
+    "repo": "sarvarbekabdupattoyev/dictator-win",
+    "note": "GitHub breakout sarvarbekabdupattoyev/dictator-win ★487 (450/day)",
+    "examples": [
+     "sarvarbekabdupattoyev/dictator-win: Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under y"
     ]
    }
   ],
@@ -461,7 +561,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 274,
+  "pending": 282,
   "window_days": 60
  },
  "keywords": {
