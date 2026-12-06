@@ -1,65 +1,43 @@
 {
  "leads": [
   {
-   "term": "larp",
+   "term": "deephand",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout gamingwithhomie/larp ★1165 (1165/day)"
+    "GitHub breakout open-embodied/deephand ★1080 (99/day, +547 in a day)"
    ],
    "examples": [
-    "gamingwithhomie/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi"
+    "open-embodied/deephand: DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源"
    ],
    "variants": [
-    "larp",
-    "gamingwithhomie larp"
+    "deephand",
+    "open-embodied deephand"
    ],
    "posts": [],
-   "repo": "gamingwithhomie/larp",
+   "repo": "open-embodied/deephand",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "mcpfs",
+   "term": "gora",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout openai/mcpfs ★1390 (354/day, +886 in a day)"
+    "GitHub breakout coytx/gora ★387 (387/day)"
    ],
    "examples": [
-    "openai/mcpfs: MCP Filesystem Tools"
+    "coytx/gora: A whole AI team. In one app, on your server. Made in Armenia and Russia."
    ],
    "variants": [
-    "mcpfs",
-    "openai mcpfs"
+    "gora",
+    "coytx gora"
    ],
    "posts": [],
-   "repo": "openai/mcpfs",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "github",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout GTA-Vl-Port-PC/.github ★713 (565/day)"
-   ],
-   "examples": [
-    "GTA-Vl-Port-PC/.github: Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse "
-   ],
-   "variants": [
-    "github",
-    "gta-vl-port-pc github",
-    "gta github"
-   ],
-   "posts": [],
-   "repo": "GTA-Vl-Port-PC/.github",
+   "repo": "coytx/gora",
    "known": "",
    "format": "text",
    "one_click": null
@@ -79,65 +57,46 @@
   "first_run": false,
   "repos": [
    {
-    "repo": "wrong-nebula/forma",
-    "owner": "wrong-nebula",
-    "name": "forma",
-    "stars": 9527,
-    "velocity": 3047,
-    "delta": 1240,
-    "age_days": 3.1,
-    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "new": false
-   },
-   {
     "repo": "gamingwithhomie/larp",
     "owner": "gamingwithhomie",
     "name": "larp",
-    "stars": 1165,
-    "velocity": 1165,
-    "delta": null,
+    "stars": 3286,
+    "velocity": 3286,
+    "delta": 2121,
     "age_days": 1.0,
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
-    "new": true,
-    "variants": [
-     "larp",
-     "gamingwithhomie larp"
-    ]
+    "new": false
+   },
+   {
+    "repo": "wrong-nebula/forma",
+    "owner": "wrong-nebula",
+    "name": "forma",
+    "stars": 10389,
+    "velocity": 2883,
+    "delta": 862,
+    "age_days": 3.6,
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "new": false
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 3672,
-    "velocity": 1042,
-    "delta": 259,
-    "age_days": 3.5,
+    "stars": 3918,
+    "velocity": 979,
+    "delta": 246,
+    "age_days": 4.0,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "new": false
-   },
-   {
-    "repo": "openai/mcpfs",
-    "owner": "openai",
-    "name": "mcpfs",
-    "stars": 1390,
-    "velocity": 354,
-    "delta": 886,
-    "age_days": 3.9,
-    "description": "MCP Filesystem Tools",
-    "new": true,
-    "variants": [
-     "mcpfs",
-     "openai mcpfs"
-    ]
    },
    {
     "repo": "nvdriver/nvdriver",
     "owner": "nvdriver",
     "name": "nvdriver",
-    "stars": 6973,
-    "velocity": 869,
-    "delta": 236,
-    "age_days": 8.0,
+    "stars": 7144,
+    "velocity": 841,
+    "delta": 171,
+    "age_days": 8.5,
     "description": "",
     "new": false
    },
@@ -145,10 +104,10 @@
     "repo": "rinbayconra1977/mit-institute-free-ai-api",
     "owner": "rinbayconra1977",
     "name": "mit-institute-free-ai-api",
-    "stars": 861,
-    "velocity": 685,
-    "delta": 352,
-    "age_days": 1.3,
+    "stars": 1233,
+    "velocity": 711,
+    "delta": 372,
+    "age_days": 1.7,
     "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-c",
     "new": false
    },
@@ -156,70 +115,58 @@
     "repo": "okimesem1983/blender-ai-mcp-addon",
     "owner": "okimesem1983",
     "name": "blender-ai-mcp-addon",
-    "stars": 841,
-    "velocity": 675,
-    "delta": 336,
-    "age_days": 1.2,
+    "stars": 1215,
+    "velocity": 706,
+    "delta": 374,
+    "age_days": 1.7,
     "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude",
     "new": false
    },
    {
-    "repo": "4lwayz/portwatch-vi",
-    "owner": "4lwayz",
-    "name": "portwatch-vi",
-    "stars": 8547,
-    "velocity": 614,
-    "delta": 52,
-    "age_days": 13.9,
-    "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "repo": "openai/mcpfs",
+    "owner": "openai",
+    "name": "mcpfs",
+    "stars": 2051,
+    "velocity": 465,
+    "delta": 661,
+    "age_days": 4.4,
+    "description": "MCP Filesystem Tools",
     "new": false
    },
    {
     "repo": "alesha-pro/llm.asm",
     "owner": "alesha-pro",
     "name": "llm.asm",
-    "stars": 6056,
-    "velocity": 573,
-    "delta": 143,
-    "age_days": 10.6,
+    "stars": 6204,
+    "velocity": 562,
+    "delta": 148,
+    "age_days": 11.0,
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
     "new": false
    },
    {
-    "repo": "GTA-Vl-Port-PC/.github",
-    "owner": "GTA-Vl-Port-PC",
-    "name": ".github",
-    "stars": 713,
-    "velocity": 565,
-    "delta": null,
-    "age_days": 1.3,
-    "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse ",
+    "repo": "open-embodied/deephand",
+    "owner": "open-embodied",
+    "name": "deephand",
+    "stars": 1080,
+    "velocity": 99,
+    "delta": 547,
+    "age_days": 10.9,
+    "description": "DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源",
     "new": true,
     "variants": [
-     "github",
-     "gta-vl-port-pc github",
-     "gta github"
+     "deephand",
+     "open-embodied deephand"
     ]
-   },
-   {
-    "repo": "luka0x12/Lyra",
-    "owner": "luka0x12",
-    "name": "Lyra",
-    "stars": 1628,
-    "velocity": 540,
-    "delta": 112,
-    "age_days": 3.0,
-    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
-    "new": false
    },
    {
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 5630,
-    "velocity": 539,
-    "delta": 69,
-    "age_days": 10.4,
+    "stars": 5708,
+    "velocity": 523,
+    "delta": 78,
+    "age_days": 10.9,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
     "new": false
    },
@@ -227,75 +174,87 @@
     "repo": "gary23w/f-ck_data_brokers",
     "owner": "gary23w",
     "name": "f-ck_data_brokers",
-    "stars": 4676,
-    "velocity": 512,
-    "delta": 66,
-    "age_days": 9.1,
+    "stars": 4728,
+    "velocity": 492,
+    "delta": 52,
+    "age_days": 9.6,
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+    "new": false
+   },
+   {
+    "repo": "luka0x12/Lyra",
+    "owner": "luka0x12",
+    "name": "Lyra",
+    "stars": 1664,
+    "velocity": 477,
+    "delta": 36,
+    "age_days": 3.5,
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
     "new": false
    },
    {
     "repo": "Reukix/Reloc",
     "owner": "Reukix",
     "name": "Reloc",
-    "stars": 4907,
-    "velocity": 483,
-    "delta": 27,
-    "age_days": 10.2,
+    "stars": 4940,
+    "velocity": 465,
+    "delta": 33,
+    "age_days": 10.6,
     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
     "new": false
    },
    {
-    "repo": "EL4CTEO/fast-anything",
-    "owner": "EL4CTEO",
-    "name": "fast-anything",
-    "stars": 6642,
-    "velocity": 465,
-    "delta": 109,
-    "age_days": 14.3,
-    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p",
+    "repo": "GTA-Vl-Port-PC/.github",
+    "owner": "GTA-Vl-Port-PC",
+    "name": ".github",
+    "stars": 713,
+    "velocity": 410,
+    "delta": 0,
+    "age_days": 1.7,
+    "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse ",
     "new": false
+   },
+   {
+    "repo": "coytx/gora",
+    "owner": "coytx",
+    "name": "gora",
+    "stars": 387,
+    "velocity": 387,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+    "new": true,
+    "variants": [
+     "gora",
+     "coytx gora"
+    ]
    }
   ],
   "terms": [
    {
-    "term": "larp",
+    "term": "deephand",
     "recent": 1,
     "variants": [
-     "larp",
-     "gamingwithhomie larp"
+     "deephand",
+     "open-embodied deephand"
     ],
-    "repo": "gamingwithhomie/larp",
-    "note": "GitHub breakout gamingwithhomie/larp ★1165 (1165/day)",
+    "repo": "open-embodied/deephand",
+    "note": "GitHub breakout open-embodied/deephand ★1080 (99/day, +547 in a day)",
     "examples": [
-     "gamingwithhomie/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi"
+     "open-embodied/deephand: DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源"
     ]
    },
    {
-    "term": "mcpfs",
+    "term": "gora",
     "recent": 1,
     "variants": [
-     "mcpfs",
-     "openai mcpfs"
+     "gora",
+     "coytx gora"
     ],
-    "repo": "openai/mcpfs",
-    "note": "GitHub breakout openai/mcpfs ★1390 (354/day, +886 in a day)",
+    "repo": "coytx/gora",
+    "note": "GitHub breakout coytx/gora ★387 (387/day)",
     "examples": [
-     "openai/mcpfs: MCP Filesystem Tools"
-    ]
-   },
-   {
-    "term": "github",
-    "recent": 1,
-    "variants": [
-     "github",
-     "gta-vl-port-pc github",
-     "gta github"
-    ],
-    "repo": "GTA-Vl-Port-PC/.github",
-    "note": "GitHub breakout GTA-Vl-Port-PC/.github ★713 (565/day)",
-    "examples": [
-     "GTA-Vl-Port-PC/.github: Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse "
+     "coytx/gora: A whole AI team. In one app, on your server. Made in Armenia and Russia."
     ]
    }
   ],
@@ -324,7 +283,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 289,
+  "pending": 291,
   "window_days": 60
  },
  "keywords": {
