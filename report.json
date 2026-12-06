@@ -1,43 +1,121 @@
 {
  "leads": [
   {
-   "term": "deephand",
+   "term": "qwen image 2.1",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout open-embodied/deephand ★1080 (99/day, +547 in a day)"
+    "Hugging Face Spaces: new at #50"
    ],
    "examples": [
-    "open-embodied/deephand: DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源"
+    "xyzanonimous5/Qwen-Image-2.1-Studio (gradio, ♥113)"
    ],
-   "variants": [
-    "deephand",
-    "open-embodied deephand"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "open-embodied/deephand",
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "qwen4 gsq rco",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #10"
+   ],
+   "examples": [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (text-generation, ♥414)"
+   ],
+   "variants": [],
+   "posts": [],
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "gora",
+   "term": "skills",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout coytx/gora ★387 (387/day)"
+    "GitHub breakout ibelick/skills ★1616 (247/day, +1054 in a day)"
    ],
    "examples": [
-    "coytx/gora: A whole AI team. In one app, on your server. Made in Armenia and Russia."
+    "ibelick/skills: Making things with agents."
    ],
    "variants": [
-    "gora",
-    "coytx gora"
+    "skills",
+    "ibelick skills",
+    "julien skills"
    ],
    "posts": [],
-   "repo": "coytx/gora",
+   "repo": "ibelick/skills",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "game anything",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout HKUDS/Game-Anything ★512 (512/day)"
+   ],
+   "examples": [
+    "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything"
+   ],
+   "variants": [
+    "game anything",
+    "hkuds game anything"
+   ],
+   "posts": [],
+   "repo": "HKUDS/Game-Anything",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "vphone windows",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout atomsprout/vphone-windows ★485 (485/day)"
+   ],
+   "examples": [
+    "atomsprout/vphone-windows: Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+   ],
+   "variants": [
+    "vphone windows",
+    "atomsprout vphone windows"
+   ],
+   "posts": [],
+   "repo": "atomsprout/vphone-windows",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "formal papers",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout google-deepmind/formal-papers ★808 (374/day, +347 in a day)"
+   ],
+   "examples": [
+    "google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
+   ],
+   "variants": [
+    "formal papers",
+    "google-deepmind formal papers",
+    "google formal papers"
+   ],
+   "posts": [],
+   "repo": "google-deepmind/formal-papers",
    "known": "",
    "format": "text",
    "one_click": null
@@ -48,7 +126,28 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "qwen4 gsq rco",
+    "rank": 10,
+    "copies": 1,
+    "examples": [
+     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (text-generation, ♥414)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #10"
+   },
+   {
+    "term": "qwen image 2.1",
+    "rank": 50,
+    "copies": 1,
+    "examples": [
+     "xyzanonimous5/Qwen-Image-2.1-Studio (gradio, ♥113)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #50"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -60,10 +159,10 @@
     "repo": "gamingwithhomie/larp",
     "owner": "gamingwithhomie",
     "name": "larp",
-    "stars": 3286,
-    "velocity": 3286,
-    "delta": 2121,
-    "age_days": 1.0,
+    "stars": 5312,
+    "velocity": 3752,
+    "delta": 2026,
+    "age_days": 1.4,
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
     "new": false
    },
@@ -71,21 +170,37 @@
     "repo": "wrong-nebula/forma",
     "owner": "wrong-nebula",
     "name": "forma",
-    "stars": 10389,
-    "velocity": 2883,
-    "delta": 862,
-    "age_days": 3.6,
+    "stars": 11077,
+    "velocity": 2686,
+    "delta": 688,
+    "age_days": 4.1,
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "new": false
+   },
+   {
+    "repo": "ibelick/skills",
+    "owner": "ibelick",
+    "name": "skills",
+    "stars": 1616,
+    "velocity": 247,
+    "delta": 1054,
+    "age_days": 6.5,
+    "description": "Making things with agents.",
+    "new": true,
+    "variants": [
+     "skills",
+     "ibelick skills",
+     "julien skills"
+    ]
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 3918,
-    "velocity": 979,
-    "delta": 246,
-    "age_days": 4.0,
+    "stars": 4349,
+    "velocity": 962,
+    "delta": 431,
+    "age_days": 4.5,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "new": false
    },
@@ -93,168 +208,190 @@
     "repo": "nvdriver/nvdriver",
     "owner": "nvdriver",
     "name": "nvdriver",
-    "stars": 7144,
-    "velocity": 841,
-    "delta": 171,
-    "age_days": 8.5,
+    "stars": 7311,
+    "velocity": 811,
+    "delta": 167,
+    "age_days": 9.0,
     "description": "",
-    "new": false
-   },
-   {
-    "repo": "rinbayconra1977/mit-institute-free-ai-api",
-    "owner": "rinbayconra1977",
-    "name": "mit-institute-free-ai-api",
-    "stars": 1233,
-    "velocity": 711,
-    "delta": 372,
-    "age_days": 1.7,
-    "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-c",
     "new": false
    },
    {
     "repo": "okimesem1983/blender-ai-mcp-addon",
     "owner": "okimesem1983",
     "name": "blender-ai-mcp-addon",
-    "stars": 1215,
-    "velocity": 706,
-    "delta": 374,
-    "age_days": 1.7,
+    "stars": 1577,
+    "velocity": 703,
+    "delta": 362,
+    "age_days": 2.2,
     "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude",
-    "new": false
-   },
-   {
-    "repo": "openai/mcpfs",
-    "owner": "openai",
-    "name": "mcpfs",
-    "stars": 2051,
-    "velocity": 465,
-    "delta": 661,
-    "age_days": 4.4,
-    "description": "MCP Filesystem Tools",
     "new": false
    },
    {
     "repo": "alesha-pro/llm.asm",
     "owner": "alesha-pro",
     "name": "llm.asm",
-    "stars": 6204,
-    "velocity": 562,
-    "delta": 148,
-    "age_days": 11.0,
+    "stars": 6348,
+    "velocity": 549,
+    "delta": 144,
+    "age_days": 11.6,
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
     "new": false
    },
    {
-    "repo": "open-embodied/deephand",
-    "owner": "open-embodied",
-    "name": "deephand",
-    "stars": 1080,
-    "velocity": 99,
-    "delta": 547,
-    "age_days": 10.9,
-    "description": "DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源",
+    "repo": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "name": "Game-Anything",
+    "stars": 512,
+    "velocity": 512,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Game-Anything: Play Games. Learn Anything",
     "new": true,
     "variants": [
-     "deephand",
-     "open-embodied deephand"
+     "game anything",
+     "hkuds game anything"
     ]
    },
    {
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 5708,
-    "velocity": 523,
-    "delta": 78,
-    "age_days": 10.9,
+    "stars": 5806,
+    "velocity": 508,
+    "delta": 98,
+    "age_days": 11.4,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
     "new": false
+   },
+   {
+    "repo": "openai/mcpfs",
+    "owner": "openai",
+    "name": "mcpfs",
+    "stars": 2488,
+    "velocity": 505,
+    "delta": 437,
+    "age_days": 4.9,
+    "description": "MCP Filesystem Tools",
+    "new": false
+   },
+   {
+    "repo": "atomsprout/vphone-windows",
+    "owner": "atomsprout",
+    "name": "vphone-windows",
+    "stars": 485,
+    "velocity": 485,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "new": true,
+    "variants": [
+     "vphone windows",
+     "atomsprout vphone windows"
+    ]
    },
    {
     "repo": "gary23w/f-ck_data_brokers",
     "owner": "gary23w",
     "name": "f-ck_data_brokers",
-    "stars": 4728,
-    "velocity": 492,
-    "delta": 52,
-    "age_days": 9.6,
+    "stars": 4814,
+    "velocity": 475,
+    "delta": 86,
+    "age_days": 10.1,
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
-    "new": false
-   },
-   {
-    "repo": "luka0x12/Lyra",
-    "owner": "luka0x12",
-    "name": "Lyra",
-    "stars": 1664,
-    "velocity": 477,
-    "delta": 36,
-    "age_days": 3.5,
-    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
     "new": false
    },
    {
     "repo": "Reukix/Reloc",
     "owner": "Reukix",
     "name": "Reloc",
-    "stars": 4940,
-    "velocity": 465,
-    "delta": 33,
-    "age_days": 10.6,
+    "stars": 4982,
+    "velocity": 447,
+    "delta": 42,
+    "age_days": 11.2,
     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
     "new": false
    },
    {
-    "repo": "GTA-Vl-Port-PC/.github",
-    "owner": "GTA-Vl-Port-PC",
-    "name": ".github",
-    "stars": 713,
-    "velocity": 410,
-    "delta": 0,
-    "age_days": 1.7,
-    "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse ",
+    "repo": "luka0x12/Lyra",
+    "owner": "luka0x12",
+    "name": "Lyra",
+    "stars": 1709,
+    "velocity": 426,
+    "delta": 45,
+    "age_days": 4.0,
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
     "new": false
    },
    {
-    "repo": "coytx/gora",
-    "owner": "coytx",
-    "name": "gora",
-    "stars": 387,
-    "velocity": 387,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+    "repo": "google-deepmind/formal-papers",
+    "owner": "google-deepmind",
+    "name": "formal-papers",
+    "stars": 808,
+    "velocity": 374,
+    "delta": 347,
+    "age_days": 2.2,
+    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
     "new": true,
     "variants": [
-     "gora",
-     "coytx gora"
+     "formal papers",
+     "google-deepmind formal papers",
+     "google formal papers"
     ]
    }
   ],
   "terms": [
    {
-    "term": "deephand",
+    "term": "skills",
     "recent": 1,
     "variants": [
-     "deephand",
-     "open-embodied deephand"
+     "skills",
+     "ibelick skills",
+     "julien skills"
     ],
-    "repo": "open-embodied/deephand",
-    "note": "GitHub breakout open-embodied/deephand ★1080 (99/day, +547 in a day)",
+    "repo": "ibelick/skills",
+    "note": "GitHub breakout ibelick/skills ★1616 (247/day, +1054 in a day)",
     "examples": [
-     "open-embodied/deephand: DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源"
+     "ibelick/skills: Making things with agents."
     ]
    },
    {
-    "term": "gora",
+    "term": "game anything",
     "recent": 1,
     "variants": [
-     "gora",
-     "coytx gora"
+     "game anything",
+     "hkuds game anything"
     ],
-    "repo": "coytx/gora",
-    "note": "GitHub breakout coytx/gora ★387 (387/day)",
+    "repo": "HKUDS/Game-Anything",
+    "note": "GitHub breakout HKUDS/Game-Anything ★512 (512/day)",
     "examples": [
-     "coytx/gora: A whole AI team. In one app, on your server. Made in Armenia and Russia."
+     "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything"
+    ]
+   },
+   {
+    "term": "vphone windows",
+    "recent": 1,
+    "variants": [
+     "vphone windows",
+     "atomsprout vphone windows"
+    ],
+    "repo": "atomsprout/vphone-windows",
+    "note": "GitHub breakout atomsprout/vphone-windows ★485 (485/day)",
+    "examples": [
+     "atomsprout/vphone-windows: Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+    ]
+   },
+   {
+    "term": "formal papers",
+    "recent": 1,
+    "variants": [
+     "formal papers",
+     "google-deepmind formal papers",
+     "google formal papers"
+    ],
+    "repo": "google-deepmind/formal-papers",
+    "note": "GitHub breakout google-deepmind/formal-papers ★808 (374/day, +347 in a day)",
+    "examples": [
+     "google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
     ]
    }
   ],
@@ -283,7 +420,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 291,
+  "pending": 296,
   "window_days": 60
  },
  "keywords": {
