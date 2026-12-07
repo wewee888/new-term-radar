@@ -1,121 +1,66 @@
 {
  "leads": [
   {
-   "term": "qwen image 2.1",
+   "term": "pixelcore",
    "kinds": [
-    "hf"
+    "breakout"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #50"
+    "GitHub breakout xikhar/pixelcore ★1176 (350/day, +405 in a day)"
    ],
    "examples": [
-    "xyzanonimous5/Qwen-Image-2.1-Studio (gradio, ♥113)"
+    "xikhar/pixelcore: An Agent Skill for making pixel art games and animations"
    ],
-   "variants": [],
+   "variants": [
+    "pixelcore",
+    "xikhar pixelcore",
+    "shikhar pixelcore"
+   ],
    "posts": [],
+   "repo": "xikhar/pixelcore",
    "known": "",
-   "format": "image",
+   "format": "video",
    "one_click": null
   },
   {
-   "term": "qwen4 gsq rco",
+   "term": "larp",
    "kinds": [
-    "hf"
+    "breakout"
    ],
    "signals": [
-    "Hugging Face: new at #10"
+    "GitHub breakout larpcity/larp ★7181 (3713/day)"
    ],
    "examples": [
-    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (text-generation, ♥414)"
+    "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi"
    ],
-   "variants": [],
+   "variants": [
+    "larp",
+    "larpcity larp"
+   ],
    "posts": [],
+   "repo": "larpcity/larp",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "skills",
+   "term": "nedo",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout ibelick/skills ★1616 (247/day, +1054 in a day)"
+    "GitHub breakout zhojyu/nedo ★780 (78/day, +416 in a day)"
    ],
    "examples": [
-    "ibelick/skills: Making things with agents."
+    "zhojyu/nedo: Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver."
    ],
    "variants": [
-    "skills",
-    "ibelick skills",
-    "julien skills"
+    "nedo",
+    "zhojyu nedo",
+    "zhou nedo"
    ],
    "posts": [],
-   "repo": "ibelick/skills",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "game anything",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout HKUDS/Game-Anything ★512 (512/day)"
-   ],
-   "examples": [
-    "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything"
-   ],
-   "variants": [
-    "game anything",
-    "hkuds game anything"
-   ],
-   "posts": [],
-   "repo": "HKUDS/Game-Anything",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "vphone windows",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout atomsprout/vphone-windows ★485 (485/day)"
-   ],
-   "examples": [
-    "atomsprout/vphone-windows: Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
-   ],
-   "variants": [
-    "vphone windows",
-    "atomsprout vphone windows"
-   ],
-   "posts": [],
-   "repo": "atomsprout/vphone-windows",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "formal papers",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout google-deepmind/formal-papers ★808 (374/day, +347 in a day)"
-   ],
-   "examples": [
-    "google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
-   ],
-   "variants": [
-    "formal papers",
-    "google-deepmind formal papers",
-    "google formal papers"
-   ],
-   "posts": [],
-   "repo": "google-deepmind/formal-papers",
+   "repo": "zhojyu/nedo",
    "known": "",
    "format": "text",
    "one_click": null
@@ -126,28 +71,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "qwen4 gsq rco",
-    "rank": 10,
-    "copies": 1,
-    "examples": [
-     "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (text-generation, ♥414)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #10"
-   },
-   {
-    "term": "qwen image 2.1",
-    "rank": 50,
-    "copies": 1,
-    "examples": [
-     "xyzanonimous5/Qwen-Image-2.1-Studio (gradio, ♥113)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #50"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -156,51 +80,50 @@
   "first_run": false,
   "repos": [
    {
-    "repo": "gamingwithhomie/larp",
-    "owner": "gamingwithhomie",
+    "repo": "larpcity/larp",
+    "owner": "larpcity",
     "name": "larp",
-    "stars": 5312,
-    "velocity": 3752,
-    "delta": 2026,
-    "age_days": 1.4,
+    "stars": 7181,
+    "velocity": 3713,
+    "delta": null,
+    "age_days": 1.9,
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
-    "new": false
+    "new": true,
+    "variants": [
+     "larp",
+     "larpcity larp"
+    ]
    },
    {
     "repo": "wrong-nebula/forma",
     "owner": "wrong-nebula",
     "name": "forma",
-    "stars": 11077,
-    "velocity": 2686,
-    "delta": 688,
-    "age_days": 4.1,
+    "stars": 11893,
+    "velocity": 2562,
+    "delta": 816,
+    "age_days": 4.6,
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "new": false
    },
    {
-    "repo": "ibelick/skills",
-    "owner": "ibelick",
-    "name": "skills",
-    "stars": 1616,
-    "velocity": 247,
-    "delta": 1054,
-    "age_days": 6.5,
-    "description": "Making things with agents.",
-    "new": true,
-    "variants": [
-     "skills",
-     "ibelick skills",
-     "julien skills"
-    ]
+    "repo": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "name": "Game-Anything",
+    "stars": 1395,
+    "velocity": 1181,
+    "delta": 883,
+    "age_days": 1.2,
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "new": false
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 4349,
-    "velocity": 962,
-    "delta": 431,
-    "age_days": 4.5,
+    "stars": 4700,
+    "velocity": 933,
+    "delta": 351,
+    "age_days": 5.0,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "new": false
    },
@@ -208,10 +131,10 @@
     "repo": "nvdriver/nvdriver",
     "owner": "nvdriver",
     "name": "nvdriver",
-    "stars": 7311,
-    "velocity": 811,
-    "delta": 167,
-    "age_days": 9.0,
+    "stars": 7422,
+    "velocity": 778,
+    "delta": 111,
+    "age_days": 9.5,
     "description": "",
     "new": false
    },
@@ -219,84 +142,76 @@
     "repo": "okimesem1983/blender-ai-mcp-addon",
     "owner": "okimesem1983",
     "name": "blender-ai-mcp-addon",
-    "stars": 1577,
-    "velocity": 703,
-    "delta": 362,
-    "age_days": 2.2,
+    "stars": 1581,
+    "velocity": 573,
+    "delta": 4,
+    "age_days": 2.8,
     "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude",
-    "new": false
-   },
-   {
-    "repo": "alesha-pro/llm.asm",
-    "owner": "alesha-pro",
-    "name": "llm.asm",
-    "stars": 6348,
-    "velocity": 549,
-    "delta": 144,
-    "age_days": 11.6,
-    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
-    "new": false
-   },
-   {
-    "repo": "HKUDS/Game-Anything",
-    "owner": "HKUDS",
-    "name": "Game-Anything",
-    "stars": 512,
-    "velocity": 512,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "new": true,
-    "variants": [
-     "game anything",
-     "hkuds game anything"
-    ]
-   },
-   {
-    "repo": "nexu-io/opengame",
-    "owner": "nexu-io",
-    "name": "opengame",
-    "stars": 5806,
-    "velocity": 508,
-    "delta": 98,
-    "age_days": 11.4,
-    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
-    "new": false
-   },
-   {
-    "repo": "openai/mcpfs",
-    "owner": "openai",
-    "name": "mcpfs",
-    "stars": 2488,
-    "velocity": 505,
-    "delta": 437,
-    "age_days": 4.9,
-    "description": "MCP Filesystem Tools",
     "new": false
    },
    {
     "repo": "atomsprout/vphone-windows",
     "owner": "atomsprout",
     "name": "vphone-windows",
-    "stars": 485,
-    "velocity": 485,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 719,
+    "velocity": 558,
+    "delta": 234,
+    "age_days": 1.3,
     "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "new": true,
-    "variants": [
-     "vphone windows",
-     "atomsprout vphone windows"
-    ]
+    "new": false
+   },
+   {
+    "repo": "alesha-pro/llm.asm",
+    "owner": "alesha-pro",
+    "name": "llm.asm",
+    "stars": 6480,
+    "velocity": 536,
+    "delta": 132,
+    "age_days": 12.1,
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
+    "new": false
+   },
+   {
+    "repo": "ibelick/skills",
+    "owner": "ibelick",
+    "name": "skills",
+    "stars": 2122,
+    "velocity": 301,
+    "delta": 506,
+    "age_days": 7.1,
+    "description": "Making things with agents.",
+    "new": false
+   },
+   {
+    "repo": "openai/mcpfs",
+    "owner": "openai",
+    "name": "mcpfs",
+    "stars": 2751,
+    "velocity": 505,
+    "delta": 263,
+    "age_days": 5.4,
+    "description": "MCP Filesystem Tools",
+    "new": false
+   },
+   {
+    "repo": "nexu-io/opengame",
+    "owner": "nexu-io",
+    "name": "opengame",
+    "stars": 5947,
+    "velocity": 497,
+    "delta": 141,
+    "age_days": 12.0,
+    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+    "new": false
    },
    {
     "repo": "gary23w/f-ck_data_brokers",
     "owner": "gary23w",
     "name": "f-ck_data_brokers",
-    "stars": 4814,
-    "velocity": 475,
-    "delta": 86,
-    "age_days": 10.1,
+    "stars": 4870,
+    "velocity": 457,
+    "delta": 56,
+    "age_days": 10.7,
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
     "new": false
    },
@@ -304,94 +219,86 @@
     "repo": "Reukix/Reloc",
     "owner": "Reukix",
     "name": "Reloc",
-    "stars": 4982,
-    "velocity": 447,
-    "delta": 42,
-    "age_days": 11.2,
+    "stars": 5019,
+    "velocity": 430,
+    "delta": 37,
+    "age_days": 11.7,
     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
     "new": false
    },
    {
-    "repo": "luka0x12/Lyra",
-    "owner": "luka0x12",
-    "name": "Lyra",
-    "stars": 1709,
-    "velocity": 426,
-    "delta": 45,
-    "age_days": 4.0,
-    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
-    "new": false
-   },
-   {
-    "repo": "google-deepmind/formal-papers",
-    "owner": "google-deepmind",
-    "name": "formal-papers",
-    "stars": 808,
-    "velocity": 374,
-    "delta": 347,
-    "age_days": 2.2,
-    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "repo": "zhojyu/nedo",
+    "owner": "zhojyu",
+    "name": "nedo",
+    "stars": 780,
+    "velocity": 78,
+    "delta": 416,
+    "age_days": 10.0,
+    "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
     "new": true,
     "variants": [
-     "formal papers",
-     "google-deepmind formal papers",
-     "google formal papers"
+     "nedo",
+     "zhojyu nedo",
+     "zhou nedo"
+    ]
+   },
+   {
+    "repo": "xikhar/pixelcore",
+    "owner": "xikhar",
+    "name": "pixelcore",
+    "stars": 1176,
+    "velocity": 350,
+    "delta": 405,
+    "age_days": 3.4,
+    "description": "An Agent Skill for making pixel art games and animations",
+    "new": true,
+    "variants": [
+     "pixelcore",
+     "xikhar pixelcore",
+     "shikhar pixelcore"
     ]
    }
   ],
   "terms": [
    {
-    "term": "skills",
+    "term": "larp",
     "recent": 1,
     "variants": [
-     "skills",
-     "ibelick skills",
-     "julien skills"
+     "larp",
+     "larpcity larp"
     ],
-    "repo": "ibelick/skills",
-    "note": "GitHub breakout ibelick/skills ★1616 (247/day, +1054 in a day)",
+    "repo": "larpcity/larp",
+    "note": "GitHub breakout larpcity/larp ★7181 (3713/day)",
     "examples": [
-     "ibelick/skills: Making things with agents."
+     "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi"
     ]
    },
    {
-    "term": "game anything",
+    "term": "nedo",
     "recent": 1,
     "variants": [
-     "game anything",
-     "hkuds game anything"
+     "nedo",
+     "zhojyu nedo",
+     "zhou nedo"
     ],
-    "repo": "HKUDS/Game-Anything",
-    "note": "GitHub breakout HKUDS/Game-Anything ★512 (512/day)",
+    "repo": "zhojyu/nedo",
+    "note": "GitHub breakout zhojyu/nedo ★780 (78/day, +416 in a day)",
     "examples": [
-     "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything"
+     "zhojyu/nedo: Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver."
     ]
    },
    {
-    "term": "vphone windows",
+    "term": "pixelcore",
     "recent": 1,
     "variants": [
-     "vphone windows",
-     "atomsprout vphone windows"
+     "pixelcore",
+     "xikhar pixelcore",
+     "shikhar pixelcore"
     ],
-    "repo": "atomsprout/vphone-windows",
-    "note": "GitHub breakout atomsprout/vphone-windows ★485 (485/day)",
+    "repo": "xikhar/pixelcore",
+    "note": "GitHub breakout xikhar/pixelcore ★1176 (350/day, +405 in a day)",
     "examples": [
-     "atomsprout/vphone-windows: Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
-    ]
-   },
-   {
-    "term": "formal papers",
-    "recent": 1,
-    "variants": [
-     "formal papers",
-     "google-deepmind formal papers",
-     "google formal papers"
-    ],
-    "repo": "google-deepmind/formal-papers",
-    "note": "GitHub breakout google-deepmind/formal-papers ★808 (374/day, +347 in a day)",
-    "examples": [
-     "google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
+     "xikhar/pixelcore: An Agent Skill for making pixel art games and animations"
     ]
    }
   ],
@@ -420,7 +327,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 296,
+  "pending": 298,
   "window_days": 60
  },
  "keywords": {
