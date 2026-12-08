@@ -1,161 +1,121 @@
 {
  "leads": [
   {
+   "term": "majorana 1",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #37"
+   ],
+   "examples": [
+    "SyzygyResearch/Majorana-1 (image-text-to-text, ♥112)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "cadence",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #44"
+   ],
+   "examples": [
+    "abhisheke203/cadence-9b (text-generation, ♥104)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
    "term": "vidu s3",
    "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #34"
-   ],
-   "examples": [
-    "GensPI/Vidu-S3 (image-to-video, ♥120)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "cohere transcribe 2.0",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #12"
-   ],
-   "examples": [
-    "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition, ♥237)",
-    "CohereLabs/cohere-transcribe-2.0 (gradio, ♥28)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "voice",
-   "one_click": null
-  },
-  {
-   "term": "cohere transcribe 2.0 nano",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #39"
-   ],
-   "examples": [
-    "CohereLabs/cohere-transcribe-2.0-nano (automatic-speech-recognition, ♥108)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "voice",
-   "one_click": null
-  },
-  {
-   "term": "sculta",
-   "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout wrong-nebula/sculta ★12870 (2400/day)"
+    "GitHub breakout shengshu-ai/Vidu-S3 ★845 (575/day)"
    ],
    "examples": [
-    "wrong-nebula/sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+    "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
    ],
    "variants": [
-    "sculta",
-    "wrong-nebula sculta",
-    "nebula sculta"
+    "vidu s3",
+    "shengshu-ai vidu s3",
+    "genspi vidu s3"
    ],
    "posts": [],
-   "repo": "wrong-nebula/sculta",
+   "repo": "shengshu-ai/Vidu-S3",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "mflashkv",
+   "term": "awesome claude trading",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout MiniMax-AI/MFlashKV ★1687 (590/day, +1036 in a day)"
+    "GitHub breakout RitOnchain/awesome-claude-trading ★500 (500/day)"
    ],
    "examples": [
-    "MiniMax-AI/MFlashKV: "
+    "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources."
    ],
    "variants": [
-    "mflashkv",
-    "minimax-ai mflashkv",
-    "minimax mflashkv"
+    "awesome claude trading",
+    "ritonchain awesome claude trading",
+    "venus awesome claude trading"
    ],
    "posts": [],
-   "repo": "MiniMax-AI/MFlashKV",
+   "repo": "RitOnchain/awesome-claude-trading",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "meshmuse",
+   "term": "nano banana 3 api",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout liebridunin1973/meshmuse ★458 (430/day)"
+    "GitHub breakout bunnymarcus/nano-banana-3-api ★434 (434/day)"
    ],
    "examples": [
-    "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y"
+    "bunnymarcus/nano-banana-3-api: 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran"
    ],
    "variants": [
-    "meshmuse",
-    "liebridunin1973 meshmuse"
+    "nano banana 3 api",
+    "bunnymarcus nano banana 3 api"
    ],
    "posts": [],
-   "repo": "liebridunin1973/meshmuse",
+   "repo": "bunnymarcus/nano-banana-3-api",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "rust blender mcp",
+   "term": "quadsmith",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout EL4CTEO/rust-blender-mcp ★780 (181/day, +420 in a day)"
+    "GitHub breakout righrasliastif1987/quadsmith ★635 (422/day)"
    ],
    "examples": [
-    "EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls."
+    "righrasliastif1987/quadsmith: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p"
    ],
    "variants": [
-    "rust blender mcp",
-    "el4cteo rust blender mcp"
+    "quadsmith",
+    "righrasliastif1987 quadsmith"
    ],
    "posts": [],
-   "repo": "EL4CTEO/rust-blender-mcp",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "zword",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout sai2fast/zword ★409 (409/day)"
-   ],
-   "examples": [
-    "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o"
-   ],
-   "variants": [
-    "zword",
-    "sai2fast zword",
-    "patrick zword"
-   ],
-   "posts": [],
-   "repo": "sai2fast/zword",
+   "repo": "righrasliastif1987/quadsmith",
    "known": "",
    "format": "text",
    "one_click": null
@@ -168,35 +128,24 @@
   "first_run": false,
   "terms": [
    {
-    "term": "cohere transcribe 2.0",
-    "rank": 12,
+    "term": "majorana 1",
+    "rank": 37,
     "copies": 1,
     "examples": [
-     "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition, ♥237)",
-     "CohereLabs/cohere-transcribe-2.0 (gradio, ♥28)"
+     "SyzygyResearch/Majorana-1 (image-text-to-text, ♥112)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #12"
+    "note": "Hugging Face: new at #37"
    },
    {
-    "term": "vidu s3",
-    "rank": 34,
+    "term": "cadence",
+    "rank": 44,
     "copies": 1,
     "examples": [
-     "GensPI/Vidu-S3 (image-to-video, ♥120)"
+     "abhisheke203/cadence-9b (text-generation, ♥104)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #34"
-   },
-   {
-    "term": "cohere transcribe 2.0 nano",
-    "rank": 39,
-    "copies": 1,
-    "examples": [
-     "CohereLabs/cohere-transcribe-2.0-nano (automatic-speech-recognition, ♥108)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #39"
+    "note": "Hugging Face: new at #44"
    }
   ],
   "models": 100,
@@ -210,10 +159,10 @@
     "repo": "larpcity/larp",
     "owner": "larpcity",
     "name": "larp",
-    "stars": 9541,
-    "velocity": 3596,
-    "delta": 2360,
-    "age_days": 2.7,
+    "stars": 11969,
+    "velocity": 3387,
+    "delta": 2428,
+    "age_days": 3.5,
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
     "new": false
    },
@@ -221,97 +170,119 @@
     "repo": "wrong-nebula/sculta",
     "owner": "wrong-nebula",
     "name": "sculta",
-    "stars": 12870,
-    "velocity": 2400,
-    "delta": null,
-    "age_days": 5.4,
-    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "new": true,
-    "variants": [
-     "sculta",
-     "wrong-nebula sculta",
-     "nebula sculta"
-    ]
+    "stars": 13950,
+    "velocity": 2235,
+    "delta": 1080,
+    "age_days": 6.2,
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
+    "new": false
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 2547,
-    "velocity": 1340,
-    "delta": 1152,
-    "age_days": 1.9,
+    "stars": 3553,
+    "velocity": 1278,
+    "delta": 1006,
+    "age_days": 2.8,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
-   },
-   {
-    "repo": "MiniMax-AI/MFlashKV",
-    "owner": "MiniMax-AI",
-    "name": "MFlashKV",
-    "stars": 1687,
-    "velocity": 590,
-    "delta": 1036,
-    "age_days": 2.9,
-    "description": "",
-    "new": true,
-    "variants": [
-     "mflashkv",
-     "minimax-ai mflashkv",
-     "minimax mflashkv"
-    ]
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 5142,
-    "velocity": 893,
-    "delta": 442,
-    "age_days": 5.8,
+    "stars": 5743,
+    "velocity": 865,
+    "delta": 601,
+    "age_days": 6.6,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "new": false
+   },
+   {
+    "repo": "sai2fast/zword",
+    "owner": "sai2fast",
+    "name": "zword",
+    "stars": 1251,
+    "velocity": 732,
+    "delta": 842,
+    "age_days": 1.7,
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
     "new": false
    },
    {
     "repo": "nvdriver/nvdriver",
     "owner": "nvdriver",
     "name": "nvdriver",
-    "stars": 7591,
-    "velocity": 740,
-    "delta": 169,
-    "age_days": 10.3,
+    "stars": 7735,
+    "velocity": 695,
+    "delta": 144,
+    "age_days": 11.1,
     "description": "",
     "new": false
+   },
+   {
+    "repo": "MiniMax-AI/MFlashKV",
+    "owner": "MiniMax-AI",
+    "name": "MFlashKV",
+    "stars": 2356,
+    "velocity": 630,
+    "delta": 669,
+    "age_days": 3.7,
+    "description": "",
+    "new": false
+   },
+   {
+    "repo": "shengshu-ai/Vidu-S3",
+    "owner": "shengshu-ai",
+    "name": "Vidu-S3",
+    "stars": 845,
+    "velocity": 575,
+    "delta": null,
+    "age_days": 1.5,
+    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+    "new": true,
+    "variants": [
+     "vidu s3",
+     "shengshu-ai vidu s3",
+     "genspi vidu s3"
+    ]
+   },
+   {
+    "repo": "RitOnchain/awesome-claude-trading",
+    "owner": "RitOnchain",
+    "name": "awesome-claude-trading",
+    "stars": 500,
+    "velocity": 500,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Curated list of awesome Claude trading resources.",
+    "new": true,
+    "variants": [
+     "awesome claude trading",
+     "ritonchain awesome claude trading",
+     "venus awesome claude trading"
+    ]
    },
    {
     "repo": "alesha-pro/llm.asm",
     "owner": "alesha-pro",
     "name": "llm.asm",
-    "stars": 6590,
-    "velocity": 515,
-    "delta": 110,
-    "age_days": 12.8,
+    "stars": 6741,
+    "velocity": 493,
+    "delta": 151,
+    "age_days": 13.7,
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
-    "new": false
-   },
-   {
-    "repo": "atomsprout/vphone-windows",
-    "owner": "atomsprout",
-    "name": "vphone-windows",
-    "stars": 999,
-    "velocity": 497,
-    "delta": 280,
-    "age_days": 2.0,
-    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "new": false
    },
    {
     "repo": "openai/mcpfs",
     "owner": "openai",
     "name": "mcpfs",
-    "stars": 3015,
-    "velocity": 489,
-    "delta": 264,
-    "age_days": 6.2,
+    "stars": 3302,
+    "velocity": 469,
+    "delta": 287,
+    "age_days": 7.0,
     "description": "MCP Filesystem Tools",
     "new": false
    },
@@ -319,149 +290,108 @@
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 6063,
-    "velocity": 478,
-    "delta": 116,
-    "age_days": 12.7,
+    "stars": 6251,
+    "velocity": 461,
+    "delta": 188,
+    "age_days": 13.6,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
     "new": false
    },
    {
-    "repo": "gary23w/f-ck_data_brokers",
-    "owner": "gary23w",
-    "name": "f-ck_data_brokers",
-    "stars": 4962,
-    "velocity": 436,
-    "delta": 92,
-    "age_days": 11.4,
-    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+    "repo": "atomsprout/vphone-windows",
+    "owner": "atomsprout",
+    "name": "vphone-windows",
+    "stars": 1284,
+    "velocity": 444,
+    "delta": 285,
+    "age_days": 2.9,
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "new": false
    },
    {
-    "repo": "liebridunin1973/meshmuse",
-    "owner": "liebridunin1973",
-    "name": "meshmuse",
-    "stars": 458,
-    "velocity": 430,
-    "delta": null,
-    "age_days": 1.1,
-    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y",
-    "new": true,
-    "variants": [
-     "meshmuse",
-     "liebridunin1973 meshmuse"
-    ]
-   },
-   {
-    "repo": "EL4CTEO/rust-blender-mcp",
-    "owner": "EL4CTEO",
-    "name": "rust-blender-mcp",
-    "stars": 780,
-    "velocity": 181,
-    "delta": 420,
-    "age_days": 4.3,
-    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-    "new": true,
-    "variants": [
-     "rust blender mcp",
-     "el4cteo rust blender mcp"
-    ]
-   },
-   {
-    "repo": "Reukix/Reloc",
-    "owner": "Reukix",
-    "name": "Reloc",
-    "stars": 5065,
-    "velocity": 409,
-    "delta": 46,
-    "age_days": 12.4,
-    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-    "new": false
-   },
-   {
-    "repo": "sai2fast/zword",
-    "owner": "sai2fast",
-    "name": "zword",
-    "stars": 409,
-    "velocity": 409,
+    "repo": "bunnymarcus/nano-banana-3-api",
+    "owner": "bunnymarcus",
+    "name": "nano-banana-3-api",
+    "stars": 434,
+    "velocity": 434,
     "delta": null,
     "age_days": 1.0,
-    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+    "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
     "new": true,
     "variants": [
-     "zword",
-     "sai2fast zword",
-     "patrick zword"
+     "nano banana 3 api",
+     "bunnymarcus nano banana 3 api"
+    ]
+   },
+   {
+    "repo": "righrasliastif1987/quadsmith",
+    "owner": "righrasliastif1987",
+    "name": "quadsmith",
+    "stars": 635,
+    "velocity": 422,
+    "delta": null,
+    "age_days": 1.5,
+    "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+    "new": true,
+    "variants": [
+     "quadsmith",
+     "righrasliastif1987 quadsmith"
     ]
    }
   ],
   "terms": [
    {
-    "term": "sculta",
+    "term": "vidu s3",
     "recent": 1,
     "variants": [
-     "sculta",
-     "wrong-nebula sculta",
-     "nebula sculta"
+     "vidu s3",
+     "shengshu-ai vidu s3",
+     "genspi vidu s3"
     ],
-    "repo": "wrong-nebula/sculta",
-    "note": "GitHub breakout wrong-nebula/sculta ★12870 (2400/day)",
+    "repo": "shengshu-ai/Vidu-S3",
+    "note": "GitHub breakout shengshu-ai/Vidu-S3 ★845 (575/day)",
     "examples": [
-     "wrong-nebula/sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+     "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
     ]
    },
    {
-    "term": "mflashkv",
+    "term": "awesome claude trading",
     "recent": 1,
     "variants": [
-     "mflashkv",
-     "minimax-ai mflashkv",
-     "minimax mflashkv"
+     "awesome claude trading",
+     "ritonchain awesome claude trading",
+     "venus awesome claude trading"
     ],
-    "repo": "MiniMax-AI/MFlashKV",
-    "note": "GitHub breakout MiniMax-AI/MFlashKV ★1687 (590/day, +1036 in a day)",
+    "repo": "RitOnchain/awesome-claude-trading",
+    "note": "GitHub breakout RitOnchain/awesome-claude-trading ★500 (500/day)",
     "examples": [
-     "MiniMax-AI/MFlashKV: "
+     "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources."
     ]
    },
    {
-    "term": "meshmuse",
+    "term": "nano banana 3 api",
     "recent": 1,
     "variants": [
-     "meshmuse",
-     "liebridunin1973 meshmuse"
+     "nano banana 3 api",
+     "bunnymarcus nano banana 3 api"
     ],
-    "repo": "liebridunin1973/meshmuse",
-    "note": "GitHub breakout liebridunin1973/meshmuse ★458 (430/day)",
+    "repo": "bunnymarcus/nano-banana-3-api",
+    "note": "GitHub breakout bunnymarcus/nano-banana-3-api ★434 (434/day)",
     "examples": [
-     "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y"
+     "bunnymarcus/nano-banana-3-api: 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran"
     ]
    },
    {
-    "term": "rust blender mcp",
+    "term": "quadsmith",
     "recent": 1,
     "variants": [
-     "rust blender mcp",
-     "el4cteo rust blender mcp"
+     "quadsmith",
+     "righrasliastif1987 quadsmith"
     ],
-    "repo": "EL4CTEO/rust-blender-mcp",
-    "note": "GitHub breakout EL4CTEO/rust-blender-mcp ★780 (181/day, +420 in a day)",
+    "repo": "righrasliastif1987/quadsmith",
+    "note": "GitHub breakout righrasliastif1987/quadsmith ★635 (422/day)",
     "examples": [
-     "EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls."
-    ]
-   },
-   {
-    "term": "zword",
-    "recent": 1,
-    "variants": [
-     "zword",
-     "sai2fast zword",
-     "patrick zword"
-    ],
-    "repo": "sai2fast/zword",
-    "note": "GitHub breakout sai2fast/zword ★409 (409/day)",
-    "examples": [
-     "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o"
+     "righrasliastif1987/quadsmith: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p"
     ]
    }
   ],
@@ -490,7 +420,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 306,
+  "pending": 311,
   "window_days": 60
  },
  "keywords": {
