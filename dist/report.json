@@ -1,66 +1,161 @@
 {
  "leads": [
   {
-   "term": "pixelcore",
+   "term": "vidu s3",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout xikhar/pixelcore ★1176 (350/day, +405 in a day)"
+    "Hugging Face: new at #34"
    ],
    "examples": [
-    "xikhar/pixelcore: An Agent Skill for making pixel art games and animations"
+    "GensPI/Vidu-S3 (image-to-video, ♥120)"
    ],
-   "variants": [
-    "pixelcore",
-    "xikhar pixelcore",
-    "shikhar pixelcore"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "xikhar/pixelcore",
    "known": "",
    "format": "video",
    "one_click": null
   },
   {
-   "term": "larp",
+   "term": "cohere transcribe 2.0",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #12"
+   ],
+   "examples": [
+    "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition, ♥237)",
+    "CohereLabs/cohere-transcribe-2.0 (gradio, ♥28)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "cohere transcribe 2.0 nano",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #39"
+   ],
+   "examples": [
+    "CohereLabs/cohere-transcribe-2.0-nano (automatic-speech-recognition, ♥108)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "sculta",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout larpcity/larp ★7181 (3713/day)"
+    "GitHub breakout wrong-nebula/sculta ★12870 (2400/day)"
    ],
    "examples": [
-    "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi"
+    "wrong-nebula/sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
    ],
    "variants": [
-    "larp",
-    "larpcity larp"
+    "sculta",
+    "wrong-nebula sculta",
+    "nebula sculta"
    ],
    "posts": [],
-   "repo": "larpcity/larp",
+   "repo": "wrong-nebula/sculta",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "nedo",
+   "term": "mflashkv",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout zhojyu/nedo ★780 (78/day, +416 in a day)"
+    "GitHub breakout MiniMax-AI/MFlashKV ★1687 (590/day, +1036 in a day)"
    ],
    "examples": [
-    "zhojyu/nedo: Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver."
+    "MiniMax-AI/MFlashKV: "
    ],
    "variants": [
-    "nedo",
-    "zhojyu nedo",
-    "zhou nedo"
+    "mflashkv",
+    "minimax-ai mflashkv",
+    "minimax mflashkv"
    ],
    "posts": [],
-   "repo": "zhojyu/nedo",
+   "repo": "MiniMax-AI/MFlashKV",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "meshmuse",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout liebridunin1973/meshmuse ★458 (430/day)"
+   ],
+   "examples": [
+    "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y"
+   ],
+   "variants": [
+    "meshmuse",
+    "liebridunin1973 meshmuse"
+   ],
+   "posts": [],
+   "repo": "liebridunin1973/meshmuse",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "rust blender mcp",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout EL4CTEO/rust-blender-mcp ★780 (181/day, +420 in a day)"
+   ],
+   "examples": [
+    "EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls."
+   ],
+   "variants": [
+    "rust blender mcp",
+    "el4cteo rust blender mcp"
+   ],
+   "posts": [],
+   "repo": "EL4CTEO/rust-blender-mcp",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "zword",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout sai2fast/zword ★409 (409/day)"
+   ],
+   "examples": [
+    "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o"
+   ],
+   "variants": [
+    "zword",
+    "sai2fast zword",
+    "patrick zword"
+   ],
+   "posts": [],
+   "repo": "sai2fast/zword",
    "known": "",
    "format": "text",
    "one_click": null
@@ -71,7 +166,39 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "cohere transcribe 2.0",
+    "rank": 12,
+    "copies": 1,
+    "examples": [
+     "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition, ♥237)",
+     "CohereLabs/cohere-transcribe-2.0 (gradio, ♥28)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #12"
+   },
+   {
+    "term": "vidu s3",
+    "rank": 34,
+    "copies": 1,
+    "examples": [
+     "GensPI/Vidu-S3 (image-to-video, ♥120)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #34"
+   },
+   {
+    "term": "cohere transcribe 2.0 nano",
+    "rank": 39,
+    "copies": 1,
+    "examples": [
+     "CohereLabs/cohere-transcribe-2.0-nano (automatic-speech-recognition, ♥108)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #39"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -83,47 +210,64 @@
     "repo": "larpcity/larp",
     "owner": "larpcity",
     "name": "larp",
-    "stars": 7181,
-    "velocity": 3713,
-    "delta": null,
-    "age_days": 1.9,
+    "stars": 9541,
+    "velocity": 3596,
+    "delta": 2360,
+    "age_days": 2.7,
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
-    "new": true,
-    "variants": [
-     "larp",
-     "larpcity larp"
-    ]
+    "new": false
    },
    {
-    "repo": "wrong-nebula/forma",
+    "repo": "wrong-nebula/sculta",
     "owner": "wrong-nebula",
-    "name": "forma",
-    "stars": 11893,
-    "velocity": 2562,
-    "delta": 816,
-    "age_days": 4.6,
+    "name": "sculta",
+    "stars": 12870,
+    "velocity": 2400,
+    "delta": null,
+    "age_days": 5.4,
     "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "new": false
+    "new": true,
+    "variants": [
+     "sculta",
+     "wrong-nebula sculta",
+     "nebula sculta"
+    ]
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 1395,
-    "velocity": 1181,
-    "delta": 883,
-    "age_days": 1.2,
+    "stars": 2547,
+    "velocity": 1340,
+    "delta": 1152,
+    "age_days": 1.9,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
+   },
+   {
+    "repo": "MiniMax-AI/MFlashKV",
+    "owner": "MiniMax-AI",
+    "name": "MFlashKV",
+    "stars": 1687,
+    "velocity": 590,
+    "delta": 1036,
+    "age_days": 2.9,
+    "description": "",
+    "new": true,
+    "variants": [
+     "mflashkv",
+     "minimax-ai mflashkv",
+     "minimax mflashkv"
+    ]
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 4700,
-    "velocity": 933,
-    "delta": 351,
-    "age_days": 5.0,
+    "stars": 5142,
+    "velocity": 893,
+    "delta": 442,
+    "age_days": 5.8,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
     "new": false
    },
@@ -131,65 +275,43 @@
     "repo": "nvdriver/nvdriver",
     "owner": "nvdriver",
     "name": "nvdriver",
-    "stars": 7422,
-    "velocity": 778,
-    "delta": 111,
-    "age_days": 9.5,
+    "stars": 7591,
+    "velocity": 740,
+    "delta": 169,
+    "age_days": 10.3,
     "description": "",
-    "new": false
-   },
-   {
-    "repo": "okimesem1983/blender-ai-mcp-addon",
-    "owner": "okimesem1983",
-    "name": "blender-ai-mcp-addon",
-    "stars": 1581,
-    "velocity": 573,
-    "delta": 4,
-    "age_days": 2.8,
-    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude",
-    "new": false
-   },
-   {
-    "repo": "atomsprout/vphone-windows",
-    "owner": "atomsprout",
-    "name": "vphone-windows",
-    "stars": 719,
-    "velocity": 558,
-    "delta": 234,
-    "age_days": 1.3,
-    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "new": false
    },
    {
     "repo": "alesha-pro/llm.asm",
     "owner": "alesha-pro",
     "name": "llm.asm",
-    "stars": 6480,
-    "velocity": 536,
-    "delta": 132,
-    "age_days": 12.1,
+    "stars": 6590,
+    "velocity": 515,
+    "delta": 110,
+    "age_days": 12.8,
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
     "new": false
    },
    {
-    "repo": "ibelick/skills",
-    "owner": "ibelick",
-    "name": "skills",
-    "stars": 2122,
-    "velocity": 301,
-    "delta": 506,
-    "age_days": 7.1,
-    "description": "Making things with agents.",
+    "repo": "atomsprout/vphone-windows",
+    "owner": "atomsprout",
+    "name": "vphone-windows",
+    "stars": 999,
+    "velocity": 497,
+    "delta": 280,
+    "age_days": 2.0,
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "new": false
    },
    {
     "repo": "openai/mcpfs",
     "owner": "openai",
     "name": "mcpfs",
-    "stars": 2751,
-    "velocity": 505,
-    "delta": 263,
-    "age_days": 5.4,
+    "stars": 3015,
+    "velocity": 489,
+    "delta": 264,
+    "age_days": 6.2,
     "description": "MCP Filesystem Tools",
     "new": false
    },
@@ -197,10 +319,10 @@
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 5947,
-    "velocity": 497,
-    "delta": 141,
-    "age_days": 12.0,
+    "stars": 6063,
+    "velocity": 478,
+    "delta": 116,
+    "age_days": 12.7,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
     "new": false
    },
@@ -208,97 +330,138 @@
     "repo": "gary23w/f-ck_data_brokers",
     "owner": "gary23w",
     "name": "f-ck_data_brokers",
-    "stars": 4870,
-    "velocity": 457,
-    "delta": 56,
-    "age_days": 10.7,
+    "stars": 4962,
+    "velocity": 436,
+    "delta": 92,
+    "age_days": 11.4,
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
     "new": false
+   },
+   {
+    "repo": "liebridunin1973/meshmuse",
+    "owner": "liebridunin1973",
+    "name": "meshmuse",
+    "stars": 458,
+    "velocity": 430,
+    "delta": null,
+    "age_days": 1.1,
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y",
+    "new": true,
+    "variants": [
+     "meshmuse",
+     "liebridunin1973 meshmuse"
+    ]
+   },
+   {
+    "repo": "EL4CTEO/rust-blender-mcp",
+    "owner": "EL4CTEO",
+    "name": "rust-blender-mcp",
+    "stars": 780,
+    "velocity": 181,
+    "delta": 420,
+    "age_days": 4.3,
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "new": true,
+    "variants": [
+     "rust blender mcp",
+     "el4cteo rust blender mcp"
+    ]
    },
    {
     "repo": "Reukix/Reloc",
     "owner": "Reukix",
     "name": "Reloc",
-    "stars": 5019,
-    "velocity": 430,
-    "delta": 37,
-    "age_days": 11.7,
+    "stars": 5065,
+    "velocity": 409,
+    "delta": 46,
+    "age_days": 12.4,
     "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
     "new": false
    },
    {
-    "repo": "zhojyu/nedo",
-    "owner": "zhojyu",
-    "name": "nedo",
-    "stars": 780,
-    "velocity": 78,
-    "delta": 416,
-    "age_days": 10.0,
-    "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+    "repo": "sai2fast/zword",
+    "owner": "sai2fast",
+    "name": "zword",
+    "stars": 409,
+    "velocity": 409,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
     "new": true,
     "variants": [
-     "nedo",
-     "zhojyu nedo",
-     "zhou nedo"
-    ]
-   },
-   {
-    "repo": "xikhar/pixelcore",
-    "owner": "xikhar",
-    "name": "pixelcore",
-    "stars": 1176,
-    "velocity": 350,
-    "delta": 405,
-    "age_days": 3.4,
-    "description": "An Agent Skill for making pixel art games and animations",
-    "new": true,
-    "variants": [
-     "pixelcore",
-     "xikhar pixelcore",
-     "shikhar pixelcore"
+     "zword",
+     "sai2fast zword",
+     "patrick zword"
     ]
    }
   ],
   "terms": [
    {
-    "term": "larp",
+    "term": "sculta",
     "recent": 1,
     "variants": [
-     "larp",
-     "larpcity larp"
+     "sculta",
+     "wrong-nebula sculta",
+     "nebula sculta"
     ],
-    "repo": "larpcity/larp",
-    "note": "GitHub breakout larpcity/larp ★7181 (3713/day)",
+    "repo": "wrong-nebula/sculta",
+    "note": "GitHub breakout wrong-nebula/sculta ★12870 (2400/day)",
     "examples": [
-     "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi"
+     "wrong-nebula/sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     ]
    },
    {
-    "term": "nedo",
+    "term": "mflashkv",
     "recent": 1,
     "variants": [
-     "nedo",
-     "zhojyu nedo",
-     "zhou nedo"
+     "mflashkv",
+     "minimax-ai mflashkv",
+     "minimax mflashkv"
     ],
-    "repo": "zhojyu/nedo",
-    "note": "GitHub breakout zhojyu/nedo ★780 (78/day, +416 in a day)",
+    "repo": "MiniMax-AI/MFlashKV",
+    "note": "GitHub breakout MiniMax-AI/MFlashKV ★1687 (590/day, +1036 in a day)",
     "examples": [
-     "zhojyu/nedo: Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver."
+     "MiniMax-AI/MFlashKV: "
     ]
    },
    {
-    "term": "pixelcore",
+    "term": "meshmuse",
     "recent": 1,
     "variants": [
-     "pixelcore",
-     "xikhar pixelcore",
-     "shikhar pixelcore"
+     "meshmuse",
+     "liebridunin1973 meshmuse"
     ],
-    "repo": "xikhar/pixelcore",
-    "note": "GitHub breakout xikhar/pixelcore ★1176 (350/day, +405 in a day)",
+    "repo": "liebridunin1973/meshmuse",
+    "note": "GitHub breakout liebridunin1973/meshmuse ★458 (430/day)",
     "examples": [
-     "xikhar/pixelcore: An Agent Skill for making pixel art games and animations"
+     "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y"
+    ]
+   },
+   {
+    "term": "rust blender mcp",
+    "recent": 1,
+    "variants": [
+     "rust blender mcp",
+     "el4cteo rust blender mcp"
+    ],
+    "repo": "EL4CTEO/rust-blender-mcp",
+    "note": "GitHub breakout EL4CTEO/rust-blender-mcp ★780 (181/day, +420 in a day)",
+    "examples": [
+     "EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls."
+    ]
+   },
+   {
+    "term": "zword",
+    "recent": 1,
+    "variants": [
+     "zword",
+     "sai2fast zword",
+     "patrick zword"
+    ],
+    "repo": "sai2fast/zword",
+    "note": "GitHub breakout sai2fast/zword ★409 (409/day)",
+    "examples": [
+     "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o"
     ]
    }
   ],
@@ -327,7 +490,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 298,
+  "pending": 306,
   "window_days": 60
  },
  "keywords": {
