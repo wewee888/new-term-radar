@@ -1,123 +1,58 @@
 {
  "leads": [
   {
-   "term": "majorana 1",
+   "term": "magenta realtime 3",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #37"
+    "Hugging Face: new at #49"
    ],
    "examples": [
-    "SyzygyResearch/Majorana-1 (image-text-to-text, ♥112)"
+    "google/magenta-realtime-3 (audio-to-audio, ♥77)"
    ],
    "variants": [],
    "posts": [],
+   "known": "",
+   "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "earshot",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face Spaces: new at #47"
+   ],
+   "examples": [
+    "rjwittams/earshot (static, ♥15)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "mrnote",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout mrnote-ai/MRNote ★1169 (167/day, +806 in a day)"
+   ],
+   "examples": [
+    "mrnote-ai/MRNote: There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing"
+   ],
+   "variants": [
+    "mrnote",
+    "mrnote-ai mrnote"
+   ],
+   "posts": [],
+   "repo": "mrnote-ai/MRNote",
    "known": "",
    "format": "image",
-   "one_click": null
-  },
-  {
-   "term": "cadence",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #44"
-   ],
-   "examples": [
-    "abhisheke203/cadence-9b (text-generation, ♥104)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "vidu s3",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout shengshu-ai/Vidu-S3 ★845 (575/day)"
-   ],
-   "examples": [
-    "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
-   ],
-   "variants": [
-    "vidu s3",
-    "shengshu-ai vidu s3",
-    "genspi vidu s3"
-   ],
-   "posts": [],
-   "repo": "shengshu-ai/Vidu-S3",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "awesome claude trading",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout RitOnchain/awesome-claude-trading ★500 (500/day)"
-   ],
-   "examples": [
-    "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources."
-   ],
-   "variants": [
-    "awesome claude trading",
-    "ritonchain awesome claude trading",
-    "venus awesome claude trading"
-   ],
-   "posts": [],
-   "repo": "RitOnchain/awesome-claude-trading",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "nano banana 3 api",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout bunnymarcus/nano-banana-3-api ★434 (434/day)"
-   ],
-   "examples": [
-    "bunnymarcus/nano-banana-3-api: 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran"
-   ],
-   "variants": [
-    "nano banana 3 api",
-    "bunnymarcus nano banana 3 api"
-   ],
-   "posts": [],
-   "repo": "bunnymarcus/nano-banana-3-api",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "quadsmith",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout righrasliastif1987/quadsmith ★635 (422/day)"
-   ],
-   "examples": [
-    "righrasliastif1987/quadsmith: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p"
-   ],
-   "variants": [
-    "quadsmith",
-    "righrasliastif1987 quadsmith"
-   ],
-   "posts": [],
-   "repo": "righrasliastif1987/quadsmith",
-   "known": "",
-   "format": "text",
    "one_click": null
   }
  ],
@@ -128,52 +63,63 @@
   "first_run": false,
   "terms": [
    {
-    "term": "majorana 1",
-    "rank": 37,
+    "term": "magenta realtime 3",
+    "rank": 49,
     "copies": 1,
     "examples": [
-     "SyzygyResearch/Majorana-1 (image-text-to-text, ♥112)"
+     "google/magenta-realtime-3 (audio-to-audio, ♥77)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #37"
+    "note": "Hugging Face: new at #49"
    },
    {
-    "term": "cadence",
-    "rank": 44,
+    "term": "earshot",
+    "rank": 47,
     "copies": 1,
     "examples": [
-     "abhisheke203/cadence-9b (text-generation, ♥104)"
+     "rjwittams/earshot (static, ♥15)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #44"
+    "note": "Hugging Face Spaces: new at #47"
    }
   ],
   "models": 100,
   "spaces": 100
  },
  "breakout": {
-  "searched": 200,
+  "searched": 199,
   "first_run": false,
   "repos": [
    {
     "repo": "larpcity/larp",
     "owner": "larpcity",
     "name": "larp",
-    "stars": 11969,
-    "velocity": 3387,
-    "delta": 2428,
-    "age_days": 3.5,
+    "stars": 13198,
+    "velocity": 3256,
+    "delta": 1229,
+    "age_days": 4.1,
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+    "new": false
+   },
+   {
+    "repo": "RitOnchain/awesome-claude-trading",
+    "owner": "RitOnchain",
+    "name": "awesome-claude-trading",
+    "stars": 2455,
+    "velocity": 2305,
+    "delta": 1955,
+    "age_days": 1.1,
+    "description": "Curated list of awesome Claude trading resources.",
     "new": false
    },
    {
     "repo": "wrong-nebula/sculta",
     "owner": "wrong-nebula",
     "name": "sculta",
-    "stars": 13950,
-    "velocity": 2235,
-    "delta": 1080,
-    "age_days": 6.2,
+    "stars": 14761,
+    "velocity": 2183,
+    "delta": 811,
+    "age_days": 6.8,
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
     "new": false
    },
@@ -181,10 +127,10 @@
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 3553,
-    "velocity": 1278,
-    "delta": 1006,
-    "age_days": 2.8,
+    "stars": 3974,
+    "velocity": 1204,
+    "delta": 421,
+    "age_days": 3.3,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
    },
@@ -192,21 +138,47 @@
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 5743,
-    "velocity": 865,
-    "delta": 601,
-    "age_days": 6.6,
+    "stars": 6230,
+    "velocity": 870,
+    "delta": 487,
+    "age_days": 7.2,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "new": false
+   },
+   {
+    "repo": "mrnote-ai/MRNote",
+    "owner": "mrnote-ai",
+    "name": "MRNote",
+    "stars": 1169,
+    "velocity": 167,
+    "delta": 806,
+    "age_days": 7.0,
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing",
+    "new": true,
+    "variants": [
+     "mrnote",
+     "mrnote-ai mrnote"
+    ]
+   },
+   {
+    "repo": "bunnymarcus/nano-banana-3-api",
+    "owner": "bunnymarcus",
+    "name": "nano-banana-3-api",
+    "stars": 777,
+    "velocity": 777,
+    "delta": 343,
+    "age_days": 1.0,
+    "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
     "new": false
    },
    {
     "repo": "sai2fast/zword",
     "owner": "sai2fast",
     "name": "zword",
-    "stars": 1251,
-    "velocity": 732,
-    "delta": 842,
-    "age_days": 1.7,
+    "stars": 1645,
+    "velocity": 738,
+    "delta": 394,
+    "age_days": 2.2,
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
     "new": false
    },
@@ -214,10 +186,10 @@
     "repo": "nvdriver/nvdriver",
     "owner": "nvdriver",
     "name": "nvdriver",
-    "stars": 7735,
-    "velocity": 695,
-    "delta": 144,
-    "age_days": 11.1,
+    "stars": 7791,
+    "velocity": 668,
+    "delta": 56,
+    "age_days": 11.7,
     "description": "",
     "new": false
    },
@@ -225,10 +197,10 @@
     "repo": "MiniMax-AI/MFlashKV",
     "owner": "MiniMax-AI",
     "name": "MFlashKV",
-    "stars": 2356,
-    "velocity": 630,
-    "delta": 669,
-    "age_days": 3.7,
+    "stars": 2541,
+    "velocity": 597,
+    "delta": 185,
+    "age_days": 4.3,
     "description": "",
     "new": false
    },
@@ -236,42 +208,21 @@
     "repo": "shengshu-ai/Vidu-S3",
     "owner": "shengshu-ai",
     "name": "Vidu-S3",
-    "stars": 845,
-    "velocity": 575,
-    "delta": null,
-    "age_days": 1.5,
+    "stars": 1043,
+    "velocity": 524,
+    "delta": 198,
+    "age_days": 2.0,
     "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-    "new": true,
-    "variants": [
-     "vidu s3",
-     "shengshu-ai vidu s3",
-     "genspi vidu s3"
-    ]
-   },
-   {
-    "repo": "RitOnchain/awesome-claude-trading",
-    "owner": "RitOnchain",
-    "name": "awesome-claude-trading",
-    "stars": 500,
-    "velocity": 500,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Curated list of awesome Claude trading resources.",
-    "new": true,
-    "variants": [
-     "awesome claude trading",
-     "ritonchain awesome claude trading",
-     "venus awesome claude trading"
-    ]
+    "new": false
    },
    {
     "repo": "alesha-pro/llm.asm",
     "owner": "alesha-pro",
     "name": "llm.asm",
-    "stars": 6741,
-    "velocity": 493,
-    "delta": 151,
-    "age_days": 13.7,
+    "stars": 6797,
+    "velocity": 478,
+    "delta": 56,
+    "age_days": 14.2,
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
     "new": false
    },
@@ -279,10 +230,10 @@
     "repo": "openai/mcpfs",
     "owner": "openai",
     "name": "mcpfs",
-    "stars": 3302,
-    "velocity": 469,
-    "delta": 287,
-    "age_days": 7.0,
+    "stars": 3481,
+    "velocity": 460,
+    "delta": 179,
+    "age_days": 7.6,
     "description": "MCP Filesystem Tools",
     "new": false
    },
@@ -290,10 +241,10 @@
     "repo": "nexu-io/opengame",
     "owner": "nexu-io",
     "name": "opengame",
-    "stars": 6251,
-    "velocity": 461,
-    "delta": 188,
-    "age_days": 13.6,
+    "stars": 6416,
+    "velocity": 456,
+    "delta": 165,
+    "age_days": 14.1,
     "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
     "new": false
    },
@@ -301,97 +252,26 @@
     "repo": "atomsprout/vphone-windows",
     "owner": "atomsprout",
     "name": "vphone-windows",
-    "stars": 1284,
-    "velocity": 444,
-    "delta": 285,
-    "age_days": 2.9,
+    "stars": 1445,
+    "velocity": 424,
+    "delta": 161,
+    "age_days": 3.4,
     "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
     "new": false
-   },
-   {
-    "repo": "bunnymarcus/nano-banana-3-api",
-    "owner": "bunnymarcus",
-    "name": "nano-banana-3-api",
-    "stars": 434,
-    "velocity": 434,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
-    "new": true,
-    "variants": [
-     "nano banana 3 api",
-     "bunnymarcus nano banana 3 api"
-    ]
-   },
-   {
-    "repo": "righrasliastif1987/quadsmith",
-    "owner": "righrasliastif1987",
-    "name": "quadsmith",
-    "stars": 635,
-    "velocity": 422,
-    "delta": null,
-    "age_days": 1.5,
-    "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
-    "new": true,
-    "variants": [
-     "quadsmith",
-     "righrasliastif1987 quadsmith"
-    ]
    }
   ],
   "terms": [
    {
-    "term": "vidu s3",
+    "term": "mrnote",
     "recent": 1,
     "variants": [
-     "vidu s3",
-     "shengshu-ai vidu s3",
-     "genspi vidu s3"
+     "mrnote",
+     "mrnote-ai mrnote"
     ],
-    "repo": "shengshu-ai/Vidu-S3",
-    "note": "GitHub breakout shengshu-ai/Vidu-S3 ★845 (575/day)",
+    "repo": "mrnote-ai/MRNote",
+    "note": "GitHub breakout mrnote-ai/MRNote ★1169 (167/day, +806 in a day)",
     "examples": [
-     "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
-    ]
-   },
-   {
-    "term": "awesome claude trading",
-    "recent": 1,
-    "variants": [
-     "awesome claude trading",
-     "ritonchain awesome claude trading",
-     "venus awesome claude trading"
-    ],
-    "repo": "RitOnchain/awesome-claude-trading",
-    "note": "GitHub breakout RitOnchain/awesome-claude-trading ★500 (500/day)",
-    "examples": [
-     "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources."
-    ]
-   },
-   {
-    "term": "nano banana 3 api",
-    "recent": 1,
-    "variants": [
-     "nano banana 3 api",
-     "bunnymarcus nano banana 3 api"
-    ],
-    "repo": "bunnymarcus/nano-banana-3-api",
-    "note": "GitHub breakout bunnymarcus/nano-banana-3-api ★434 (434/day)",
-    "examples": [
-     "bunnymarcus/nano-banana-3-api: 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran"
-    ]
-   },
-   {
-    "term": "quadsmith",
-    "recent": 1,
-    "variants": [
-     "quadsmith",
-     "righrasliastif1987 quadsmith"
-    ],
-    "repo": "righrasliastif1987/quadsmith",
-    "note": "GitHub breakout righrasliastif1987/quadsmith ★635 (422/day)",
-    "examples": [
-     "righrasliastif1987/quadsmith: <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p"
+     "mrnote-ai/MRNote: There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing"
     ]
    }
   ],
@@ -420,7 +300,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 311,
+  "pending": 314,
   "window_days": 60
  },
  "keywords": {
