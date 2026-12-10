@@ -1,32 +1,32 @@
 {
  "leads": [
   {
-   "term": "magenta realtime 3",
+   "term": "ideogram 4.6 dev",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #49"
+    "Hugging Face: new at #20"
    ],
    "examples": [
-    "google/magenta-realtime-3 (audio-to-audio, ♥77)"
+    "ideogram-ai/Ideogram-4.6-dev (image-to-image, ♥321)"
    ],
    "variants": [],
    "posts": [],
    "known": "",
-   "format": "voice",
+   "format": "image",
    "one_click": null
   },
   {
-   "term": "earshot",
+   "term": "ideogram 4.6",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #47"
+    "Hugging Face Spaces: new at #32"
    ],
    "examples": [
-    "rjwittams/earshot (static, ♥15)"
+    "ideogram-ai/ideogram-4.6 (gradio, ♥24)"
    ],
    "variants": [],
    "posts": [],
@@ -35,24 +35,153 @@
    "one_click": null
   },
   {
-   "term": "mrnote",
+   "term": "idroid",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout mrnote-ai/MRNote ★1169 (167/day, +806 in a day)"
+    "GitHub breakout tiann/iDroid ★1901 (1901/day)"
    ],
    "examples": [
-    "mrnote-ai/MRNote: There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing"
+    "tiann/iDroid: "
    ],
    "variants": [
-    "mrnote",
-    "mrnote-ai mrnote"
+    "idroid",
+    "tiann idroid",
+    "weishu idroid"
    ],
    "posts": [],
-   "repo": "mrnote-ai/MRNote",
+   "repo": "tiann/iDroid",
    "known": "",
-   "format": "image",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "covex neuron",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout Covex-Code/covex-neuron ★2425 (530/day, +1166 in a day)"
+   ],
+   "examples": [
+    "Covex-Code/covex-neuron: "
+   ],
+   "variants": [
+    "covex neuron",
+    "covex-code covex neuron",
+    "covex covex neuron"
+   ],
+   "posts": [],
+   "repo": "Covex-Code/covex-neuron",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "langcore live2d studio",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout Misakago/langcore-live2d-studio ★609 (609/day)"
+   ],
+   "examples": [
+    "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5"
+   ],
+   "variants": [
+    "langcore live2d studio",
+    "misakago langcore live2d studio",
+    "yang langcore live2d studio"
+   ],
+   "posts": [],
+   "repo": "Misakago/langcore-live2d-studio",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "dolphinpro",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout BladesmithNote/DolphinPro ★595 (595/day)"
+   ],
+   "examples": [
+    "BladesmithNote/DolphinPro: Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a "
+   ],
+   "variants": [
+    "dolphinpro",
+    "bladesmithnote dolphinpro"
+   ],
+   "posts": [],
+   "repo": "BladesmithNote/DolphinPro",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "ollamadesktop",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout fiendpelicanmarch/OllamaDesktop ★592 (592/day)"
+   ],
+   "examples": [
+    "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode."
+   ],
+   "variants": [
+    "ollamadesktop",
+    "fiendpelicanmarch ollamadesktop"
+   ],
+   "posts": [],
+   "repo": "fiendpelicanmarch/OllamaDesktop",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "xmrigenhanced",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout RapidMartinRenew/XMRigEnhanced ★589 (589/day)"
+   ],
+   "examples": [
+    "RapidMartinRenew/XMRigEnhanced: Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone"
+   ],
+   "variants": [
+    "xmrigenhanced",
+    "rapidmartinrenew xmrigenhanced"
+   ],
+   "posts": [],
+   "repo": "RapidMartinRenew/XMRigEnhanced",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "yuzuenhanced",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout RollerWarehouse/YuzuEnhanced ★588 (588/day)"
+   ],
+   "examples": [
+    "RollerWarehouse/YuzuEnhanced: Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets "
+   ],
+   "variants": [
+    "yuzuenhanced",
+    "rollerwarehouse yuzuenhanced"
+   ],
+   "posts": [],
+   "repo": "RollerWarehouse/YuzuEnhanced",
+   "known": "",
+   "format": "text",
    "one_click": null
   }
  ],
@@ -63,41 +192,41 @@
   "first_run": false,
   "terms": [
    {
-    "term": "magenta realtime 3",
-    "rank": 49,
+    "term": "ideogram 4.6 dev",
+    "rank": 20,
     "copies": 1,
     "examples": [
-     "google/magenta-realtime-3 (audio-to-audio, ♥77)"
+     "ideogram-ai/Ideogram-4.6-dev (image-to-image, ♥321)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #49"
+    "note": "Hugging Face: new at #20"
    },
    {
-    "term": "earshot",
-    "rank": 47,
+    "term": "ideogram 4.6",
+    "rank": 32,
     "copies": 1,
     "examples": [
-     "rjwittams/earshot (static, ♥15)"
+     "ideogram-ai/ideogram-4.6 (gradio, ♥24)"
     ],
     "recent": 1,
-    "note": "Hugging Face Spaces: new at #47"
+    "note": "Hugging Face Spaces: new at #32"
    }
   ],
   "models": 100,
   "spaces": 100
  },
  "breakout": {
-  "searched": 199,
+  "searched": 175,
   "first_run": false,
   "repos": [
    {
     "repo": "larpcity/larp",
     "owner": "larpcity",
     "name": "larp",
-    "stars": 13198,
-    "velocity": 3256,
-    "delta": 1229,
-    "age_days": 4.1,
+    "stars": 14393,
+    "velocity": 3062,
+    "delta": 1195,
+    "age_days": 4.7,
     "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
     "new": false
    },
@@ -105,10 +234,10 @@
     "repo": "RitOnchain/awesome-claude-trading",
     "owner": "RitOnchain",
     "name": "awesome-claude-trading",
-    "stars": 2455,
-    "velocity": 2305,
-    "delta": 1955,
-    "age_days": 1.1,
+    "stars": 3825,
+    "velocity": 2234,
+    "delta": 1370,
+    "age_days": 1.7,
     "description": "Curated list of awesome Claude trading resources.",
     "new": false
    },
@@ -116,69 +245,75 @@
     "repo": "wrong-nebula/sculta",
     "owner": "wrong-nebula",
     "name": "sculta",
-    "stars": 14761,
-    "velocity": 2183,
-    "delta": 811,
-    "age_days": 6.8,
+    "stars": 16121,
+    "velocity": 2176,
+    "delta": 1360,
+    "age_days": 7.4,
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
     "new": false
+   },
+   {
+    "repo": "tiann/iDroid",
+    "owner": "tiann",
+    "name": "iDroid",
+    "stars": 1901,
+    "velocity": 1901,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "",
+    "new": true,
+    "variants": [
+     "idroid",
+     "tiann idroid",
+     "weishu idroid"
+    ]
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 3974,
-    "velocity": 1204,
-    "delta": 421,
-    "age_days": 3.3,
+    "stars": 4976,
+    "velocity": 1260,
+    "delta": 1002,
+    "age_days": 3.9,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
+   },
+   {
+    "repo": "Covex-Code/covex-neuron",
+    "owner": "Covex-Code",
+    "name": "covex-neuron",
+    "stars": 2425,
+    "velocity": 530,
+    "delta": 1166,
+    "age_days": 4.6,
+    "description": "",
+    "new": true,
+    "variants": [
+     "covex neuron",
+     "covex-code covex neuron",
+     "covex covex neuron"
+    ]
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 6230,
-    "velocity": 870,
-    "delta": 487,
-    "age_days": 7.2,
+    "stars": 6619,
+    "velocity": 848,
+    "delta": 389,
+    "age_days": 7.8,
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-    "new": false
-   },
-   {
-    "repo": "mrnote-ai/MRNote",
-    "owner": "mrnote-ai",
-    "name": "MRNote",
-    "stars": 1169,
-    "velocity": 167,
-    "delta": 806,
-    "age_days": 7.0,
-    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing",
-    "new": true,
-    "variants": [
-     "mrnote",
-     "mrnote-ai mrnote"
-    ]
-   },
-   {
-    "repo": "bunnymarcus/nano-banana-3-api",
-    "owner": "bunnymarcus",
-    "name": "nano-banana-3-api",
-    "stars": 777,
-    "velocity": 777,
-    "delta": 343,
-    "age_days": 1.0,
-    "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
     "new": false
    },
    {
     "repo": "sai2fast/zword",
     "owner": "sai2fast",
     "name": "zword",
-    "stars": 1645,
-    "velocity": 738,
-    "delta": 394,
-    "age_days": 2.2,
+    "stars": 1900,
+    "velocity": 661,
+    "delta": 255,
+    "age_days": 2.9,
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
     "new": false
    },
@@ -186,92 +321,194 @@
     "repo": "nvdriver/nvdriver",
     "owner": "nvdriver",
     "name": "nvdriver",
-    "stars": 7791,
-    "velocity": 668,
-    "delta": 56,
-    "age_days": 11.7,
+    "stars": 7849,
+    "velocity": 638,
+    "delta": 58,
+    "age_days": 12.3,
     "description": "",
     "new": false
    },
    {
-    "repo": "MiniMax-AI/MFlashKV",
-    "owner": "MiniMax-AI",
-    "name": "MFlashKV",
-    "stars": 2541,
-    "velocity": 597,
-    "delta": 185,
-    "age_days": 4.3,
-    "description": "",
+    "repo": "bunnymarcus/nano-banana-3-api",
+    "owner": "bunnymarcus",
+    "name": "nano-banana-3-api",
+    "stars": 801,
+    "velocity": 612,
+    "delta": 24,
+    "age_days": 1.3,
+    "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
     "new": false
    },
    {
-    "repo": "shengshu-ai/Vidu-S3",
-    "owner": "shengshu-ai",
-    "name": "Vidu-S3",
-    "stars": 1043,
-    "velocity": 524,
-    "delta": 198,
-    "age_days": 2.0,
-    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-    "new": false
+    "repo": "Misakago/langcore-live2d-studio",
+    "owner": "Misakago",
+    "name": "langcore-live2d-studio",
+    "stars": 609,
+    "velocity": 609,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
+    "new": true,
+    "variants": [
+     "langcore live2d studio",
+     "misakago langcore live2d studio",
+     "yang langcore live2d studio"
+    ]
    },
    {
-    "repo": "alesha-pro/llm.asm",
-    "owner": "alesha-pro",
-    "name": "llm.asm",
-    "stars": 6797,
-    "velocity": 478,
-    "delta": 56,
-    "age_days": 14.2,
-    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in",
-    "new": false
+    "repo": "BladesmithNote/DolphinPro",
+    "owner": "BladesmithNote",
+    "name": "DolphinPro",
+    "stars": 595,
+    "velocity": 595,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a ",
+    "new": true,
+    "variants": [
+     "dolphinpro",
+     "bladesmithnote dolphinpro"
+    ]
    },
    {
-    "repo": "openai/mcpfs",
-    "owner": "openai",
-    "name": "mcpfs",
-    "stars": 3481,
-    "velocity": 460,
-    "delta": 179,
-    "age_days": 7.6,
-    "description": "MCP Filesystem Tools",
-    "new": false
+    "repo": "fiendpelicanmarch/OllamaDesktop",
+    "owner": "fiendpelicanmarch",
+    "name": "OllamaDesktop",
+    "stars": 592,
+    "velocity": 592,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+    "new": true,
+    "variants": [
+     "ollamadesktop",
+     "fiendpelicanmarch ollamadesktop"
+    ]
    },
    {
-    "repo": "nexu-io/opengame",
-    "owner": "nexu-io",
-    "name": "opengame",
-    "stars": 6416,
-    "velocity": 456,
-    "delta": 165,
-    "age_days": 14.1,
-    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
-    "new": false
+    "repo": "RapidMartinRenew/XMRigEnhanced",
+    "owner": "RapidMartinRenew",
+    "name": "XMRigEnhanced",
+    "stars": 589,
+    "velocity": 589,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone",
+    "new": true,
+    "variants": [
+     "xmrigenhanced",
+     "rapidmartinrenew xmrigenhanced"
+    ]
    },
    {
-    "repo": "atomsprout/vphone-windows",
-    "owner": "atomsprout",
-    "name": "vphone-windows",
-    "stars": 1445,
-    "velocity": 424,
-    "delta": 161,
-    "age_days": 3.4,
-    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-    "new": false
+    "repo": "RollerWarehouse/YuzuEnhanced",
+    "owner": "RollerWarehouse",
+    "name": "YuzuEnhanced",
+    "stars": 588,
+    "velocity": 588,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets ",
+    "new": true,
+    "variants": [
+     "yuzuenhanced",
+     "rollerwarehouse yuzuenhanced"
+    ]
    }
   ],
   "terms": [
    {
-    "term": "mrnote",
+    "term": "idroid",
     "recent": 1,
     "variants": [
-     "mrnote",
-     "mrnote-ai mrnote"
+     "idroid",
+     "tiann idroid",
+     "weishu idroid"
     ],
-    "repo": "mrnote-ai/MRNote",
-    "note": "GitHub breakout mrnote-ai/MRNote ★1169 (167/day, +806 in a day)",
+    "repo": "tiann/iDroid",
+    "note": "GitHub breakout tiann/iDroid ★1901 (1901/day)",
     "examples": [
-     "mrnote-ai/MRNote: There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing"
+     "tiann/iDroid: "
+    ]
+   },
+   {
+    "term": "covex neuron",
+    "recent": 1,
+    "variants": [
+     "covex neuron",
+     "covex-code covex neuron",
+     "covex covex neuron"
+    ],
+    "repo": "Covex-Code/covex-neuron",
+    "note": "GitHub breakout Covex-Code/covex-neuron ★2425 (530/day, +1166 in a day)",
+    "examples": [
+     "Covex-Code/covex-neuron: "
+    ]
+   },
+   {
+    "term": "langcore live2d studio",
+    "recent": 1,
+    "variants": [
+     "langcore live2d studio",
+     "misakago langcore live2d studio",
+     "yang langcore live2d studio"
+    ],
+    "repo": "Misakago/langcore-live2d-studio",
+    "note": "GitHub breakout Misakago/langcore-live2d-studio ★609 (609/day)",
+    "examples": [
+     "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5"
+    ]
+   },
+   {
+    "term": "dolphinpro",
+    "recent": 1,
+    "variants": [
+     "dolphinpro",
+     "bladesmithnote dolphinpro"
+    ],
+    "repo": "BladesmithNote/DolphinPro",
+    "note": "GitHub breakout BladesmithNote/DolphinPro ★595 (595/day)",
+    "examples": [
+     "BladesmithNote/DolphinPro: Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a "
+    ]
+   },
+   {
+    "term": "ollamadesktop",
+    "recent": 1,
+    "variants": [
+     "ollamadesktop",
+     "fiendpelicanmarch ollamadesktop"
+    ],
+    "repo": "fiendpelicanmarch/OllamaDesktop",
+    "note": "GitHub breakout fiendpelicanmarch/OllamaDesktop ★592 (592/day)",
+    "examples": [
+     "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode."
+    ]
+   },
+   {
+    "term": "xmrigenhanced",
+    "recent": 1,
+    "variants": [
+     "xmrigenhanced",
+     "rapidmartinrenew xmrigenhanced"
+    ],
+    "repo": "RapidMartinRenew/XMRigEnhanced",
+    "note": "GitHub breakout RapidMartinRenew/XMRigEnhanced ★589 (589/day)",
+    "examples": [
+     "RapidMartinRenew/XMRigEnhanced: Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone"
+    ]
+   },
+   {
+    "term": "yuzuenhanced",
+    "recent": 1,
+    "variants": [
+     "yuzuenhanced",
+     "rollerwarehouse yuzuenhanced"
+    ],
+    "repo": "RollerWarehouse/YuzuEnhanced",
+    "note": "GitHub breakout RollerWarehouse/YuzuEnhanced ★588 (588/day)",
+    "examples": [
+     "RollerWarehouse/YuzuEnhanced: Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets "
     ]
    }
   ],
@@ -300,7 +537,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 314,
+  "pending": 323,
   "window_days": 60
  },
  "keywords": {
