@@ -1,15 +1,15 @@
 {
  "leads": [
   {
-   "term": "ideogram 4.6 dev",
+   "term": "grog3d",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #20"
+    "Hugging Face: new at #43"
    ],
    "examples": [
-    "ideogram-ai/Ideogram-4.6-dev (image-to-image, ♥321)"
+    "facebook/grog3d (image-to-3d, ♥159)"
    ],
    "variants": [],
    "posts": [],
@@ -18,15 +18,15 @@
    "one_click": null
   },
   {
-   "term": "ideogram 4.6",
+   "term": "swift qwen4 countdown",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #32"
+    "Hugging Face Spaces: new at #41"
    ],
    "examples": [
-    "ideogram-ai/ideogram-4.6 (gradio, ♥24)"
+    "ukisai/swift-qwen4-35b-countdown (static, ♥19)"
    ],
    "variants": [],
    "posts": [],
@@ -35,151 +35,194 @@
    "one_click": null
   },
   {
-   "term": "idroid",
+   "term": "quant trading math",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout tiann/iDroid ★1901 (1901/day)"
+    "GitHub breakout 51bodila/quant-trading-math ★3089 (2288/day)"
    ],
    "examples": [
-    "tiann/iDroid: "
+    "51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie"
    ],
    "variants": [
-    "idroid",
-    "tiann idroid",
-    "weishu idroid"
+    "quant trading math",
+    "51bodila quant trading math",
+    "bodila quant trading math"
    ],
    "posts": [],
-   "repo": "tiann/iDroid",
+   "repo": "51bodila/quant-trading-math",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "covex neuron",
+   "term": "all uncensored ai",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout Covex-Code/covex-neuron ★2425 (530/day, +1166 in a day)"
+    "GitHub breakout 51bodila/all-uncensored-ai ★2244 (2244/day)"
    ],
    "examples": [
-    "Covex-Code/covex-neuron: "
+    "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs "
    ],
    "variants": [
-    "covex neuron",
-    "covex-code covex neuron",
-    "covex covex neuron"
+    "all uncensored ai",
+    "51bodila all uncensored ai",
+    "bodila all uncensored ai"
    ],
    "posts": [],
-   "repo": "Covex-Code/covex-neuron",
+   "repo": "51bodila/all-uncensored-ai",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "langcore live2d studio",
+   "term": "vodka",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout Misakago/langcore-live2d-studio ★609 (609/day)"
+    "GitHub breakout skuza-oss/vodka ★1674 (382/day, +1208 in a day)"
    ],
    "examples": [
-    "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5"
+    "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/"
    ],
    "variants": [
-    "langcore live2d studio",
-    "misakago langcore live2d studio",
-    "yang langcore live2d studio"
+    "vodka",
+    "skuza-oss vodka",
+    "skuza vodka"
    ],
    "posts": [],
-   "repo": "Misakago/langcore-live2d-studio",
+   "repo": "skuza-oss/vodka",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "dolphinpro",
+   "term": "tear",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout BladesmithNote/DolphinPro ★595 (595/day)"
+    "GitHub breakout anomalyco/tear ★1013 (1013/day)"
    ],
    "examples": [
-    "BladesmithNote/DolphinPro: Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a "
+    "anomalyco/tear: Deterministic simulation and model-based testing. Verify your code."
    ],
    "variants": [
-    "dolphinpro",
-    "bladesmithnote dolphinpro"
+    "tear",
+    "anomalyco tear",
+    "anomaly tear"
    ],
    "posts": [],
-   "repo": "BladesmithNote/DolphinPro",
+   "repo": "anomalyco/tear",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "ollamadesktop",
+   "term": "tumblewick sim",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout fiendpelicanmarch/OllamaDesktop ★592 (592/day)"
+    "GitHub breakout eltirera1986/tumblewick-sim ★809 (809/day)"
    ],
    "examples": [
-    "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode."
+    "eltirera1986/tumblewick-sim: Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunk"
    ],
    "variants": [
-    "ollamadesktop",
-    "fiendpelicanmarch ollamadesktop"
+    "tumblewick sim",
+    "eltirera1986 tumblewick sim"
    ],
    "posts": [],
-   "repo": "fiendpelicanmarch/OllamaDesktop",
+   "repo": "eltirera1986/tumblewick-sim",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "xmrigenhanced",
+   "term": "clayvane sculpt",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout RapidMartinRenew/XMRigEnhanced ★589 (589/day)"
+    "GitHub breakout reutalmodil1979/clayvane-sculpt ★806 (806/day)"
    ],
    "examples": [
-    "RapidMartinRenew/XMRigEnhanced: Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone"
+    "reutalmodil1979/clayvane-sculpt: Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click "
    ],
    "variants": [
-    "xmrigenhanced",
-    "rapidmartinrenew xmrigenhanced"
+    "clayvane sculpt",
+    "reutalmodil1979 clayvane sculpt"
    ],
    "posts": [],
-   "repo": "RapidMartinRenew/XMRigEnhanced",
+   "repo": "reutalmodil1979/clayvane-sculpt",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "yuzuenhanced",
+   "term": "cowlick hair",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout RollerWarehouse/YuzuEnhanced ★588 (588/day)"
+    "GitHub breakout rehihyne1982/cowlick-hair ★802 (802/day)"
    ],
    "examples": [
-    "RollerWarehouse/YuzuEnhanced: Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets "
+    "rehihyne1982/cowlick-hair: Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaway"
    ],
    "variants": [
-    "yuzuenhanced",
-    "rollerwarehouse yuzuenhanced"
+    "cowlick hair",
+    "rehihyne1982 cowlick hair"
    ],
    "posts": [],
-   "repo": "RollerWarehouse/YuzuEnhanced",
+   "repo": "rehihyne1982/cowlick-hair",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "quadloom retopo",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout lipszuperna1977/quadloom-retopo ★798 (798/day)"
+   ],
+   "examples": [
+    "lipszuperna1977/quadloom-retopo: Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and me"
+   ],
+   "variants": [
+    "quadloom retopo",
+    "lipszuperna1977 quadloom retopo"
+   ],
+   "posts": [],
+   "repo": "lipszuperna1977/quadloom-retopo",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "thicketry scatter",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout orkeveli1976/thicketry-scatter ★798 (798/day)"
+   ],
+   "examples": [
+    "orkeveli1976/thicketry-scatter: Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered"
+   ],
+   "variants": [
+    "thicketry scatter",
+    "orkeveli1976 thicketry scatter"
+   ],
+   "posts": [],
+   "repo": "orkeveli1976/thicketry-scatter",
    "known": "",
    "format": "text",
    "one_click": null
@@ -192,323 +235,359 @@
   "first_run": false,
   "terms": [
    {
-    "term": "ideogram 4.6 dev",
-    "rank": 20,
+    "term": "grog3d",
+    "rank": 43,
     "copies": 1,
     "examples": [
-     "ideogram-ai/Ideogram-4.6-dev (image-to-image, ♥321)"
+     "facebook/grog3d (image-to-3d, ♥159)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #20"
+    "note": "Hugging Face: new at #43"
    },
    {
-    "term": "ideogram 4.6",
-    "rank": 32,
+    "term": "swift qwen4 countdown",
+    "rank": 41,
     "copies": 1,
     "examples": [
-     "ideogram-ai/ideogram-4.6 (gradio, ♥24)"
+     "ukisai/swift-qwen4-35b-countdown (static, ♥19)"
     ],
     "recent": 1,
-    "note": "Hugging Face Spaces: new at #32"
+    "note": "Hugging Face Spaces: new at #41"
    }
   ],
   "models": 100,
   "spaces": 100
  },
  "breakout": {
-  "searched": 175,
+  "searched": 194,
   "first_run": false,
   "repos": [
+   {
+    "repo": "tiann/iDroid",
+    "owner": "tiann",
+    "name": "iDroid",
+    "stars": 5643,
+    "velocity": 3258,
+    "delta": 3742,
+    "age_days": 1.7,
+    "description": "Open an app. You're in iOS.",
+    "new": false
+   },
    {
     "repo": "larpcity/larp",
     "owner": "larpcity",
     "name": "larp",
-    "stars": 14393,
-    "velocity": 3062,
-    "delta": 1195,
-    "age_days": 4.7,
-    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+    "stars": 15735,
+    "velocity": 2711,
+    "delta": 1342,
+    "age_days": 5.8,
+    "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+    "new": false
+   },
+   {
+    "repo": "51bodila/quant-trading-math",
+    "owner": "51bodila",
+    "name": "quant-trading-math",
+    "stars": 3089,
+    "velocity": 2288,
+    "delta": null,
+    "age_days": 1.3,
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+    "new": true,
+    "variants": [
+     "quant trading math",
+     "51bodila quant trading math",
+     "bodila quant trading math"
+    ]
+   },
+   {
+    "repo": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "name": "all-uncensored-ai",
+    "stars": 2244,
+    "velocity": 2244,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+    "new": true,
+    "variants": [
+     "all uncensored ai",
+     "51bodila all uncensored ai",
+     "bodila all uncensored ai"
+    ]
+   },
+   {
+    "repo": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "name": "sculta",
+    "stars": 17713,
+    "velocity": 2081,
+    "delta": 1592,
+    "age_days": 8.5,
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
     "new": false
    },
    {
     "repo": "RitOnchain/awesome-claude-trading",
     "owner": "RitOnchain",
     "name": "awesome-claude-trading",
-    "stars": 3825,
-    "velocity": 2234,
-    "delta": 1370,
-    "age_days": 1.7,
+    "stars": 4241,
+    "velocity": 1506,
+    "delta": 416,
+    "age_days": 2.8,
     "description": "Curated list of awesome Claude trading resources.",
-    "new": false
-   },
-   {
-    "repo": "wrong-nebula/sculta",
-    "owner": "wrong-nebula",
-    "name": "sculta",
-    "stars": 16121,
-    "velocity": 2176,
-    "delta": 1360,
-    "age_days": 7.4,
-    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
-    "new": false
-   },
-   {
-    "repo": "tiann/iDroid",
-    "owner": "tiann",
-    "name": "iDroid",
-    "stars": 1901,
-    "velocity": 1901,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "",
-    "new": true,
-    "variants": [
-     "idroid",
-     "tiann idroid",
-     "weishu idroid"
-    ]
-   },
-   {
-    "repo": "HKUDS/Game-Anything",
-    "owner": "HKUDS",
-    "name": "Game-Anything",
-    "stars": 4976,
-    "velocity": 1260,
-    "delta": 1002,
-    "age_days": 3.9,
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "new": false
-   },
-   {
-    "repo": "Covex-Code/covex-neuron",
-    "owner": "Covex-Code",
-    "name": "covex-neuron",
-    "stars": 2425,
-    "velocity": 530,
-    "delta": 1166,
-    "age_days": 4.6,
-    "description": "",
-    "new": true,
-    "variants": [
-     "covex neuron",
-     "covex-code covex neuron",
-     "covex covex neuron"
-    ]
-   },
-   {
-    "repo": "mxhm11cr/WSM",
-    "owner": "mxhm11cr",
-    "name": "WSM",
-    "stars": 6619,
-    "velocity": 848,
-    "delta": 389,
-    "age_days": 7.8,
-    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-    "new": false
-   },
-   {
-    "repo": "sai2fast/zword",
-    "owner": "sai2fast",
-    "name": "zword",
-    "stars": 1900,
-    "velocity": 661,
-    "delta": 255,
-    "age_days": 2.9,
-    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
-    "new": false
-   },
-   {
-    "repo": "nvdriver/nvdriver",
-    "owner": "nvdriver",
-    "name": "nvdriver",
-    "stars": 7849,
-    "velocity": 638,
-    "delta": 58,
-    "age_days": 12.3,
-    "description": "",
-    "new": false
-   },
-   {
-    "repo": "bunnymarcus/nano-banana-3-api",
-    "owner": "bunnymarcus",
-    "name": "nano-banana-3-api",
-    "stars": 801,
-    "velocity": 612,
-    "delta": 24,
-    "age_days": 1.3,
-    "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
     "new": false
    },
    {
     "repo": "Misakago/langcore-live2d-studio",
     "owner": "Misakago",
     "name": "langcore-live2d-studio",
-    "stars": 609,
-    "velocity": 609,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 2031,
+    "velocity": 1156,
+    "delta": 1422,
+    "age_days": 1.8,
     "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
+    "new": false
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "owner": "skuza-oss",
+    "name": "vodka",
+    "stars": 1674,
+    "velocity": 382,
+    "delta": 1208,
+    "age_days": 4.4,
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
     "new": true,
     "variants": [
-     "langcore live2d studio",
-     "misakago langcore live2d studio",
-     "yang langcore live2d studio"
+     "vodka",
+     "skuza-oss vodka",
+     "skuza vodka"
     ]
    },
    {
-    "repo": "BladesmithNote/DolphinPro",
-    "owner": "BladesmithNote",
-    "name": "DolphinPro",
-    "stars": 595,
-    "velocity": 595,
+    "repo": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "name": "Game-Anything",
+    "stars": 5944,
+    "velocity": 1177,
+    "delta": 968,
+    "age_days": 5.1,
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "new": false
+   },
+   {
+    "repo": "anomalyco/tear",
+    "owner": "anomalyco",
+    "name": "tear",
+    "stars": 1013,
+    "velocity": 1013,
     "delta": null,
     "age_days": 1.0,
-    "description": "Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a ",
+    "description": "Deterministic simulation and model-based testing. Verify your code.",
     "new": true,
     "variants": [
-     "dolphinpro",
-     "bladesmithnote dolphinpro"
+     "tear",
+     "anomalyco tear",
+     "anomaly tear"
     ]
    },
    {
-    "repo": "fiendpelicanmarch/OllamaDesktop",
-    "owner": "fiendpelicanmarch",
-    "name": "OllamaDesktop",
-    "stars": 592,
-    "velocity": 592,
+    "repo": "eltirera1986/tumblewick-sim",
+    "owner": "eltirera1986",
+    "name": "tumblewick-sim",
+    "stars": 809,
+    "velocity": 809,
     "delta": null,
     "age_days": 1.0,
-    "description": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+    "description": "Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunk",
     "new": true,
     "variants": [
-     "ollamadesktop",
-     "fiendpelicanmarch ollamadesktop"
+     "tumblewick sim",
+     "eltirera1986 tumblewick sim"
     ]
    },
    {
-    "repo": "RapidMartinRenew/XMRigEnhanced",
-    "owner": "RapidMartinRenew",
-    "name": "XMRigEnhanced",
-    "stars": 589,
-    "velocity": 589,
+    "repo": "reutalmodil1979/clayvane-sculpt",
+    "owner": "reutalmodil1979",
+    "name": "clayvane-sculpt",
+    "stars": 806,
+    "velocity": 806,
     "delta": null,
     "age_days": 1.0,
-    "description": "Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone",
+    "description": "Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click ",
     "new": true,
     "variants": [
-     "xmrigenhanced",
-     "rapidmartinrenew xmrigenhanced"
+     "clayvane sculpt",
+     "reutalmodil1979 clayvane sculpt"
     ]
    },
    {
-    "repo": "RollerWarehouse/YuzuEnhanced",
-    "owner": "RollerWarehouse",
-    "name": "YuzuEnhanced",
-    "stars": 588,
-    "velocity": 588,
+    "repo": "rehihyne1982/cowlick-hair",
+    "owner": "rehihyne1982",
+    "name": "cowlick-hair",
+    "stars": 802,
+    "velocity": 802,
     "delta": null,
     "age_days": 1.0,
-    "description": "Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets ",
+    "description": "Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaway",
     "new": true,
     "variants": [
-     "yuzuenhanced",
-     "rollerwarehouse yuzuenhanced"
+     "cowlick hair",
+     "rehihyne1982 cowlick hair"
+    ]
+   },
+   {
+    "repo": "lipszuperna1977/quadloom-retopo",
+    "owner": "lipszuperna1977",
+    "name": "quadloom-retopo",
+    "stars": 798,
+    "velocity": 798,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and me",
+    "new": true,
+    "variants": [
+     "quadloom retopo",
+     "lipszuperna1977 quadloom retopo"
+    ]
+   },
+   {
+    "repo": "orkeveli1976/thicketry-scatter",
+    "owner": "orkeveli1976",
+    "name": "thicketry-scatter",
+    "stars": 798,
+    "velocity": 798,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered",
+    "new": true,
+    "variants": [
+     "thicketry scatter",
+     "orkeveli1976 thicketry scatter"
     ]
    }
   ],
   "terms": [
    {
-    "term": "idroid",
+    "term": "quant trading math",
     "recent": 1,
     "variants": [
-     "idroid",
-     "tiann idroid",
-     "weishu idroid"
+     "quant trading math",
+     "51bodila quant trading math",
+     "bodila quant trading math"
     ],
-    "repo": "tiann/iDroid",
-    "note": "GitHub breakout tiann/iDroid ★1901 (1901/day)",
+    "repo": "51bodila/quant-trading-math",
+    "note": "GitHub breakout 51bodila/quant-trading-math ★3089 (2288/day)",
     "examples": [
-     "tiann/iDroid: "
+     "51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie"
     ]
    },
    {
-    "term": "covex neuron",
+    "term": "all uncensored ai",
     "recent": 1,
     "variants": [
-     "covex neuron",
-     "covex-code covex neuron",
-     "covex covex neuron"
+     "all uncensored ai",
+     "51bodila all uncensored ai",
+     "bodila all uncensored ai"
     ],
-    "repo": "Covex-Code/covex-neuron",
-    "note": "GitHub breakout Covex-Code/covex-neuron ★2425 (530/day, +1166 in a day)",
+    "repo": "51bodila/all-uncensored-ai",
+    "note": "GitHub breakout 51bodila/all-uncensored-ai ★2244 (2244/day)",
     "examples": [
-     "Covex-Code/covex-neuron: "
+     "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs "
     ]
    },
    {
-    "term": "langcore live2d studio",
+    "term": "vodka",
     "recent": 1,
     "variants": [
-     "langcore live2d studio",
-     "misakago langcore live2d studio",
-     "yang langcore live2d studio"
+     "vodka",
+     "skuza-oss vodka",
+     "skuza vodka"
     ],
-    "repo": "Misakago/langcore-live2d-studio",
-    "note": "GitHub breakout Misakago/langcore-live2d-studio ★609 (609/day)",
+    "repo": "skuza-oss/vodka",
+    "note": "GitHub breakout skuza-oss/vodka ★1674 (382/day, +1208 in a day)",
     "examples": [
-     "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5"
+     "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/"
     ]
    },
    {
-    "term": "dolphinpro",
+    "term": "tear",
     "recent": 1,
     "variants": [
-     "dolphinpro",
-     "bladesmithnote dolphinpro"
+     "tear",
+     "anomalyco tear",
+     "anomaly tear"
     ],
-    "repo": "BladesmithNote/DolphinPro",
-    "note": "GitHub breakout BladesmithNote/DolphinPro ★595 (595/day)",
+    "repo": "anomalyco/tear",
+    "note": "GitHub breakout anomalyco/tear ★1013 (1013/day)",
     "examples": [
-     "BladesmithNote/DolphinPro: Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a "
+     "anomalyco/tear: Deterministic simulation and model-based testing. Verify your code."
     ]
    },
    {
-    "term": "ollamadesktop",
+    "term": "tumblewick sim",
     "recent": 1,
     "variants": [
-     "ollamadesktop",
-     "fiendpelicanmarch ollamadesktop"
+     "tumblewick sim",
+     "eltirera1986 tumblewick sim"
     ],
-    "repo": "fiendpelicanmarch/OllamaDesktop",
-    "note": "GitHub breakout fiendpelicanmarch/OllamaDesktop ★592 (592/day)",
+    "repo": "eltirera1986/tumblewick-sim",
+    "note": "GitHub breakout eltirera1986/tumblewick-sim ★809 (809/day)",
     "examples": [
-     "fiendpelicanmarch/OllamaDesktop: Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode."
+     "eltirera1986/tumblewick-sim: Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunk"
     ]
    },
    {
-    "term": "xmrigenhanced",
+    "term": "clayvane sculpt",
     "recent": 1,
     "variants": [
-     "xmrigenhanced",
-     "rapidmartinrenew xmrigenhanced"
+     "clayvane sculpt",
+     "reutalmodil1979 clayvane sculpt"
     ],
-    "repo": "RapidMartinRenew/XMRigEnhanced",
-    "note": "GitHub breakout RapidMartinRenew/XMRigEnhanced ★589 (589/day)",
+    "repo": "reutalmodil1979/clayvane-sculpt",
+    "note": "GitHub breakout reutalmodil1979/clayvane-sculpt ★806 (806/day)",
     "examples": [
-     "RapidMartinRenew/XMRigEnhanced: Windows distribution of the XMRig CPU miner with a configuration helper, installer and portable package, focused on Mone"
+     "reutalmodil1979/clayvane-sculpt: Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click "
     ]
    },
    {
-    "term": "yuzuenhanced",
+    "term": "cowlick hair",
     "recent": 1,
     "variants": [
-     "yuzuenhanced",
-     "rollerwarehouse yuzuenhanced"
+     "cowlick hair",
+     "rehihyne1982 cowlick hair"
     ],
-    "repo": "RollerWarehouse/YuzuEnhanced",
-    "note": "GitHub breakout RollerWarehouse/YuzuEnhanced ★588 (588/day)",
+    "repo": "rehihyne1982/cowlick-hair",
+    "note": "GitHub breakout rehihyne1982/cowlick-hair ★802 (802/day)",
     "examples": [
-     "RollerWarehouse/YuzuEnhanced: Unofficial enhanced Windows build of the Yuzu Nintendo Switch emulator with performance optimizations, graphics presets "
+     "rehihyne1982/cowlick-hair: Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaway"
+    ]
+   },
+   {
+    "term": "quadloom retopo",
+    "recent": 1,
+    "variants": [
+     "quadloom retopo",
+     "lipszuperna1977 quadloom retopo"
+    ],
+    "repo": "lipszuperna1977/quadloom-retopo",
+    "note": "GitHub breakout lipszuperna1977/quadloom-retopo ★798 (798/day)",
+    "examples": [
+     "lipszuperna1977/quadloom-retopo: Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and me"
+    ]
+   },
+   {
+    "term": "thicketry scatter",
+    "recent": 1,
+    "variants": [
+     "thicketry scatter",
+     "orkeveli1976 thicketry scatter"
+    ],
+    "repo": "orkeveli1976/thicketry-scatter",
+    "note": "GitHub breakout orkeveli1976/thicketry-scatter ★798 (798/day)",
+    "examples": [
+     "orkeveli1976/thicketry-scatter: Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered"
     ]
    }
   ],
@@ -537,7 +616,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 323,
+  "pending": 334,
   "window_days": 60
  },
  "keywords": {
