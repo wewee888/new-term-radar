@@ -1,15 +1,32 @@
 {
  "leads": [
   {
-   "term": "grog3d",
+   "term": "ace music v1 flash",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #43"
+    "Hugging Face: new at #24"
    ],
    "examples": [
-    "facebook/grog3d (image-to-3d, ♥159)"
+    "ACE-Music/ACE-Music-V1-Flash (text-to-audio, ♥249)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "swift qwen4",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #34"
+   ],
+   "examples": [
+    "ukisai/Swift-Qwen4-35B-A3B (image-text-to-text, ♥175)"
    ],
    "variants": [],
    "posts": [],
@@ -18,15 +35,15 @@
    "one_click": null
   },
   {
-   "term": "swift qwen4 countdown",
+   "term": "bilge",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #41"
+    "Hugging Face: new at #43"
    ],
    "examples": [
-    "ukisai/swift-qwen4-35b-countdown (static, ♥19)"
+    "BILGEM-AI/Bilge-9B-base (text-generation, ♥254)"
    ],
    "variants": [],
    "posts": [],
@@ -35,194 +52,88 @@
    "one_click": null
   },
   {
-   "term": "quant trading math",
+   "term": "lossless scaling desktop",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout 51bodila/quant-trading-math ★3089 (2288/day)"
+    "GitHub breakout MeshInfiltratorGuide/Lossless-Scaling-Desktop ★961 (961/day)"
    ],
    "examples": [
-    "51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie"
+    "MeshInfiltratorGuide/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
    ],
    "variants": [
-    "quant trading math",
-    "51bodila quant trading math",
-    "bodila quant trading math"
+    "lossless scaling desktop",
+    "meshinfiltratorguide lossless scaling desktop"
    ],
    "posts": [],
-   "repo": "51bodila/quant-trading-math",
+   "repo": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "known": "",
+   "format": "video",
+   "one_click": null
+  },
+  {
+   "term": "awesome free ai apis",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout RitOnchain/awesome-free-ai-apis ★2169 (1333/day, +1695 in a day)"
+   ],
+   "examples": [
+    "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+   ],
+   "variants": [
+    "awesome free ai apis",
+    "ritonchain awesome free ai apis",
+    "venus awesome free ai apis"
+   ],
+   "posts": [],
+   "repo": "RitOnchain/awesome-free-ai-apis",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "all uncensored ai",
+   "term": "simbox",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout 51bodila/all-uncensored-ai ★2244 (2244/day)"
+    "GitHub breakout anshpay/simbox ★2173 (576/day, +1375 in a day)"
    ],
    "examples": [
-    "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs "
+    "anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/X"
    ],
    "variants": [
-    "all uncensored ai",
-    "51bodila all uncensored ai",
-    "bodila all uncensored ai"
+    "simbox",
+    "anshpay simbox",
+    "ansh simbox"
    ],
    "posts": [],
-   "repo": "51bodila/all-uncensored-ai",
+   "repo": "anshpay/simbox",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "vodka",
+   "term": "qwen svg",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout skuza-oss/vodka ★1674 (382/day, +1208 in a day)"
+    "GitHub breakout QwenLM/Qwen-SVG ★2690 (732/day, +853 in a day)"
    ],
    "examples": [
-    "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/"
+    "QwenLM/Qwen-SVG: "
    ],
    "variants": [
-    "vodka",
-    "skuza-oss vodka",
-    "skuza vodka"
+    "qwen svg",
+    "qwenlm qwen svg",
+    "qwen qwen svg"
    ],
    "posts": [],
-   "repo": "skuza-oss/vodka",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "tear",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout anomalyco/tear ★1013 (1013/day)"
-   ],
-   "examples": [
-    "anomalyco/tear: Deterministic simulation and model-based testing. Verify your code."
-   ],
-   "variants": [
-    "tear",
-    "anomalyco tear",
-    "anomaly tear"
-   ],
-   "posts": [],
-   "repo": "anomalyco/tear",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "tumblewick sim",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout eltirera1986/tumblewick-sim ★809 (809/day)"
-   ],
-   "examples": [
-    "eltirera1986/tumblewick-sim: Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunk"
-   ],
-   "variants": [
-    "tumblewick sim",
-    "eltirera1986 tumblewick sim"
-   ],
-   "posts": [],
-   "repo": "eltirera1986/tumblewick-sim",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "clayvane sculpt",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout reutalmodil1979/clayvane-sculpt ★806 (806/day)"
-   ],
-   "examples": [
-    "reutalmodil1979/clayvane-sculpt: Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click "
-   ],
-   "variants": [
-    "clayvane sculpt",
-    "reutalmodil1979 clayvane sculpt"
-   ],
-   "posts": [],
-   "repo": "reutalmodil1979/clayvane-sculpt",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "cowlick hair",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout rehihyne1982/cowlick-hair ★802 (802/day)"
-   ],
-   "examples": [
-    "rehihyne1982/cowlick-hair: Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaway"
-   ],
-   "variants": [
-    "cowlick hair",
-    "rehihyne1982 cowlick hair"
-   ],
-   "posts": [],
-   "repo": "rehihyne1982/cowlick-hair",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "quadloom retopo",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout lipszuperna1977/quadloom-retopo ★798 (798/day)"
-   ],
-   "examples": [
-    "lipszuperna1977/quadloom-retopo: Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and me"
-   ],
-   "variants": [
-    "quadloom retopo",
-    "lipszuperna1977 quadloom retopo"
-   ],
-   "posts": [],
-   "repo": "lipszuperna1977/quadloom-retopo",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "thicketry scatter",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout orkeveli1976/thicketry-scatter ★798 (798/day)"
-   ],
-   "examples": [
-    "orkeveli1976/thicketry-scatter: Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered"
-   ],
-   "variants": [
-    "thicketry scatter",
-    "orkeveli1976 thicketry scatter"
-   ],
-   "posts": [],
-   "repo": "orkeveli1976/thicketry-scatter",
+   "repo": "QwenLM/Qwen-SVG",
    "known": "",
    "format": "text",
    "one_click": null
@@ -235,24 +146,34 @@
   "first_run": false,
   "terms": [
    {
-    "term": "grog3d",
+    "term": "ace music v1 flash",
+    "rank": 24,
+    "copies": 1,
+    "examples": [
+     "ACE-Music/ACE-Music-V1-Flash (text-to-audio, ♥249)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #24"
+   },
+   {
+    "term": "swift qwen4",
+    "rank": 34,
+    "copies": 1,
+    "examples": [
+     "ukisai/Swift-Qwen4-35B-A3B (image-text-to-text, ♥175)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #34"
+   },
+   {
+    "term": "bilge",
     "rank": 43,
     "copies": 1,
     "examples": [
-     "facebook/grog3d (image-to-3d, ♥159)"
+     "BILGEM-AI/Bilge-9B-base (text-generation, ♥254)"
     ],
     "recent": 1,
     "note": "Hugging Face: new at #43"
-   },
-   {
-    "term": "swift qwen4 countdown",
-    "rank": 41,
-    "copies": 1,
-    "examples": [
-     "ukisai/swift-qwen4-35b-countdown (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #41"
    }
   ],
   "models": 100,
@@ -263,13 +184,24 @@
   "first_run": false,
   "repos": [
    {
+    "repo": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "name": "all-uncensored-ai",
+    "stars": 5248,
+    "velocity": 3316,
+    "delta": 3004,
+    "age_days": 1.6,
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+    "new": false
+   },
+   {
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 5643,
-    "velocity": 3258,
-    "delta": 3742,
-    "age_days": 1.7,
+    "stars": 8614,
+    "velocity": 3155,
+    "delta": 2971,
+    "age_days": 2.7,
     "description": "Open an app. You're in iOS.",
     "new": false
    },
@@ -277,102 +209,97 @@
     "repo": "larpcity/larp",
     "owner": "larpcity",
     "name": "larp",
-    "stars": 15735,
-    "velocity": 2711,
-    "delta": 1342,
-    "age_days": 5.8,
+    "stars": 16203,
+    "velocity": 2382,
+    "delta": 468,
+    "age_days": 6.8,
     "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-    "new": false
-   },
-   {
-    "repo": "51bodila/quant-trading-math",
-    "owner": "51bodila",
-    "name": "quant-trading-math",
-    "stars": 3089,
-    "velocity": 2288,
-    "delta": null,
-    "age_days": 1.3,
-    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
-    "new": true,
-    "variants": [
-     "quant trading math",
-     "51bodila quant trading math",
-     "bodila quant trading math"
-    ]
-   },
-   {
-    "repo": "51bodila/all-uncensored-ai",
-    "owner": "51bodila",
-    "name": "all-uncensored-ai",
-    "stars": 2244,
-    "velocity": 2244,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
-    "new": true,
-    "variants": [
-     "all uncensored ai",
-     "51bodila all uncensored ai",
-     "bodila all uncensored ai"
-    ]
-   },
-   {
-    "repo": "wrong-nebula/sculta",
-    "owner": "wrong-nebula",
-    "name": "sculta",
-    "stars": 17713,
-    "velocity": 2081,
-    "delta": 1592,
-    "age_days": 8.5,
-    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
-    "new": false
-   },
-   {
-    "repo": "RitOnchain/awesome-claude-trading",
-    "owner": "RitOnchain",
-    "name": "awesome-claude-trading",
-    "stars": 4241,
-    "velocity": 1506,
-    "delta": 416,
-    "age_days": 2.8,
-    "description": "Curated list of awesome Claude trading resources.",
-    "new": false
-   },
-   {
-    "repo": "Misakago/langcore-live2d-studio",
-    "owner": "Misakago",
-    "name": "langcore-live2d-studio",
-    "stars": 2031,
-    "velocity": 1156,
-    "delta": 1422,
-    "age_days": 1.8,
-    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
     "new": false
    },
    {
     "repo": "skuza-oss/vodka",
     "owner": "skuza-oss",
     "name": "vodka",
-    "stars": 1674,
-    "velocity": 382,
-    "delta": 1208,
-    "age_days": 4.4,
+    "stars": 3919,
+    "velocity": 728,
+    "delta": 2245,
+    "age_days": 5.4,
     "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+    "new": false
+   },
+   {
+    "repo": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "name": "sculta",
+    "stars": 18635,
+    "velocity": 1959,
+    "delta": 922,
+    "age_days": 9.5,
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
+    "new": false
+   },
+   {
+    "repo": "RitOnchain/awesome-free-ai-apis",
+    "owner": "RitOnchain",
+    "name": "awesome-free-ai-apis",
+    "stars": 2169,
+    "velocity": 1333,
+    "delta": 1695,
+    "age_days": 1.6,
+    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
     "new": true,
     "variants": [
-     "vodka",
-     "skuza-oss vodka",
-     "skuza vodka"
+     "awesome free ai apis",
+     "ritonchain awesome free ai apis",
+     "venus awesome free ai apis"
     ]
+   },
+   {
+    "repo": "51bodila/quant-trading-math",
+    "owner": "51bodila",
+    "name": "quant-trading-math",
+    "stars": 3521,
+    "velocity": 1499,
+    "delta": 432,
+    "age_days": 2.3,
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+    "new": false
+   },
+   {
+    "repo": "anshpay/simbox",
+    "owner": "anshpay",
+    "name": "simbox",
+    "stars": 2173,
+    "velocity": 576,
+    "delta": 1375,
+    "age_days": 3.8,
+    "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/X",
+    "new": true,
+    "variants": [
+     "simbox",
+     "anshpay simbox",
+     "ansh simbox"
+    ]
+   },
+   {
+    "repo": "RitOnchain/awesome-claude-trading",
+    "owner": "RitOnchain",
+    "name": "awesome-claude-trading",
+    "stars": 4369,
+    "velocity": 1146,
+    "delta": 128,
+    "age_days": 3.8,
+    "description": "Curated list of awesome Claude trading resources.",
+    "new": false
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 5944,
-    "velocity": 1177,
-    "delta": 968,
-    "age_days": 5.1,
+    "stars": 6284,
+    "velocity": 1039,
+    "delta": 340,
+    "age_days": 6.1,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
    },
@@ -380,214 +307,121 @@
     "repo": "anomalyco/tear",
     "owner": "anomalyco",
     "name": "tear",
-    "stars": 1013,
-    "velocity": 1013,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 1557,
+    "velocity": 1011,
+    "delta": 544,
+    "age_days": 1.5,
     "description": "Deterministic simulation and model-based testing. Verify your code.",
+    "new": false
+   },
+   {
+    "repo": "Misakago/langcore-live2d-studio",
+    "owner": "Misakago",
+    "name": "langcore-live2d-studio",
+    "stars": 2711,
+    "velocity": 984,
+    "delta": 680,
+    "age_days": 2.8,
+    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
+    "new": false
+   },
+   {
+    "repo": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+    "owner": "MeshInfiltratorGuide",
+    "name": "Lossless-Scaling-Desktop",
+    "stars": 961,
+    "velocity": 961,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
     "new": true,
     "variants": [
-     "tear",
-     "anomalyco tear",
-     "anomaly tear"
+     "lossless scaling desktop",
+     "meshinfiltratorguide lossless scaling desktop"
     ]
    },
    {
-    "repo": "eltirera1986/tumblewick-sim",
-    "owner": "eltirera1986",
-    "name": "tumblewick-sim",
-    "stars": 809,
-    "velocity": 809,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunk",
+    "repo": "QwenLM/Qwen-SVG",
+    "owner": "QwenLM",
+    "name": "Qwen-SVG",
+    "stars": 2690,
+    "velocity": 732,
+    "delta": 853,
+    "age_days": 3.7,
+    "description": "",
     "new": true,
     "variants": [
-     "tumblewick sim",
-     "eltirera1986 tumblewick sim"
+     "qwen svg",
+     "qwenlm qwen svg",
+     "qwen qwen svg"
     ]
    },
    {
-    "repo": "reutalmodil1979/clayvane-sculpt",
-    "owner": "reutalmodil1979",
-    "name": "clayvane-sculpt",
-    "stars": 806,
-    "velocity": 806,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click ",
-    "new": true,
-    "variants": [
-     "clayvane sculpt",
-     "reutalmodil1979 clayvane sculpt"
-    ]
-   },
-   {
-    "repo": "rehihyne1982/cowlick-hair",
-    "owner": "rehihyne1982",
-    "name": "cowlick-hair",
-    "stars": 802,
-    "velocity": 802,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaway",
-    "new": true,
-    "variants": [
-     "cowlick hair",
-     "rehihyne1982 cowlick hair"
-    ]
-   },
-   {
-    "repo": "lipszuperna1977/quadloom-retopo",
-    "owner": "lipszuperna1977",
-    "name": "quadloom-retopo",
-    "stars": 798,
-    "velocity": 798,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and me",
-    "new": true,
-    "variants": [
-     "quadloom retopo",
-     "lipszuperna1977 quadloom retopo"
-    ]
-   },
-   {
-    "repo": "orkeveli1976/thicketry-scatter",
-    "owner": "orkeveli1976",
-    "name": "thicketry-scatter",
-    "stars": 798,
-    "velocity": 798,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered",
-    "new": true,
-    "variants": [
-     "thicketry scatter",
-     "orkeveli1976 thicketry scatter"
-    ]
+    "repo": "mrnote-ai/MRNote",
+    "owner": "mrnote-ai",
+    "name": "MRNote",
+    "stars": 2033,
+    "velocity": 209,
+    "delta": 797,
+    "age_days": 9.7,
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing",
+    "new": false
    }
   ],
   "terms": [
    {
-    "term": "quant trading math",
+    "term": "awesome free ai apis",
     "recent": 1,
     "variants": [
-     "quant trading math",
-     "51bodila quant trading math",
-     "bodila quant trading math"
+     "awesome free ai apis",
+     "ritonchain awesome free ai apis",
+     "venus awesome free ai apis"
     ],
-    "repo": "51bodila/quant-trading-math",
-    "note": "GitHub breakout 51bodila/quant-trading-math ★3089 (2288/day)",
+    "repo": "RitOnchain/awesome-free-ai-apis",
+    "note": "GitHub breakout RitOnchain/awesome-free-ai-apis ★2169 (1333/day, +1695 in a day)",
     "examples": [
-     "51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie"
+     "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
     ]
    },
    {
-    "term": "all uncensored ai",
+    "term": "simbox",
     "recent": 1,
     "variants": [
-     "all uncensored ai",
-     "51bodila all uncensored ai",
-     "bodila all uncensored ai"
+     "simbox",
+     "anshpay simbox",
+     "ansh simbox"
     ],
-    "repo": "51bodila/all-uncensored-ai",
-    "note": "GitHub breakout 51bodila/all-uncensored-ai ★2244 (2244/day)",
+    "repo": "anshpay/simbox",
+    "note": "GitHub breakout anshpay/simbox ★2173 (576/day, +1375 in a day)",
     "examples": [
-     "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs "
+     "anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/X"
     ]
    },
    {
-    "term": "vodka",
+    "term": "lossless scaling desktop",
     "recent": 1,
     "variants": [
-     "vodka",
-     "skuza-oss vodka",
-     "skuza vodka"
+     "lossless scaling desktop",
+     "meshinfiltratorguide lossless scaling desktop"
     ],
-    "repo": "skuza-oss/vodka",
-    "note": "GitHub breakout skuza-oss/vodka ★1674 (382/day, +1208 in a day)",
+    "repo": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+    "note": "GitHub breakout MeshInfiltratorGuide/Lossless-Scaling-Desktop ★961 (961/day)",
     "examples": [
-     "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/"
+     "MeshInfiltratorGuide/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
     ]
    },
    {
-    "term": "tear",
+    "term": "qwen svg",
     "recent": 1,
     "variants": [
-     "tear",
-     "anomalyco tear",
-     "anomaly tear"
+     "qwen svg",
+     "qwenlm qwen svg",
+     "qwen qwen svg"
     ],
-    "repo": "anomalyco/tear",
-    "note": "GitHub breakout anomalyco/tear ★1013 (1013/day)",
+    "repo": "QwenLM/Qwen-SVG",
+    "note": "GitHub breakout QwenLM/Qwen-SVG ★2690 (732/day, +853 in a day)",
     "examples": [
-     "anomalyco/tear: Deterministic simulation and model-based testing. Verify your code."
-    ]
-   },
-   {
-    "term": "tumblewick sim",
-    "recent": 1,
-    "variants": [
-     "tumblewick sim",
-     "eltirera1986 tumblewick sim"
-    ],
-    "repo": "eltirera1986/tumblewick-sim",
-    "note": "GitHub breakout eltirera1986/tumblewick-sim ★809 (809/day)",
-    "examples": [
-     "eltirera1986/tumblewick-sim: Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunk"
-    ]
-   },
-   {
-    "term": "clayvane sculpt",
-    "recent": 1,
-    "variants": [
-     "clayvane sculpt",
-     "reutalmodil1979 clayvane sculpt"
-    ],
-    "repo": "reutalmodil1979/clayvane-sculpt",
-    "note": "GitHub breakout reutalmodil1979/clayvane-sculpt ★806 (806/day)",
-    "examples": [
-     "reutalmodil1979/clayvane-sculpt: Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click "
-    ]
-   },
-   {
-    "term": "cowlick hair",
-    "recent": 1,
-    "variants": [
-     "cowlick hair",
-     "rehihyne1982 cowlick hair"
-    ],
-    "repo": "rehihyne1982/cowlick-hair",
-    "note": "GitHub breakout rehihyne1982/cowlick-hair ★802 (802/day)",
-    "examples": [
-     "rehihyne1982/cowlick-hair: Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaway"
-    ]
-   },
-   {
-    "term": "quadloom retopo",
-    "recent": 1,
-    "variants": [
-     "quadloom retopo",
-     "lipszuperna1977 quadloom retopo"
-    ],
-    "repo": "lipszuperna1977/quadloom-retopo",
-    "note": "GitHub breakout lipszuperna1977/quadloom-retopo ★798 (798/day)",
-    "examples": [
-     "lipszuperna1977/quadloom-retopo: Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and me"
-    ]
-   },
-   {
-    "term": "thicketry scatter",
-    "recent": 1,
-    "variants": [
-     "thicketry scatter",
-     "orkeveli1976 thicketry scatter"
-    ],
-    "repo": "orkeveli1976/thicketry-scatter",
-    "note": "GitHub breakout orkeveli1976/thicketry-scatter ★798 (798/day)",
-    "examples": [
-     "orkeveli1976/thicketry-scatter: Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry Nodes powered"
+     "QwenLM/Qwen-SVG: "
     ]
    }
   ],
@@ -616,7 +450,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 334,
+  "pending": 341,
   "window_days": 60
  },
  "keywords": {
