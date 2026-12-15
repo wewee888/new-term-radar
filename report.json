@@ -1,7 +1,7 @@
 {
  "leads": [
   {
-   "term": "direct3d v3",
+   "term": "realtime1 mini thinker",
    "kinds": [
     "hf"
    ],
@@ -9,7 +9,26 @@
     "Hugging Face: new at #44"
    ],
    "examples": [
-    "Comfy-Org/Direct3D-v3 (image-to-3d, ♥171)"
+    "fishaudio/realtime1-mini-thinker (audio-text-to-text, ♥139)"
+   ],
+   "variants": [],
+   "posts": [],
+   "known": "",
+   "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "deepseek v4.1 flash 1214",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #1, 3 versions"
+   ],
+   "examples": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text, ♥2483)",
+    "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (image-text-to-text, ♥310)",
+    "unsloth/DeepSeek-V4.1-Flash-1214-GGUF (image-text-to-text, ♥161)"
    ],
    "variants": [],
    "posts": [],
@@ -18,47 +37,42 @@
    "one_click": null
   },
   {
-   "term": "cpp 3d styles",
+   "term": "deepseek v4.1 flash 1214 gsq rco",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout petergpt/cpp-3d-styles ★1350 (543/day, +688 in a day)"
+    "Hugging Face: new at #48"
    ],
    "examples": [
-    "petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
+    "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF (text-generation, ♥214)"
    ],
-   "variants": [
-    "cpp 3d styles",
-    "petergpt cpp 3d styles",
-    "peter cpp 3d styles"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "petergpt/cpp-3d-styles",
    "known": "",
-   "format": "video",
+   "format": "text",
    "one_click": null
   },
   {
-   "term": "tailremote",
+   "term": "freefall",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout LewisOrton/tailremote ★2298 (197/day, +1589 in a day)"
+    "GitHub breakout walidboulanouar/freefall ★1286 (1286/day)"
    ],
    "examples": [
-    "LewisOrton/tailremote: 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale."
+    "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo"
    ],
    "variants": [
-    "tailremote",
-    "lewisorton tailremote",
-    "lewis tailremote"
+    "freefall",
+    "walidboulanouar freefall",
+    "boulanouar freefall"
    ],
    "posts": [],
-   "repo": "LewisOrton/tailremote",
+   "repo": "walidboulanouar/freefall",
    "known": "",
-   "format": "text",
+   "format": "voice",
    "one_click": null
   }
  ],
@@ -69,31 +83,64 @@
   "first_run": false,
   "terms": [
    {
-    "term": "direct3d v3",
+    "term": "deepseek v4.1 flash 1214",
+    "rank": 1,
+    "copies": 3,
+    "examples": [
+     "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text, ♥2483)",
+     "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (image-text-to-text, ♥310)",
+     "unsloth/DeepSeek-V4.1-Flash-1214-GGUF (image-text-to-text, ♥161)"
+    ],
+    "recent": 3,
+    "note": "Hugging Face: new at #1, 3 versions"
+   },
+   {
+    "term": "realtime1 mini thinker",
     "rank": 44,
     "copies": 1,
     "examples": [
-     "Comfy-Org/Direct3D-v3 (image-to-3d, ♥171)"
+     "fishaudio/realtime1-mini-thinker (audio-text-to-text, ♥139)"
     ],
     "recent": 1,
     "note": "Hugging Face: new at #44"
+   },
+   {
+    "term": "deepseek v4.1 flash 1214 gsq rco",
+    "rank": 48,
+    "copies": 1,
+    "examples": [
+     "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF (text-generation, ♥214)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #48"
    }
   ],
   "models": 100,
   "spaces": 100
  },
  "breakout": {
-  "searched": 195,
+  "searched": 200,
   "first_run": false,
   "repos": [
+   {
+    "repo": "LewisOrton/tailremote",
+    "owner": "LewisOrton",
+    "name": "tailremote",
+    "stars": 6026,
+    "velocity": 465,
+    "delta": 3728,
+    "age_days": 13.0,
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tails",
+    "new": false
+   },
    {
     "repo": "wrong-nebula/sculta",
     "owner": "wrong-nebula",
     "name": "sculta",
-    "stars": 24019,
-    "velocity": 2104,
-    "delta": 3557,
-    "age_days": 11.4,
+    "stars": 27251,
+    "velocity": 2148,
+    "delta": 3232,
+    "age_days": 12.7,
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
     "new": false
    },
@@ -101,10 +148,10 @@
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 11779,
-    "velocity": 2540,
-    "delta": 1402,
-    "age_days": 4.6,
+    "stars": 13515,
+    "velocity": 2288,
+    "delta": 1736,
+    "age_days": 5.9,
     "description": "Open an app. You're in iOS.",
     "new": false
    },
@@ -112,10 +159,10 @@
     "repo": "skuza-oss/vodka",
     "owner": "skuza-oss",
     "name": "vodka",
-    "stars": 8455,
-    "velocity": 1160,
-    "delta": 2228,
-    "age_days": 7.3,
+    "stars": 10581,
+    "velocity": 1236,
+    "delta": 2126,
+    "age_days": 8.6,
     "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
     "new": false
    },
@@ -123,10 +170,10 @@
     "repo": "larpcity/larp",
     "owner": "larpcity",
     "name": "larp",
-    "stars": 16782,
-    "velocity": 1927,
-    "delta": 255,
-    "age_days": 8.7,
+    "stars": 17059,
+    "velocity": 1710,
+    "delta": 277,
+    "age_days": 10.0,
     "description": "LarpCity main repository.",
     "new": false
    },
@@ -134,37 +181,37 @@
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 6332,
-    "velocity": 1814,
-    "delta": 448,
-    "age_days": 3.5,
+    "stars": 6822,
+    "velocity": 1433,
+    "delta": 490,
+    "age_days": 4.8,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
    {
-    "repo": "LewisOrton/tailremote",
-    "owner": "LewisOrton",
-    "name": "tailremote",
-    "stars": 2298,
-    "velocity": 197,
-    "delta": 1589,
-    "age_days": 11.7,
-    "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+    "repo": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "name": "freefall",
+    "stars": 1286,
+    "velocity": 1286,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": true,
     "variants": [
-     "tailremote",
-     "lewisorton tailremote",
-     "lewis tailremote"
+     "freefall",
+     "walidboulanouar freefall",
+     "boulanouar freefall"
     ]
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 7111,
-    "velocity": 894,
-    "delta": 508,
-    "age_days": 8.0,
+    "stars": 7593,
+    "velocity": 823,
+    "delta": 482,
+    "age_days": 9.2,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
    },
@@ -172,10 +219,10 @@
     "repo": "51bodila/quant-trading-math",
     "owner": "51bodila",
     "name": "quant-trading-math",
-    "stars": 3799,
-    "velocity": 893,
-    "delta": 123,
-    "age_days": 4.3,
+    "stars": 3937,
+    "velocity": 713,
+    "delta": 138,
+    "age_days": 5.5,
     "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
     "new": false
    },
@@ -183,10 +230,10 @@
     "repo": "RitOnchain/awesome-claude-trading",
     "owner": "RitOnchain",
     "name": "awesome-claude-trading",
-    "stars": 4524,
-    "velocity": 791,
-    "delta": 61,
-    "age_days": 5.7,
+    "stars": 4608,
+    "velocity": 659,
+    "delta": 84,
+    "age_days": 7.0,
     "description": "Curated list of awesome Claude trading resources.",
     "new": false
    },
@@ -194,101 +241,71 @@
     "repo": "RitOnchain/awesome-free-ai-apis",
     "owner": "RitOnchain",
     "name": "awesome-free-ai-apis",
-    "stars": 2750,
-    "velocity": 778,
-    "delta": 176,
-    "age_days": 3.5,
+    "stars": 2898,
+    "velocity": 603,
+    "delta": 148,
+    "age_days": 4.8,
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "new": false
-   },
-   {
-    "repo": "anomalyco/blood",
-    "owner": "anomalyco",
-    "name": "blood",
-    "stars": 1606,
-    "velocity": 760,
-    "delta": 406,
-    "age_days": 2.1,
-    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
     "new": false
    },
    {
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 2063,
-    "velocity": 689,
-    "delta": 671,
-    "age_days": 3.0,
+    "stars": 2549,
+    "velocity": 598,
+    "delta": 486,
+    "age_days": 4.3,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
     "new": false
    },
    {
-    "repo": "petergpt/cpp-3d-styles",
-    "owner": "petergpt",
-    "name": "cpp-3d-styles",
-    "stars": 1350,
-    "velocity": 543,
-    "delta": 688,
-    "age_days": 2.5,
-    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "new": true,
-    "variants": [
-     "cpp 3d styles",
-     "petergpt cpp 3d styles",
-     "peter cpp 3d styles"
-    ]
-   },
-   {
-    "repo": "Misakago/langcore-live2d-studio",
-    "owner": "Misakago",
-    "name": "langcore-live2d-studio",
-    "stars": 3115,
-    "velocity": 668,
-    "delta": 165,
-    "age_days": 4.7,
-    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
+    "repo": "anomalyco/blood",
+    "owner": "anomalyco",
+    "name": "blood",
+    "stars": 1955,
+    "velocity": 578,
+    "delta": 349,
+    "age_days": 3.4,
+    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
     "new": false
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 7345,
-    "velocity": 622,
-    "delta": 112,
-    "age_days": 11.8,
-    "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwardin",
+    "stars": 7496,
+    "velocity": 573,
+    "delta": 151,
+    "age_days": 13.1,
+    "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is exp",
+    "new": false
+   },
+   {
+    "repo": "Misakago/langcore-live2d-studio",
+    "owner": "Misakago",
+    "name": "langcore-live2d-studio",
+    "stars": 3385,
+    "velocity": 571,
+    "delta": 270,
+    "age_days": 5.9,
+    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "tailremote",
+    "term": "freefall",
     "recent": 1,
     "variants": [
-     "tailremote",
-     "lewisorton tailremote",
-     "lewis tailremote"
+     "freefall",
+     "walidboulanouar freefall",
+     "boulanouar freefall"
     ],
-    "repo": "LewisOrton/tailremote",
-    "note": "GitHub breakout LewisOrton/tailremote ★2298 (197/day, +1589 in a day)",
+    "repo": "walidboulanouar/freefall",
+    "note": "GitHub breakout walidboulanouar/freefall ★1286 (1286/day)",
     "examples": [
-     "LewisOrton/tailremote: 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale."
-    ]
-   },
-   {
-    "term": "cpp 3d styles",
-    "recent": 1,
-    "variants": [
-     "cpp 3d styles",
-     "petergpt cpp 3d styles",
-     "peter cpp 3d styles"
-    ],
-    "repo": "petergpt/cpp-3d-styles",
-    "note": "GitHub breakout petergpt/cpp-3d-styles ★1350 (543/day, +688 in a day)",
-    "examples": [
-     "petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
+     "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo"
     ]
    }
   ],
@@ -317,7 +334,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 348,
+  "pending": 352,
   "window_days": 60
  },
  "keywords": {
