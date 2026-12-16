@@ -1,51 +1,15 @@
 {
  "leads": [
   {
-   "term": "realtime1 mini thinker",
+   "term": "minimax h3 unrestricted ref2va",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #44"
+    "Hugging Face Spaces: new at #25"
    ],
    "examples": [
-    "fishaudio/realtime1-mini-thinker (audio-text-to-text, ♥139)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "voice",
-   "one_click": null
-  },
-  {
-   "term": "deepseek v4.1 flash 1214",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #1, 3 versions"
-   ],
-   "examples": [
-    "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text, ♥2483)",
-    "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (image-text-to-text, ♥310)",
-    "unsloth/DeepSeek-V4.1-Flash-1214-GGUF (image-text-to-text, ♥161)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "image",
-   "one_click": null
-  },
-  {
-   "term": "deepseek v4.1 flash 1214 gsq rco",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #48"
-   ],
-   "examples": [
-    "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF (text-generation, ♥214)"
+    "cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA (gradio, ♥133)"
    ],
    "variants": [],
    "posts": [],
@@ -54,25 +18,69 @@
    "one_click": null
   },
   {
-   "term": "freefall",
+   "term": "explainer video",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout walidboulanouar/freefall ★1286 (1286/day)"
+    "GitHub breakout doorlessai/explainer-video ★2005 (205/day, +791 in a day)"
    ],
    "examples": [
-    "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo"
+    "doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in "
    ],
    "variants": [
-    "freefall",
-    "walidboulanouar freefall",
-    "boulanouar freefall"
+    "explainer video",
+    "doorlessai explainer video",
+    "doorless explainer video"
    ],
    "posts": [],
-   "repo": "walidboulanouar/freefall",
+   "repo": "doorlessai/explainer-video",
+   "known": "",
+   "format": "video",
+   "one_click": null
+  },
+  {
+   "term": "opensky",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout saadkamal/opensky ★1221 (916/day, +916 in a day)"
+   ],
+   "examples": [
+    "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w"
+   ],
+   "variants": [
+    "opensky",
+    "saadkamal opensky",
+    "saad opensky"
+   ],
+   "posts": [],
+   "repo": "saadkamal/opensky",
    "known": "",
    "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "hotd0g",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout lostfnm/hotd0g ★1398 (318/day, +669 in a day)"
+   ],
+   "examples": [
+    "lostfnm/hotd0g: "
+   ],
+   "variants": [
+    "hotd0g",
+    "lostfnm hotd0g",
+    "lost hotd0g"
+   ],
+   "posts": [],
+   "repo": "lostfnm/hotd0g",
+   "known": "",
+   "format": "text",
    "one_click": null
   }
  ],
@@ -83,64 +91,42 @@
   "first_run": false,
   "terms": [
    {
-    "term": "deepseek v4.1 flash 1214",
-    "rank": 1,
-    "copies": 3,
-    "examples": [
-     "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text, ♥2483)",
-     "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (image-text-to-text, ♥310)",
-     "unsloth/DeepSeek-V4.1-Flash-1214-GGUF (image-text-to-text, ♥161)"
-    ],
-    "recent": 3,
-    "note": "Hugging Face: new at #1, 3 versions"
-   },
-   {
-    "term": "realtime1 mini thinker",
-    "rank": 44,
+    "term": "minimax h3 unrestricted ref2va",
+    "rank": 25,
     "copies": 1,
     "examples": [
-     "fishaudio/realtime1-mini-thinker (audio-text-to-text, ♥139)"
+     "cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA (gradio, ♥133)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #44"
-   },
-   {
-    "term": "deepseek v4.1 flash 1214 gsq rco",
-    "rank": 48,
-    "copies": 1,
-    "examples": [
-     "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF (text-generation, ♥214)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #48"
+    "note": "Hugging Face Spaces: new at #25"
    }
   ],
   "models": 100,
   "spaces": 100
  },
  "breakout": {
-  "searched": 200,
+  "searched": 198,
   "first_run": false,
   "repos": [
    {
-    "repo": "LewisOrton/tailremote",
-    "owner": "LewisOrton",
-    "name": "tailremote",
-    "stars": 6026,
-    "velocity": 465,
-    "delta": 3728,
-    "age_days": 13.0,
-    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tails",
+    "repo": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "name": "freefall",
+    "stars": 10010,
+    "velocity": 7922,
+    "delta": 8724,
+    "age_days": 1.3,
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
    },
    {
     "repo": "wrong-nebula/sculta",
     "owner": "wrong-nebula",
     "name": "sculta",
-    "stars": 27251,
-    "velocity": 2148,
-    "delta": 3232,
-    "age_days": 12.7,
+    "stars": 28770,
+    "velocity": 2130,
+    "delta": 1519,
+    "age_days": 13.5,
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
     "new": false
    },
@@ -148,81 +134,113 @@
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 13515,
-    "velocity": 2288,
-    "delta": 1736,
-    "age_days": 5.9,
+    "stars": 14189,
+    "velocity": 2109,
+    "delta": 674,
+    "age_days": 6.7,
     "description": "Open an app. You're in iOS.",
     "new": false
    },
    {
-    "repo": "skuza-oss/vodka",
-    "owner": "skuza-oss",
-    "name": "vodka",
-    "stars": 10581,
-    "velocity": 1236,
-    "delta": 2126,
-    "age_days": 8.6,
-    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
-    "new": false
-   },
-   {
-    "repo": "larpcity/larp",
-    "owner": "larpcity",
-    "name": "larp",
-    "stars": 17059,
-    "velocity": 1710,
-    "delta": 277,
-    "age_days": 10.0,
-    "description": "LarpCity main repository.",
+    "repo": "LewisOrton/tailremote",
+    "owner": "LewisOrton",
+    "name": "tailremote",
+    "stars": 7814,
+    "velocity": 567,
+    "delta": 1788,
+    "age_days": 13.8,
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tails",
     "new": false
    },
    {
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 6822,
-    "velocity": 1433,
-    "delta": 490,
-    "age_days": 4.8,
+    "stars": 7036,
+    "velocity": 1261,
+    "delta": 214,
+    "age_days": 5.6,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
    {
-    "repo": "walidboulanouar/freefall",
-    "owner": "walidboulanouar",
-    "name": "freefall",
-    "stars": 1286,
-    "velocity": 1286,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+    "repo": "skuza-oss/vodka",
+    "owner": "skuza-oss",
+    "name": "vodka",
+    "stars": 11676,
+    "velocity": 1244,
+    "delta": 1095,
+    "age_days": 9.4,
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+    "new": false
+   },
+   {
+    "repo": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "name": "opensky",
+    "stars": 1221,
+    "velocity": 916,
+    "delta": 916,
+    "age_days": 1.3,
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": true,
     "variants": [
-     "freefall",
-     "walidboulanouar freefall",
-     "boulanouar freefall"
+     "opensky",
+     "saadkamal opensky",
+     "saad opensky"
+    ]
+   },
+   {
+    "repo": "doorlessai/explainer-video",
+    "owner": "doorlessai",
+    "name": "explainer-video",
+    "stars": 2005,
+    "velocity": 205,
+    "delta": 791,
+    "age_days": 9.8,
+    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in ",
+    "new": true,
+    "variants": [
+     "explainer video",
+     "doorlessai explainer video",
+     "doorless explainer video"
     ]
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 7593,
-    "velocity": 823,
-    "delta": 482,
-    "age_days": 9.2,
+    "stars": 7881,
+    "velocity": 784,
+    "delta": 288,
+    "age_days": 10.0,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
+   },
+   {
+    "repo": "lostfnm/hotd0g",
+    "owner": "lostfnm",
+    "name": "hotd0g",
+    "stars": 1398,
+    "velocity": 318,
+    "delta": 669,
+    "age_days": 4.4,
+    "description": "",
+    "new": true,
+    "variants": [
+     "hotd0g",
+     "lostfnm hotd0g",
+     "lost hotd0g"
+    ]
    },
    {
     "repo": "51bodila/quant-trading-math",
     "owner": "51bodila",
     "name": "quant-trading-math",
-    "stars": 3937,
-    "velocity": 713,
-    "delta": 138,
-    "age_days": 5.5,
+    "stars": 4005,
+    "velocity": 631,
+    "delta": 68,
+    "age_days": 6.3,
     "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
     "new": false
    },
@@ -230,82 +248,88 @@
     "repo": "RitOnchain/awesome-claude-trading",
     "owner": "RitOnchain",
     "name": "awesome-claude-trading",
-    "stars": 4608,
-    "velocity": 659,
-    "delta": 84,
-    "age_days": 7.0,
+    "stars": 4642,
+    "velocity": 594,
+    "delta": 34,
+    "age_days": 7.8,
     "description": "Curated list of awesome Claude trading resources.",
-    "new": false
-   },
-   {
-    "repo": "RitOnchain/awesome-free-ai-apis",
-    "owner": "RitOnchain",
-    "name": "awesome-free-ai-apis",
-    "stars": 2898,
-    "velocity": 603,
-    "delta": 148,
-    "age_days": 4.8,
-    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "new": false
-   },
-   {
-    "repo": "ACE-Music/ACE-Music-V1-Flash",
-    "owner": "ACE-Music",
-    "name": "ACE-Music-V1-Flash",
-    "stars": 2549,
-    "velocity": 598,
-    "delta": 486,
-    "age_days": 4.3,
-    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
-    "new": false
-   },
-   {
-    "repo": "anomalyco/blood",
-    "owner": "anomalyco",
-    "name": "blood",
-    "stars": 1955,
-    "velocity": 578,
-    "delta": 349,
-    "age_days": 3.4,
-    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
     "new": false
    },
    {
     "repo": "mxhm11cr/WSM",
     "owner": "mxhm11cr",
     "name": "WSM",
-    "stars": 7496,
-    "velocity": 573,
-    "delta": 151,
-    "age_days": 13.1,
+    "stars": 7549,
+    "velocity": 543,
+    "delta": 53,
+    "age_days": 13.9,
     "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is exp",
     "new": false
    },
    {
-    "repo": "Misakago/langcore-live2d-studio",
-    "owner": "Misakago",
-    "name": "langcore-live2d-studio",
-    "stars": 3385,
-    "velocity": 571,
-    "delta": 270,
-    "age_days": 5.9,
-    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "name": "ACE-Music-V1-Flash",
+    "stars": 2760,
+    "velocity": 543,
+    "delta": 211,
+    "age_days": 5.1,
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+    "new": false
+   },
+   {
+    "repo": "RitOnchain/awesome-free-ai-apis",
+    "owner": "RitOnchain",
+    "name": "awesome-free-ai-apis",
+    "stars": 3003,
+    "velocity": 534,
+    "delta": 105,
+    "age_days": 5.6,
+    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "freefall",
+    "term": "opensky",
     "recent": 1,
     "variants": [
-     "freefall",
-     "walidboulanouar freefall",
-     "boulanouar freefall"
+     "opensky",
+     "saadkamal opensky",
+     "saad opensky"
     ],
-    "repo": "walidboulanouar/freefall",
-    "note": "GitHub breakout walidboulanouar/freefall ★1286 (1286/day)",
+    "repo": "saadkamal/opensky",
+    "note": "GitHub breakout saadkamal/opensky ★1221 (916/day, +916 in a day)",
     "examples": [
-     "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo"
+     "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w"
+    ]
+   },
+   {
+    "term": "explainer video",
+    "recent": 1,
+    "variants": [
+     "explainer video",
+     "doorlessai explainer video",
+     "doorless explainer video"
+    ],
+    "repo": "doorlessai/explainer-video",
+    "note": "GitHub breakout doorlessai/explainer-video ★2005 (205/day, +791 in a day)",
+    "examples": [
+     "doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in "
+    ]
+   },
+   {
+    "term": "hotd0g",
+    "recent": 1,
+    "variants": [
+     "hotd0g",
+     "lostfnm hotd0g",
+     "lost hotd0g"
+    ],
+    "repo": "lostfnm/hotd0g",
+    "note": "GitHub breakout lostfnm/hotd0g ★1398 (318/day, +669 in a day)",
+    "examples": [
+     "lostfnm/hotd0g: "
     ]
    }
   ],
@@ -334,7 +358,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 352,
+  "pending": 356,
   "window_days": 60
  },
  "keywords": {

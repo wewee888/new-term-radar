@@ -4,36 +4,37 @@
 
 | Term | Signals | Name score | Known | Search variants | Examples |
 |---|---|---|---|---|---|
-| **realtime1 mini thinker** 🎙 | Hugging Face: new at #44 | — | none | — | fishaudio/realtime1-mini-thinker (audio-text-to-te |
-| **deepseek v4.1 flash 1214** 🖼 | Hugging Face: new at #1, 3 versions | — | none | — | deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-t / OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored |
-| **deepseek v4.1 flash 1214 gsq rco** | Hugging Face: new at #48 | — | none | — | AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ |
-| **freefall** 🎙 | GitHub breakout walidboulanouar/freefall ★1286 (1286/day) | — | none | walidboulanouar freefall, boulanouar freefall | walidboulanouar/freefall: The #1 open-source alter |
+| **minimax h3 unrestricted ref2va** | Hugging Face Spaces: new at #25 | — | none | — | cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF |
+| **explainer video** 🎬 | GitHub breakout doorlessai/explainer-video ★2005 (205/day, +791 in a day) | — | none | doorlessai explainer video, doorless explainer video | doorlessai/explainer-video: Recreate the visual st |
+| **opensky** 🎙 | GitHub breakout saadkamal/opensky ★1221 (916/day, +916 in a day) | — | none | saadkamal opensky, saad opensky | saadkamal/opensky: The best open-source alternativ |
+| **hotd0g** | GitHub breakout lostfnm/hotd0g ★1398 (318/day, +669 in a day) | — | none | lostfnm hotd0g, lost hotd0g | lostfnm/hotd0g:  |
 
 🎬 video · 🎙 voice · 🖼 image: what the thing makes, the usual order of what visitors pay for (video > voice > image > text). ⚡ = a post with 1,000+ likes walks through a manual workflow or rides a trend: a one-click tool nobody has built yet. Read the posts before acting on a tag.
 
 ### Topic: AI video
 
-Nothing new on this topic today
+- Candidate **explainer video**: GitHub breakout doorlessai/explainer-video ★2005 (205/day, +791 in a day)
+- Breakout repo [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) ★2005 (205/day): Recreate the visual styles of 100+ viral YouTube 3D & animat
 
 ### ② Single-repo breakouts (created in the last 14 days, by stars a day; 🆕 = first day above the bar)
 
 | Repo | ★ | Per day | Since yesterday | Age (days) | About |
 |---|---|---|---|---|---|
-| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 6026 | 465 | +3728 | 13.0 | The fastest remote desktop. 0.5 MB native host (macOS · Wind |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 27251 | 2148 | +3232 | 12.7 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an inde |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 13515 | 2288 | +1736 | 5.9 | Open an app. You're in iOS. |
-| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 10581 | 1236 | +2126 | 8.6 | VODKA — high-performance Windows D3D12 Xbox Series compatibi |
-| [larpcity/larp](https://github.com/larpcity/larp) | 17059 | 1710 | +277 | 10.0 | LarpCity main repository. |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6822 | 1433 | +490 | 4.8 | Your own uncensored AI on your computer or phone. One comman |
-| 🆕 [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 1286 | 1286 | — | 1.0 | The #1 open-source alternative to OpenAI Skydive. Talk, it c |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 7593 | 823 | +482 | 9.2 | Game-Anything: Play Games. Learn Anything |
-| [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 3937 | 713 | +138 | 5.5 | The math behind quant trading bots: 10 levels, 50 formulas,  |
-| [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 4608 | 659 | +84 | 7.0 | Curated list of awesome Claude trading resources. |
-| [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 2898 | 603 | +148 | 4.8 | Curated factory of every free AI API : 89 verified providers |
-| [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2549 | 598 | +486 | 4.3 | ACE Music V1 Flash: text to whole songs on your own computer |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 1955 | 578 | +349 | 3.4 | A safe systems programming language with zero unsafe, typed  |
-| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 7496 | 573 | +151 | 13.1 | Run Mac apps on Windows in their own windows, with Xcode, iO |
-| [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 3385 | 571 | +270 | 5.9 | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 10010 | 7922 | +8724 | 1.3 | The #1 open-source alternative to OpenAI Skydive. Talk, it c |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 28770 | 2130 | +1519 | 13.5 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an inde |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 14189 | 2109 | +674 | 6.7 | Open an app. You're in iOS. |
+| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 7814 | 567 | +1788 | 13.8 | The fastest remote desktop. 0.5 MB native host (macOS · Wind |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 7036 | 1261 | +214 | 5.6 | Your own uncensored AI on your computer or phone. One comman |
+| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 11676 | 1244 | +1095 | 9.4 | VODKA — high-performance Windows D3D12 Xbox Series compatibi |
+| 🆕 [saadkamal/opensky](https://github.com/saadkamal/opensky) | 1221 | 916 | +916 | 1.3 | The best open-source alternative to OpenAI Skydive for macOS |
+| 🆕 [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 2005 | 205 | +791 | 9.8 | Recreate the visual styles of 100+ viral YouTube 3D & animat |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 7881 | 784 | +288 | 10.0 | Game-Anything: Play Games. Learn Anything |
+| 🆕 [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | 1398 | 318 | +669 | 4.4 |  |
+| [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 4005 | 631 | +68 | 6.3 | The math behind quant trading bots: 10 levels, 50 formulas,  |
+| [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | 4642 | 594 | +34 | 7.8 | Curated list of awesome Claude trading resources. |
+| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 7549 | 543 | +53 | 13.9 | Run Mac apps on Windows in their own windows, with Xcode, iO |
+| [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2760 | 543 | +211 | 5.1 | ACE Music V1 Flash: text to whole songs on your own computer |
+| [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 3003 | 534 | +105 | 5.6 | Curated factory of every free AI API : 89 verified providers |
 
 ### ⑤ Review (terms reported 14 days ago: did they rise in Google Trends?)
 
@@ -42,5 +43,5 @@ No term is due today (skipped)
 ### Data status
 
 - ① HF: 100 trending models, 100 trending Spaces
-- ② breakouts: 200 new repos searched
+- ② breakouts: 198 new repos searched
 - AIsa data spend this run: $0.000 (the name judge's tokens are billed apart)
