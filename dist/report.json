@@ -1,39 +1,44 @@
 {
  "leads": [
   {
-   "term": "loyal 6gb",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #27"
-   ],
-   "examples": [
-    "LoyalAI/loyal-6gb (text-generation, ♥223)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "deskdive",
+   "term": "humanoit",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout lymvista/DeskDive ★1005 (674/day)"
+    "GitHub breakout azakhary/humanoit ★996 (616/day, +533 in a day)"
    ],
    "examples": [
-    "lymvista/DeskDive: Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live /"
+    "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
    ],
    "variants": [
-    "deskdive",
-    "lymvista deskdive"
+    "humanoit",
+    "azakhary humanoit",
+    "avetis humanoit"
    ],
    "posts": [],
-   "repo": "lymvista/DeskDive",
+   "repo": "azakhary/humanoit",
+   "known": "",
+   "format": "video",
+   "one_click": null
+  },
+  {
+   "term": "siri llm",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout SirilLM/siri-llm ★698 (698/day)"
+   ],
+   "examples": [
+    "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+   ],
+   "variants": [
+    "siri llm",
+    "sirillm siri llm"
+   ],
+   "posts": [],
+   "repo": "SirilLM/siri-llm",
    "known": "",
    "format": "text",
    "one_click": null
@@ -44,18 +49,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "loyal 6gb",
-    "rank": 27,
-    "copies": 1,
-    "examples": [
-     "LoyalAI/loyal-6gb (text-generation, ♥223)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #27"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -67,32 +61,21 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 17677,
-    "velocity": 9322,
-    "delta": 7667,
-    "age_days": 1.9,
+    "stars": 21045,
+    "velocity": 9202,
+    "delta": 3368,
+    "age_days": 2.3,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-    "new": false
-   },
-   {
-    "repo": "wrong-nebula/sculta",
-    "owner": "wrong-nebula",
-    "name": "sculta",
-    "stars": 29845,
-    "velocity": 2110,
-    "delta": 1075,
-    "age_days": 14.1,
-    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI",
     "new": false
    },
    {
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 14707,
-    "velocity": 1998,
-    "delta": 518,
-    "age_days": 7.4,
+    "stars": 14905,
+    "velocity": 1923,
+    "delta": 198,
+    "age_days": 7.8,
     "description": "Open an app. You're in iOS.",
     "new": false
    },
@@ -100,10 +83,10 @@
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 2639,
-    "velocity": 1342,
-    "delta": 1418,
-    "age_days": 2.0,
+    "stars": 3567,
+    "velocity": 1514,
+    "delta": 928,
+    "age_days": 2.4,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
@@ -111,10 +94,10 @@
     "repo": "skuza-oss/vodka",
     "owner": "skuza-oss",
     "name": "vodka",
-    "stars": 12369,
-    "velocity": 1235,
-    "delta": 693,
-    "age_days": 10.0,
+    "stars": 12658,
+    "velocity": 1216,
+    "delta": 289,
+    "age_days": 10.4,
     "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
     "new": false
    },
@@ -122,69 +105,85 @@
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 7150,
-    "velocity": 1151,
-    "delta": 114,
-    "age_days": 6.2,
+    "stars": 7193,
+    "velocity": 1089,
+    "delta": 43,
+    "age_days": 6.6,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
-    "new": false
-   },
-   {
-    "repo": "LewisOrton/tailremote",
-    "owner": "LewisOrton",
-    "name": "tailremote",
-    "stars": 8837,
-    "velocity": 613,
-    "delta": 1023,
-    "age_days": 14.4,
-    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tails",
-    "new": false
-   },
-   {
-    "repo": "HKUDS/Game-Anything",
-    "owner": "HKUDS",
-    "name": "Game-Anything",
-    "stars": 8023,
-    "velocity": 751,
-    "delta": 142,
-    "age_days": 10.7,
-    "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
    },
    {
     "repo": "lymvista/DeskDive",
     "owner": "lymvista",
     "name": "DeskDive",
-    "stars": 1005,
-    "velocity": 674,
-    "delta": null,
-    "age_days": 1.5,
+    "stars": 1504,
+    "velocity": 799,
+    "delta": 499,
+    "age_days": 1.9,
     "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live /",
+    "new": false
+   },
+   {
+    "repo": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "name": "Game-Anything",
+    "stars": 8100,
+    "velocity": 732,
+    "delta": 77,
+    "age_days": 11.1,
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "new": false
+   },
+   {
+    "repo": "SirilLM/siri-llm",
+    "owner": "SirilLM",
+    "name": "siri-llm",
+    "stars": 698,
+    "velocity": 698,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "new": true,
     "variants": [
-     "deskdive",
-     "lymvista deskdive"
+     "siri llm",
+     "sirillm siri llm"
     ]
    },
    {
-    "repo": "doorlessai/explainer-video",
-    "owner": "doorlessai",
-    "name": "explainer-video",
-    "stars": 2635,
-    "velocity": 253,
-    "delta": 630,
-    "age_days": 10.4,
-    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in ",
+    "repo": "azakhary/humanoit",
+    "owner": "azakhary",
+    "name": "humanoit",
+    "stars": 996,
+    "velocity": 616,
+    "delta": 533,
+    "age_days": 1.6,
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "new": true,
+    "variants": [
+     "humanoit",
+     "azakhary humanoit",
+     "avetis humanoit"
+    ]
+   },
+   {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "name": "ACE-Music-V1-Flash",
+    "stars": 3441,
+    "velocity": 563,
+    "delta": 527,
+    "age_days": 6.1,
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
     "new": false
    },
    {
     "repo": "51bodila/quant-trading-math",
     "owner": "51bodila",
     "name": "quant-trading-math",
-    "stars": 4044,
-    "velocity": 579,
-    "delta": 39,
-    "age_days": 7.0,
+    "stars": 4056,
+    "velocity": 550,
+    "delta": 12,
+    "age_days": 7.4,
     "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
     "new": false
    },
@@ -192,59 +191,73 @@
     "repo": "RitOnchain/awesome-claude-trading",
     "owner": "RitOnchain",
     "name": "awesome-claude-trading",
-    "stars": 4671,
-    "velocity": 553,
-    "delta": 29,
-    "age_days": 8.4,
+    "stars": 4681,
+    "velocity": 530,
+    "delta": 10,
+    "age_days": 8.8,
     "description": "Curated list of awesome Claude trading resources.",
     "new": false
    },
    {
-    "repo": "mxhm11cr/WSM",
-    "owner": "mxhm11cr",
-    "name": "WSM",
-    "stars": 7590,
-    "velocity": 522,
-    "delta": 41,
-    "age_days": 14.5,
-    "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is exp",
+    "repo": "RitOnchain/awesome-free-ai-apis",
+    "owner": "RitOnchain",
+    "name": "awesome-free-ai-apis",
+    "stars": 3063,
+    "velocity": 461,
+    "delta": 23,
+    "age_days": 6.6,
+    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
     "new": false
    },
    {
-    "repo": "lostfnm/hotd0g",
-    "owner": "lostfnm",
-    "name": "hotd0g",
-    "stars": 1911,
-    "velocity": 380,
-    "delta": 513,
-    "age_days": 5.0,
-    "description": "",
+    "repo": "Misakago/langcore-live2d-studio",
+    "owner": "Misakago",
+    "name": "langcore-live2d-studio",
+    "stars": 3562,
+    "velocity": 458,
+    "delta": 29,
+    "age_days": 7.8,
+    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "new": false
    },
    {
-    "repo": "ACE-Music/ACE-Music-V1-Flash",
-    "owner": "ACE-Music",
-    "name": "ACE-Music-V1-Flash",
-    "stars": 2914,
-    "velocity": 510,
-    "delta": 154,
-    "age_days": 5.7,
-    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+    "repo": "anomalyco/blood",
+    "owner": "anomalyco",
+    "name": "blood",
+    "stars": 2287,
+    "velocity": 437,
+    "delta": 38,
+    "age_days": 5.2,
+    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "deskdive",
+    "term": "siri llm",
     "recent": 1,
     "variants": [
-     "deskdive",
-     "lymvista deskdive"
+     "siri llm",
+     "sirillm siri llm"
     ],
-    "repo": "lymvista/DeskDive",
-    "note": "GitHub breakout lymvista/DeskDive ★1005 (674/day)",
+    "repo": "SirilLM/siri-llm",
+    "note": "GitHub breakout SirilLM/siri-llm ★698 (698/day)",
     "examples": [
-     "lymvista/DeskDive: Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live /"
+     "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+    ]
+   },
+   {
+    "term": "humanoit",
+    "recent": 1,
+    "variants": [
+     "humanoit",
+     "azakhary humanoit",
+     "avetis humanoit"
+    ],
+    "repo": "azakhary/humanoit",
+    "note": "GitHub breakout azakhary/humanoit ★996 (616/day, +533 in a day)",
+    "examples": [
+     "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     ]
    }
   ],
@@ -273,7 +286,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 358,
+  "pending": 360,
   "window_days": 60
  },
  "keywords": {
