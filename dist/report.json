@@ -1,67 +1,110 @@
 {
  "leads": [
   {
-   "term": "ai waifu generator",
+   "term": "uncensored ai photo video generator",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout arkanapatrick/AI-Waifu-Generator ★502 (502/day)"
+    "GitHub breakout stefaniaeth2/uncensored-ai-photo-video-generator ★613 (613/day)"
    ],
    "examples": [
-    "arkanapatrick/AI-Waifu-Generator: AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streamin"
+    "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai"
    ],
    "variants": [
-    "ai waifu generator",
-    "arkanapatrick ai waifu generator"
+    "uncensored ai photo video generator",
+    "stefaniaeth2 uncensored ai photo video generator"
    ],
    "posts": [],
-   "repo": "arkanapatrick/AI-Waifu-Generator",
+   "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
    "known": "",
-   "format": "image",
+   "format": "video",
    "one_click": null
   },
   {
-   "term": "ai futa manhwa generator",
+   "term": "uncensored ai image video generator",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout erlansandi76/AI-Futa-Manhwa-Generator ★500 (500/day)"
+    "GitHub breakout kesnsandi/Uncensored-AI-Image-Video-Generator ★853 (279/day, +502 in a day)"
    ],
    "examples": [
-    "erlansandi76/AI-Futa-Manhwa-Generator: Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c"
+    "kesnsandi/Uncensored-AI-Image-Video-Generator: Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short"
    ],
    "variants": [
-    "ai futa manhwa generator",
-    "erlansandi76 ai futa manhwa generator"
+    "uncensored ai image video generator",
+    "kesnsandi uncensored ai image video generator"
    ],
    "posts": [],
-   "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
+   "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
    "known": "",
-   "format": "image",
+   "format": "video",
    "one_click": null
   },
   {
-   "term": "ai manga girl generator",
+   "term": "rattle",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout anbianpatrick/AI-Manga-Girl-Generator ★495 (495/day)"
+    "GitHub breakout anthropics/rattle ★2442 (2186/day)"
    ],
    "examples": [
-    "anbianpatrick/AI-Manga-Girl-Generator: AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga read"
+    "anthropics/rattle: "
    ],
    "variants": [
-    "ai manga girl generator",
-    "anbianpatrick ai manga girl generator",
-    "bayu ai manga girl generator"
+    "rattle",
+    "anthropics rattle",
+    "anthropic rattle"
    ],
    "posts": [],
-   "repo": "anbianpatrick/AI-Manga-Girl-Generator",
+   "repo": "anthropics/rattle",
    "known": "",
-   "format": "image",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "nomodem",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout jonathanmuller/NoModem ★1521 (1102/day)"
+   ],
+   "examples": [
+    "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r"
+   ],
+   "variants": [
+    "nomodem",
+    "jonathanmuller nomodem"
+   ],
+   "posts": [],
+   "repo": "jonathanmuller/NoModem",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "101 percent of astra 6 3",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout 51bodila/101-percent-of-astra-6.3 ★891 (881/day, +518 in a day)"
+   ],
+   "examples": [
+    "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+   ],
+   "variants": [
+    "101 percent of astra 6 3",
+    "51bodila 101 percent of astra 6 3",
+    "bodila 101 percent of astra 6 3"
+   ],
+   "posts": [],
+   "repo": "51bodila/101-percent-of-astra-6.3",
+   "known": "",
+   "format": "text",
    "one_click": null
   }
  ],
@@ -82,21 +125,37 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 27150,
-    "velocity": 8324,
-    "delta": 2497,
-    "age_days": 3.3,
+    "stars": 29824,
+    "velocity": 7959,
+    "delta": 2674,
+    "age_days": 3.7,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
+   },
+   {
+    "repo": "anthropics/rattle",
+    "owner": "anthropics",
+    "name": "rattle",
+    "stars": 2442,
+    "velocity": 2186,
+    "delta": null,
+    "age_days": 1.1,
+    "description": "",
+    "new": true,
+    "variants": [
+     "rattle",
+     "anthropics rattle",
+     "anthropic rattle"
+    ]
    },
    {
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 15741,
-    "velocity": 1804,
-    "delta": 376,
-    "age_days": 8.7,
+    "stars": 16130,
+    "velocity": 1751,
+    "delta": 389,
+    "age_days": 9.2,
     "description": "Open an app. You're in iOS.",
     "new": false
    },
@@ -104,10 +163,10 @@
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 5051,
-    "velocity": 1516,
-    "delta": 504,
-    "age_days": 3.3,
+    "stars": 5539,
+    "velocity": 1451,
+    "delta": 488,
+    "age_days": 3.8,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
@@ -115,54 +174,85 @@
     "repo": "skuza-oss/vodka",
     "owner": "skuza-oss",
     "name": "vodka",
-    "stars": 13458,
-    "velocity": 1183,
-    "delta": 354,
-    "age_days": 11.4,
+    "stars": 13906,
+    "velocity": 1172,
+    "delta": 448,
+    "age_days": 11.9,
     "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+    "new": false
+   },
+   {
+    "repo": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "name": "NoModem",
+    "stars": 1521,
+    "velocity": 1102,
+    "delta": null,
+    "age_days": 1.4,
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+    "new": true,
+    "variants": [
+     "nomodem",
+     "jonathanmuller nomodem"
+    ]
+   },
+   {
+    "repo": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "name": "all-uncensored-ai",
+    "stars": 7889,
+    "velocity": 978,
+    "delta": 294,
+    "age_days": 8.1,
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
    {
     "repo": "SirilLM/siri-llm",
     "owner": "SirilLM",
     "name": "siri-llm",
-    "stars": 1739,
-    "velocity": 1035,
-    "delta": 308,
-    "age_days": 1.7,
+    "stars": 1998,
+    "velocity": 923,
+    "delta": 259,
+    "age_days": 2.2,
     "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "new": false
-   },
-   {
-    "repo": "51bodila/all-uncensored-ai",
-    "owner": "51bodila",
-    "name": "all-uncensored-ai",
-    "stars": 7595,
-    "velocity": 1002,
-    "delta": 253,
-    "age_days": 7.6,
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
    {
     "repo": "lymvista/DeskDive",
     "owner": "lymvista",
     "name": "DeskDive",
-    "stars": 2460,
-    "velocity": 861,
-    "delta": 385,
-    "age_days": 2.9,
+    "stars": 3065,
+    "velocity": 917,
+    "delta": 605,
+    "age_days": 3.3,
     "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ",
     "new": false
+   },
+   {
+    "repo": "51bodila/101-percent-of-astra-6.3",
+    "owner": "51bodila",
+    "name": "101-percent-of-astra-6.3",
+    "stars": 891,
+    "velocity": 881,
+    "delta": 518,
+    "age_days": 1.0,
+    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "new": true,
+    "variants": [
+     "101 percent of astra 6 3",
+     "51bodila 101 percent of astra 6 3",
+     "bodila 101 percent of astra 6 3"
+    ]
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 8260,
-    "velocity": 686,
-    "delta": 62,
-    "age_days": 12.0,
+    "stars": 8359,
+    "velocity": 667,
+    "delta": 99,
+    "age_days": 12.5,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
    },
@@ -170,132 +260,121 @@
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 1763,
-    "velocity": 680,
-    "delta": 281,
-    "age_days": 2.6,
+    "stars": 2029,
+    "velocity": 659,
+    "delta": 266,
+    "age_days": 3.1,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
+   },
+   {
+    "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "owner": "stefaniaeth2",
+    "name": "uncensored-ai-photo-video-generator",
+    "stars": 613,
+    "velocity": 613,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
+    "new": true,
+    "variants": [
+     "uncensored ai photo video generator",
+     "stefaniaeth2 uncensored ai photo video generator"
+    ]
    },
    {
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 4165,
-    "velocity": 588,
-    "delta": 446,
-    "age_days": 7.1,
+    "stars": 4606,
+    "velocity": 609,
+    "delta": 441,
+    "age_days": 7.6,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
     "new": false
    },
    {
-    "repo": "xzx34/PaperDraw",
-    "owner": "xzx34",
-    "name": "PaperDraw",
-    "stars": 692,
-    "velocity": 511,
-    "delta": 130,
-    "age_days": 1.4,
-    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and",
-    "new": false
-   },
-   {
-    "repo": "arkanapatrick/AI-Waifu-Generator",
-    "owner": "arkanapatrick",
-    "name": "AI-Waifu-Generator",
-    "stars": 502,
-    "velocity": 502,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streamin",
+    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+    "owner": "kesnsandi",
+    "name": "Uncensored-AI-Image-Video-Generator",
+    "stars": 853,
+    "velocity": 279,
+    "delta": 502,
+    "age_days": 3.1,
+    "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short",
     "new": true,
     "variants": [
-     "ai waifu generator",
-     "arkanapatrick ai waifu generator"
+     "uncensored ai image video generator",
+     "kesnsandi uncensored ai image video generator"
     ]
-   },
-   {
-    "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
-    "owner": "erlansandi76",
-    "name": "AI-Futa-Manhwa-Generator",
-    "stars": 500,
-    "velocity": 500,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c",
-    "new": true,
-    "variants": [
-     "ai futa manhwa generator",
-     "erlansandi76 ai futa manhwa generator"
-    ]
-   },
-   {
-    "repo": "anbianpatrick/AI-Manga-Girl-Generator",
-    "owner": "anbianpatrick",
-    "name": "AI-Manga-Girl-Generator",
-    "stars": 495,
-    "velocity": 495,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga read",
-    "new": true,
-    "variants": [
-     "ai manga girl generator",
-     "anbianpatrick ai manga girl generator",
-     "bayu ai manga girl generator"
-    ]
-   },
-   {
-    "repo": "51bodila/quant-trading-math",
-    "owner": "51bodila",
-    "name": "quant-trading-math",
-    "stars": 4074,
-    "velocity": 488,
-    "delta": 8,
-    "age_days": 8.3,
-    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
-    "new": false
    }
   ],
   "terms": [
    {
-    "term": "ai waifu generator",
+    "term": "rattle",
     "recent": 1,
     "variants": [
-     "ai waifu generator",
-     "arkanapatrick ai waifu generator"
+     "rattle",
+     "anthropics rattle",
+     "anthropic rattle"
     ],
-    "repo": "arkanapatrick/AI-Waifu-Generator",
-    "note": "GitHub breakout arkanapatrick/AI-Waifu-Generator ★502 (502/day)",
+    "repo": "anthropics/rattle",
+    "note": "GitHub breakout anthropics/rattle ★2442 (2186/day)",
     "examples": [
-     "arkanapatrick/AI-Waifu-Generator: AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streamin"
+     "anthropics/rattle: "
     ]
    },
    {
-    "term": "ai futa manhwa generator",
+    "term": "nomodem",
     "recent": 1,
     "variants": [
-     "ai futa manhwa generator",
-     "erlansandi76 ai futa manhwa generator"
+     "nomodem",
+     "jonathanmuller nomodem"
     ],
-    "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
-    "note": "GitHub breakout erlansandi76/AI-Futa-Manhwa-Generator ★500 (500/day)",
+    "repo": "jonathanmuller/NoModem",
+    "note": "GitHub breakout jonathanmuller/NoModem ★1521 (1102/day)",
     "examples": [
-     "erlansandi76/AI-Futa-Manhwa-Generator: Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c"
+     "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r"
     ]
    },
    {
-    "term": "ai manga girl generator",
+    "term": "101 percent of astra 6 3",
     "recent": 1,
     "variants": [
-     "ai manga girl generator",
-     "anbianpatrick ai manga girl generator",
-     "bayu ai manga girl generator"
+     "101 percent of astra 6 3",
+     "51bodila 101 percent of astra 6 3",
+     "bodila 101 percent of astra 6 3"
     ],
-    "repo": "anbianpatrick/AI-Manga-Girl-Generator",
-    "note": "GitHub breakout anbianpatrick/AI-Manga-Girl-Generator ★495 (495/day)",
+    "repo": "51bodila/101-percent-of-astra-6.3",
+    "note": "GitHub breakout 51bodila/101-percent-of-astra-6.3 ★891 (881/day, +518 in a day)",
     "examples": [
-     "anbianpatrick/AI-Manga-Girl-Generator: AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga read"
+     "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+    ]
+   },
+   {
+    "term": "uncensored ai photo video generator",
+    "recent": 1,
+    "variants": [
+     "uncensored ai photo video generator",
+     "stefaniaeth2 uncensored ai photo video generator"
+    ],
+    "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "note": "GitHub breakout stefaniaeth2/uncensored-ai-photo-video-generator ★613 (613/day)",
+    "examples": [
+     "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai"
+    ]
+   },
+   {
+    "term": "uncensored ai image video generator",
+    "recent": 1,
+    "variants": [
+     "uncensored ai image video generator",
+     "kesnsandi uncensored ai image video generator"
+    ],
+    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+    "note": "GitHub breakout kesnsandi/Uncensored-AI-Image-Video-Generator ★853 (279/day, +502 in a day)",
+    "examples": [
+     "kesnsandi/Uncensored-AI-Image-Video-Generator: Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short"
     ]
    }
   ],
@@ -324,7 +403,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 365,
+  "pending": 370,
   "window_days": 60
  },
  "keywords": {
