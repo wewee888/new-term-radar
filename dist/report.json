@@ -1,40 +1,65 @@
 {
  "leads": [
   {
-   "term": "nemochonk nano",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #18"
-   ],
-   "examples": [
-    "mistralai/NemoChonk-Nano-95B-A7B-Preview (?, ♥271)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "paperdraw",
+   "term": "ai waifu generator",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout xzx34/PaperDraw ★562 (562/day)"
+    "GitHub breakout arkanapatrick/AI-Waifu-Generator ★502 (502/day)"
    ],
    "examples": [
-    "xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and"
+    "arkanapatrick/AI-Waifu-Generator: AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streamin"
    ],
    "variants": [
-    "paperdraw",
-    "xzx34 paperdraw",
-    "zixiang paperdraw"
+    "ai waifu generator",
+    "arkanapatrick ai waifu generator"
    ],
    "posts": [],
-   "repo": "xzx34/PaperDraw",
+   "repo": "arkanapatrick/AI-Waifu-Generator",
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "ai futa manhwa generator",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout erlansandi76/AI-Futa-Manhwa-Generator ★500 (500/day)"
+   ],
+   "examples": [
+    "erlansandi76/AI-Futa-Manhwa-Generator: Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c"
+   ],
+   "variants": [
+    "ai futa manhwa generator",
+    "erlansandi76 ai futa manhwa generator"
+   ],
+   "posts": [],
+   "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
+   "known": "",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "ai manga girl generator",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout anbianpatrick/AI-Manga-Girl-Generator ★495 (495/day)"
+   ],
+   "examples": [
+    "anbianpatrick/AI-Manga-Girl-Generator: AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga read"
+   ],
+   "variants": [
+    "ai manga girl generator",
+    "anbianpatrick ai manga girl generator",
+    "bayu ai manga girl generator"
+   ],
+   "posts": [],
+   "repo": "anbianpatrick/AI-Manga-Girl-Generator",
    "known": "",
    "format": "image",
    "one_click": null
@@ -45,18 +70,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "nemochonk nano",
-    "rank": 18,
-    "copies": 1,
-    "examples": [
-     "mistralai/NemoChonk-Nano-95B-A7B-Preview (?, ♥271)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #18"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -68,10 +82,10 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 24653,
-    "velocity": 8940,
-    "delta": 3608,
-    "age_days": 2.8,
+    "stars": 27150,
+    "velocity": 8324,
+    "delta": 2497,
+    "age_days": 3.3,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
    },
@@ -79,10 +93,10 @@
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 15365,
-    "velocity": 1868,
-    "delta": 460,
-    "age_days": 8.2,
+    "stars": 15741,
+    "velocity": 1804,
+    "delta": 376,
+    "age_days": 8.7,
     "description": "Open an app. You're in iOS.",
     "new": false
    },
@@ -90,43 +104,43 @@
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 4547,
-    "velocity": 1608,
-    "delta": 980,
-    "age_days": 2.8,
+    "stars": 5051,
+    "velocity": 1516,
+    "delta": 504,
+    "age_days": 3.3,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
-    "new": false
-   },
-   {
-    "repo": "SirilLM/siri-llm",
-    "owner": "SirilLM",
-    "name": "siri-llm",
-    "stars": 1431,
-    "velocity": 1217,
-    "delta": 733,
-    "age_days": 1.2,
-    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "new": false
    },
    {
     "repo": "skuza-oss/vodka",
     "owner": "skuza-oss",
     "name": "vodka",
-    "stars": 13104,
-    "velocity": 1205,
-    "delta": 446,
-    "age_days": 10.9,
+    "stars": 13458,
+    "velocity": 1183,
+    "delta": 354,
+    "age_days": 11.4,
     "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+    "new": false
+   },
+   {
+    "repo": "SirilLM/siri-llm",
+    "owner": "SirilLM",
+    "name": "siri-llm",
+    "stars": 1739,
+    "velocity": 1035,
+    "delta": 308,
+    "age_days": 1.7,
+    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "new": false
    },
    {
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 7342,
-    "velocity": 1038,
-    "delta": 149,
-    "age_days": 7.1,
+    "stars": 7595,
+    "velocity": 1002,
+    "delta": 253,
+    "age_days": 7.6,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
@@ -134,10 +148,10 @@
     "repo": "lymvista/DeskDive",
     "owner": "lymvista",
     "name": "DeskDive",
-    "stars": 2075,
-    "velocity": 882,
-    "delta": 571,
-    "age_days": 2.4,
+    "stars": 2460,
+    "velocity": 861,
+    "delta": 385,
+    "age_days": 2.9,
     "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ",
     "new": false
    },
@@ -145,10 +159,10 @@
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 8198,
-    "velocity": 710,
-    "delta": 98,
-    "age_days": 11.5,
+    "stars": 8260,
+    "velocity": 686,
+    "delta": 62,
+    "age_days": 12.0,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
    },
@@ -156,10 +170,10 @@
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 1482,
-    "velocity": 710,
-    "delta": 486,
-    "age_days": 2.1,
+    "stars": 1763,
+    "velocity": 680,
+    "delta": 281,
+    "age_days": 2.6,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
    },
@@ -167,10 +181,10 @@
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 3719,
-    "velocity": 565,
-    "delta": 278,
-    "age_days": 6.6,
+    "stars": 4165,
+    "velocity": 588,
+    "delta": 446,
+    "age_days": 7.1,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
     "new": false
    },
@@ -178,76 +192,110 @@
     "repo": "xzx34/PaperDraw",
     "owner": "xzx34",
     "name": "PaperDraw",
-    "stars": 562,
-    "velocity": 562,
+    "stars": 692,
+    "velocity": 511,
+    "delta": 130,
+    "age_days": 1.4,
+    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and",
+    "new": false
+   },
+   {
+    "repo": "arkanapatrick/AI-Waifu-Generator",
+    "owner": "arkanapatrick",
+    "name": "AI-Waifu-Generator",
+    "stars": 502,
+    "velocity": 502,
     "delta": null,
     "age_days": 1.0,
-    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and",
+    "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streamin",
     "new": true,
     "variants": [
-     "paperdraw",
-     "xzx34 paperdraw",
-     "zixiang paperdraw"
+     "ai waifu generator",
+     "arkanapatrick ai waifu generator"
+    ]
+   },
+   {
+    "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
+    "owner": "erlansandi76",
+    "name": "AI-Futa-Manhwa-Generator",
+    "stars": 500,
+    "velocity": 500,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c",
+    "new": true,
+    "variants": [
+     "ai futa manhwa generator",
+     "erlansandi76 ai futa manhwa generator"
+    ]
+   },
+   {
+    "repo": "anbianpatrick/AI-Manga-Girl-Generator",
+    "owner": "anbianpatrick",
+    "name": "AI-Manga-Girl-Generator",
+    "stars": 495,
+    "velocity": 495,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga read",
+    "new": true,
+    "variants": [
+     "ai manga girl generator",
+     "anbianpatrick ai manga girl generator",
+     "bayu ai manga girl generator"
     ]
    },
    {
     "repo": "51bodila/quant-trading-math",
     "owner": "51bodila",
     "name": "quant-trading-math",
-    "stars": 4066,
-    "velocity": 519,
-    "delta": 10,
-    "age_days": 7.8,
+    "stars": 4074,
+    "velocity": 488,
+    "delta": 8,
+    "age_days": 8.3,
     "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
-    "new": false
-   },
-   {
-    "repo": "RitOnchain/awesome-claude-trading",
-    "owner": "RitOnchain",
-    "name": "awesome-claude-trading",
-    "stars": 4693,
-    "velocity": 504,
-    "delta": 12,
-    "age_days": 9.3,
-    "description": "Curated list of awesome Claude trading resources.",
-    "new": false
-   },
-   {
-    "repo": "RitOnchain/awesome-free-ai-apis",
-    "owner": "RitOnchain",
-    "name": "awesome-free-ai-apis",
-    "stars": 3122,
-    "velocity": 438,
-    "delta": 59,
-    "age_days": 7.1,
-    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-    "new": false
-   },
-   {
-    "repo": "Misakago/langcore-live2d-studio",
-    "owner": "Misakago",
-    "name": "langcore-live2d-studio",
-    "stars": 3606,
-    "velocity": 437,
-    "delta": 44,
-    "age_days": 8.2,
-    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "paperdraw",
+    "term": "ai waifu generator",
     "recent": 1,
     "variants": [
-     "paperdraw",
-     "xzx34 paperdraw",
-     "zixiang paperdraw"
+     "ai waifu generator",
+     "arkanapatrick ai waifu generator"
     ],
-    "repo": "xzx34/PaperDraw",
-    "note": "GitHub breakout xzx34/PaperDraw ★562 (562/day)",
+    "repo": "arkanapatrick/AI-Waifu-Generator",
+    "note": "GitHub breakout arkanapatrick/AI-Waifu-Generator ★502 (502/day)",
     "examples": [
-     "xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and"
+     "arkanapatrick/AI-Waifu-Generator: AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streamin"
+    ]
+   },
+   {
+    "term": "ai futa manhwa generator",
+    "recent": 1,
+    "variants": [
+     "ai futa manhwa generator",
+     "erlansandi76 ai futa manhwa generator"
+    ],
+    "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
+    "note": "GitHub breakout erlansandi76/AI-Futa-Manhwa-Generator ★500 (500/day)",
+    "examples": [
+     "erlansandi76/AI-Futa-Manhwa-Generator: Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c"
+    ]
+   },
+   {
+    "term": "ai manga girl generator",
+    "recent": 1,
+    "variants": [
+     "ai manga girl generator",
+     "anbianpatrick ai manga girl generator",
+     "bayu ai manga girl generator"
+    ],
+    "repo": "anbianpatrick/AI-Manga-Girl-Generator",
+    "note": "GitHub breakout anbianpatrick/AI-Manga-Girl-Generator ★495 (495/day)",
+    "examples": [
+     "anbianpatrick/AI-Manga-Girl-Generator: AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga read"
     ]
    }
   ],
@@ -276,7 +324,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 362,
+  "pending": 365,
   "window_days": 60
  },
  "keywords": {
