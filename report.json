@@ -1,110 +1,20 @@
 {
  "leads": [
   {
-   "term": "uncensored ai photo video generator",
+   "term": "muse glimmer 1.5",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout stefaniaeth2/uncensored-ai-photo-video-generator ★613 (613/day)"
+    "Hugging Face: new at #12"
    ],
    "examples": [
-    "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai"
+    "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text, ♥367)"
    ],
-   "variants": [
-    "uncensored ai photo video generator",
-    "stefaniaeth2 uncensored ai photo video generator"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
    "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "uncensored ai image video generator",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout kesnsandi/Uncensored-AI-Image-Video-Generator ★853 (279/day, +502 in a day)"
-   ],
-   "examples": [
-    "kesnsandi/Uncensored-AI-Image-Video-Generator: Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short"
-   ],
-   "variants": [
-    "uncensored ai image video generator",
-    "kesnsandi uncensored ai image video generator"
-   ],
-   "posts": [],
-   "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-   "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "rattle",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout anthropics/rattle ★2442 (2186/day)"
-   ],
-   "examples": [
-    "anthropics/rattle: "
-   ],
-   "variants": [
-    "rattle",
-    "anthropics rattle",
-    "anthropic rattle"
-   ],
-   "posts": [],
-   "repo": "anthropics/rattle",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "nomodem",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout jonathanmuller/NoModem ★1521 (1102/day)"
-   ],
-   "examples": [
-    "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r"
-   ],
-   "variants": [
-    "nomodem",
-    "jonathanmuller nomodem"
-   ],
-   "posts": [],
-   "repo": "jonathanmuller/NoModem",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "101 percent of astra 6 3",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout 51bodila/101-percent-of-astra-6.3 ★891 (881/day, +518 in a day)"
-   ],
-   "examples": [
-    "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
-   ],
-   "variants": [
-    "101 percent of astra 6 3",
-    "51bodila 101 percent of astra 6 3",
-    "bodila 101 percent of astra 6 3"
-   ],
-   "posts": [],
-   "repo": "51bodila/101-percent-of-astra-6.3",
-   "known": "",
-   "format": "text",
+   "format": "image",
    "one_click": null
   }
  ],
@@ -113,7 +23,18 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "muse glimmer 1.5",
+    "rank": 12,
+    "copies": 1,
+    "examples": [
+     "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text, ♥367)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #12"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -122,51 +43,57 @@
   "first_run": false,
   "repos": [
    {
-    "repo": "walidboulanouar/freefall",
-    "owner": "walidboulanouar",
-    "name": "freefall",
-    "stars": 29824,
-    "velocity": 7959,
-    "delta": 2674,
-    "age_days": 3.7,
-    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-    "new": false
-   },
-   {
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 2442,
-    "velocity": 2186,
-    "delta": null,
-    "age_days": 1.1,
+    "stars": 11858,
+    "velocity": 7337,
+    "delta": 9416,
+    "age_days": 1.6,
     "description": "",
-    "new": true,
-    "variants": [
-     "rattle",
-     "anthropics rattle",
-     "anthropic rattle"
-    ]
+    "new": false
+   },
+   {
+    "repo": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "name": "freefall",
+    "stars": 31325,
+    "velocity": 7377,
+    "delta": 1501,
+    "age_days": 4.2,
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+    "new": false
    },
    {
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 16130,
-    "velocity": 1751,
-    "delta": 389,
-    "age_days": 9.2,
+    "stars": 16435,
+    "velocity": 1692,
+    "delta": 305,
+    "age_days": 9.7,
     "description": "Open an app. You're in iOS.",
+    "new": false
+   },
+   {
+    "repo": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "name": "NoModem",
+    "stars": 2907,
+    "velocity": 1547,
+    "delta": 1386,
+    "age_days": 1.9,
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
    {
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 5539,
-    "velocity": 1451,
-    "delta": 488,
-    "age_days": 3.8,
+    "stars": 5800,
+    "velocity": 1344,
+    "delta": 261,
+    "age_days": 4.3,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
@@ -174,210 +101,114 @@
     "repo": "skuza-oss/vodka",
     "owner": "skuza-oss",
     "name": "vodka",
-    "stars": 13906,
-    "velocity": 1172,
-    "delta": 448,
-    "age_days": 11.9,
+    "stars": 14205,
+    "velocity": 1149,
+    "delta": 299,
+    "age_days": 12.4,
     "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
-    "new": false
-   },
-   {
-    "repo": "jonathanmuller/NoModem",
-    "owner": "jonathanmuller",
-    "name": "NoModem",
-    "stars": 1521,
-    "velocity": 1102,
-    "delta": null,
-    "age_days": 1.4,
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
-    "new": true,
-    "variants": [
-     "nomodem",
-     "jonathanmuller nomodem"
-    ]
-   },
-   {
-    "repo": "51bodila/all-uncensored-ai",
-    "owner": "51bodila",
-    "name": "all-uncensored-ai",
-    "stars": 7889,
-    "velocity": 978,
-    "delta": 294,
-    "age_days": 8.1,
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
-    "new": false
-   },
-   {
-    "repo": "SirilLM/siri-llm",
-    "owner": "SirilLM",
-    "name": "siri-llm",
-    "stars": 1998,
-    "velocity": 923,
-    "delta": 259,
-    "age_days": 2.2,
-    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "new": false
-   },
-   {
-    "repo": "lymvista/DeskDive",
-    "owner": "lymvista",
-    "name": "DeskDive",
-    "stars": 3065,
-    "velocity": 917,
-    "delta": 605,
-    "age_days": 3.3,
-    "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ",
-    "new": false
-   },
-   {
-    "repo": "51bodila/101-percent-of-astra-6.3",
-    "owner": "51bodila",
-    "name": "101-percent-of-astra-6.3",
-    "stars": 891,
-    "velocity": 881,
-    "delta": 518,
-    "age_days": 1.0,
-    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-    "new": true,
-    "variants": [
-     "101 percent of astra 6 3",
-     "51bodila 101 percent of astra 6 3",
-     "bodila 101 percent of astra 6 3"
-    ]
-   },
-   {
-    "repo": "HKUDS/Game-Anything",
-    "owner": "HKUDS",
-    "name": "Game-Anything",
-    "stars": 8359,
-    "velocity": 667,
-    "delta": 99,
-    "age_days": 12.5,
-    "description": "Game-Anything: Play Games. Learn Anything",
-    "new": false
-   },
-   {
-    "repo": "azakhary/humanoit",
-    "owner": "azakhary",
-    "name": "humanoit",
-    "stars": 2029,
-    "velocity": 659,
-    "delta": 266,
-    "age_days": 3.1,
-    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
    },
    {
     "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
     "owner": "stefaniaeth2",
     "name": "uncensored-ai-photo-video-generator",
-    "stars": 613,
-    "velocity": 613,
-    "delta": null,
+    "stars": 960,
+    "velocity": 960,
+    "delta": 347,
     "age_days": 1.0,
     "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
-    "new": true,
-    "variants": [
-     "uncensored ai photo video generator",
-     "stefaniaeth2 uncensored ai photo video generator"
-    ]
+    "new": false
+   },
+   {
+    "repo": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "name": "all-uncensored-ai",
+    "stars": 7990,
+    "velocity": 933,
+    "delta": 101,
+    "age_days": 8.6,
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+    "new": false
+   },
+   {
+    "repo": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "name": "DeskDive",
+    "stars": 3504,
+    "velocity": 912,
+    "delta": 439,
+    "age_days": 3.8,
+    "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ",
+    "new": false
+   },
+   {
+    "repo": "SirilLM/siri-llm",
+    "owner": "SirilLM",
+    "name": "siri-llm",
+    "stars": 2101,
+    "velocity": 789,
+    "delta": 103,
+    "age_days": 2.7,
+    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "new": false
+   },
+   {
+    "repo": "azakhary/humanoit",
+    "owner": "azakhary",
+    "name": "humanoit",
+    "stars": 2596,
+    "velocity": 726,
+    "delta": 567,
+    "age_days": 3.6,
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "new": false
+   },
+   {
+    "repo": "51bodila/101-percent-of-astra-6.3",
+    "owner": "51bodila",
+    "name": "101-percent-of-astra-6.3",
+    "stars": 1078,
+    "velocity": 714,
+    "delta": 187,
+    "age_days": 1.5,
+    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "new": false
+   },
+   {
+    "repo": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "name": "Game-Anything",
+    "stars": 8416,
+    "velocity": 646,
+    "delta": 57,
+    "age_days": 13.0,
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "new": false
    },
    {
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 4606,
-    "velocity": 609,
-    "delta": 441,
-    "age_days": 7.6,
+    "stars": 4965,
+    "velocity": 615,
+    "delta": 359,
+    "age_days": 8.1,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
     "new": false
    },
    {
-    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-    "owner": "kesnsandi",
-    "name": "Uncensored-AI-Image-Video-Generator",
-    "stars": 853,
-    "velocity": 279,
-    "delta": 502,
-    "age_days": 3.1,
-    "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short",
-    "new": true,
-    "variants": [
-     "uncensored ai image video generator",
-     "kesnsandi uncensored ai image video generator"
-    ]
+    "repo": "51bodila/quant-trading-math",
+    "owner": "51bodila",
+    "name": "quant-trading-math",
+    "stars": 4099,
+    "velocity": 439,
+    "delta": 11,
+    "age_days": 9.3,
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+    "new": false
    }
   ],
-  "terms": [
-   {
-    "term": "rattle",
-    "recent": 1,
-    "variants": [
-     "rattle",
-     "anthropics rattle",
-     "anthropic rattle"
-    ],
-    "repo": "anthropics/rattle",
-    "note": "GitHub breakout anthropics/rattle ★2442 (2186/day)",
-    "examples": [
-     "anthropics/rattle: "
-    ]
-   },
-   {
-    "term": "nomodem",
-    "recent": 1,
-    "variants": [
-     "nomodem",
-     "jonathanmuller nomodem"
-    ],
-    "repo": "jonathanmuller/NoModem",
-    "note": "GitHub breakout jonathanmuller/NoModem ★1521 (1102/day)",
-    "examples": [
-     "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r"
-    ]
-   },
-   {
-    "term": "101 percent of astra 6 3",
-    "recent": 1,
-    "variants": [
-     "101 percent of astra 6 3",
-     "51bodila 101 percent of astra 6 3",
-     "bodila 101 percent of astra 6 3"
-    ],
-    "repo": "51bodila/101-percent-of-astra-6.3",
-    "note": "GitHub breakout 51bodila/101-percent-of-astra-6.3 ★891 (881/day, +518 in a day)",
-    "examples": [
-     "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
-    ]
-   },
-   {
-    "term": "uncensored ai photo video generator",
-    "recent": 1,
-    "variants": [
-     "uncensored ai photo video generator",
-     "stefaniaeth2 uncensored ai photo video generator"
-    ],
-    "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
-    "note": "GitHub breakout stefaniaeth2/uncensored-ai-photo-video-generator ★613 (613/day)",
-    "examples": [
-     "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai"
-    ]
-   },
-   {
-    "term": "uncensored ai image video generator",
-    "recent": 1,
-    "variants": [
-     "uncensored ai image video generator",
-     "kesnsandi uncensored ai image video generator"
-    ],
-    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-    "note": "GitHub breakout kesnsandi/Uncensored-AI-Image-Video-Generator ★853 (279/day, +502 in a day)",
-    "examples": [
-     "kesnsandi/Uncensored-AI-Image-Video-Generator: Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short"
-    ]
-   }
-  ],
+  "terms": [],
   "window_days": 14
  },
  "sitemap": {
@@ -403,7 +234,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 370,
+  "pending": 371,
   "window_days": 60
  },
  "keywords": {
