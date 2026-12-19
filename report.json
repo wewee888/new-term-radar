@@ -1,20 +1,46 @@
 {
  "leads": [
   {
-   "term": "muse glimmer 1.5",
+   "term": "lossless scaling 2026",
    "kinds": [
-    "hf"
+    "breakout"
    ],
    "signals": [
-    "Hugging Face: new at #12"
+    "GitHub breakout heartchameleonneedle/Lossless-Scaling-2026 ★1007 (1007/day)"
    ],
    "examples": [
-    "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text, ♥367)"
+    "heartchameleonneedle/Lossless-Scaling-2026: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
    ],
-   "variants": [],
+   "variants": [
+    "lossless scaling 2026",
+    "heartchameleonneedle lossless scaling 2026"
+   ],
    "posts": [],
+   "repo": "heartchameleonneedle/Lossless-Scaling-2026",
    "known": "",
-   "format": "image",
+   "format": "video",
+   "one_click": null
+  },
+  {
+   "term": "bob",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout Bndrwe/bob ★770 (770/day)"
+   ],
+   "examples": [
+    "Bndrwe/bob: 3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender."
+   ],
+   "variants": [
+    "bob",
+    "bndrwe bob",
+    "andrew bob"
+   ],
+   "posts": [],
+   "repo": "Bndrwe/bob",
+   "known": "",
+   "format": "text",
    "one_click": null
   }
  ],
@@ -23,18 +49,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "muse glimmer 1.5",
-    "rank": 12,
-    "copies": 1,
-    "examples": [
-     "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text, ♥367)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #12"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -46,10 +61,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 11858,
-    "velocity": 7337,
-    "delta": 9416,
-    "age_days": 1.6,
+    "stars": 18789,
+    "velocity": 8964,
+    "delta": 6931,
+    "age_days": 2.1,
     "description": "",
     "new": false
    },
@@ -57,76 +72,102 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 31325,
-    "velocity": 7377,
-    "delta": 1501,
-    "age_days": 4.2,
+    "stars": 33169,
+    "velocity": 7018,
+    "delta": 1844,
+    "age_days": 4.7,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-    "new": false
-   },
-   {
-    "repo": "tiann/iDroid",
-    "owner": "tiann",
-    "name": "iDroid",
-    "stars": 16435,
-    "velocity": 1692,
-    "delta": 305,
-    "age_days": 9.7,
-    "description": "Open an app. You're in iOS.",
     "new": false
    },
    {
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 2907,
-    "velocity": 1547,
-    "delta": 1386,
-    "age_days": 1.9,
+    "stars": 4480,
+    "velocity": 1899,
+    "delta": 1573,
+    "age_days": 2.4,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
    {
-    "repo": "saadkamal/opensky",
-    "owner": "saadkamal",
-    "name": "opensky",
-    "stars": 5800,
-    "velocity": 1344,
-    "delta": 261,
-    "age_days": 4.3,
-    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
-    "new": false
-   },
-   {
-    "repo": "skuza-oss/vodka",
-    "owner": "skuza-oss",
-    "name": "vodka",
-    "stars": 14205,
-    "velocity": 1149,
-    "delta": 299,
-    "age_days": 12.4,
-    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+    "repo": "tiann/iDroid",
+    "owner": "tiann",
+    "name": "iDroid",
+    "stars": 16919,
+    "velocity": 1660,
+    "delta": 484,
+    "age_days": 10.2,
+    "description": "Open an app. You're in iOS.",
     "new": false
    },
    {
     "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
     "owner": "stefaniaeth2",
     "name": "uncensored-ai-photo-video-generator",
-    "stars": 960,
-    "velocity": 960,
-    "delta": 347,
-    "age_days": 1.0,
+    "stars": 1442,
+    "velocity": 1369,
+    "delta": 482,
+    "age_days": 1.1,
     "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
     "new": false
+   },
+   {
+    "repo": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "name": "opensky",
+    "stars": 6085,
+    "velocity": 1269,
+    "delta": 285,
+    "age_days": 4.8,
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+    "new": false
+   },
+   {
+    "repo": "azakhary/humanoit",
+    "owner": "azakhary",
+    "name": "humanoit",
+    "stars": 3819,
+    "velocity": 942,
+    "delta": 1223,
+    "age_days": 4.1,
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "new": false
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "owner": "skuza-oss",
+    "name": "vodka",
+    "stars": 14720,
+    "velocity": 1146,
+    "delta": 515,
+    "age_days": 12.8,
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+    "new": false
+   },
+   {
+    "repo": "heartchameleonneedle/Lossless-Scaling-2026",
+    "owner": "heartchameleonneedle",
+    "name": "Lossless-Scaling-2026",
+    "stars": 1007,
+    "velocity": 1007,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+    "new": true,
+    "variants": [
+     "lossless scaling 2026",
+     "heartchameleonneedle lossless scaling 2026"
+    ]
    },
    {
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 7990,
-    "velocity": 933,
-    "delta": 101,
-    "age_days": 8.6,
+    "stars": 8113,
+    "velocity": 897,
+    "delta": 123,
+    "age_days": 9.0,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
@@ -134,54 +175,48 @@
     "repo": "lymvista/DeskDive",
     "owner": "lymvista",
     "name": "DeskDive",
-    "stars": 3504,
-    "velocity": 912,
-    "delta": 439,
-    "age_days": 3.8,
+    "stars": 3871,
+    "velocity": 896,
+    "delta": 367,
+    "age_days": 4.3,
     "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live ",
     "new": false
+   },
+   {
+    "repo": "Bndrwe/bob",
+    "owner": "Bndrwe",
+    "name": "bob",
+    "stars": 770,
+    "velocity": 770,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+    "new": true,
+    "variants": [
+     "bob",
+     "bndrwe bob",
+     "andrew bob"
+    ]
    },
    {
     "repo": "SirilLM/siri-llm",
     "owner": "SirilLM",
     "name": "siri-llm",
-    "stars": 2101,
-    "velocity": 789,
-    "delta": 103,
-    "age_days": 2.7,
+    "stars": 2232,
+    "velocity": 710,
+    "delta": 131,
+    "age_days": 3.1,
     "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-    "new": false
-   },
-   {
-    "repo": "azakhary/humanoit",
-    "owner": "azakhary",
-    "name": "humanoit",
-    "stars": 2596,
-    "velocity": 726,
-    "delta": 567,
-    "age_days": 3.6,
-    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "new": false
-   },
-   {
-    "repo": "51bodila/101-percent-of-astra-6.3",
-    "owner": "51bodila",
-    "name": "101-percent-of-astra-6.3",
-    "stars": 1078,
-    "velocity": 714,
-    "delta": 187,
-    "age_days": 1.5,
-    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
     "new": false
    },
    {
     "repo": "HKUDS/Game-Anything",
     "owner": "HKUDS",
     "name": "Game-Anything",
-    "stars": 8416,
-    "velocity": 646,
-    "delta": 57,
-    "age_days": 13.0,
+    "stars": 8507,
+    "velocity": 630,
+    "delta": 91,
+    "age_days": 13.5,
     "description": "Game-Anything: Play Games. Learn Anything",
     "new": false
    },
@@ -189,26 +224,43 @@
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 4965,
-    "velocity": 615,
-    "delta": 359,
-    "age_days": 8.1,
+    "stars": 5385,
+    "velocity": 630,
+    "delta": 420,
+    "age_days": 8.5,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
-    "new": false
-   },
-   {
-    "repo": "51bodila/quant-trading-math",
-    "owner": "51bodila",
-    "name": "quant-trading-math",
-    "stars": 4099,
-    "velocity": 439,
-    "delta": 11,
-    "age_days": 9.3,
-    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
     "new": false
    }
   ],
-  "terms": [],
+  "terms": [
+   {
+    "term": "lossless scaling 2026",
+    "recent": 1,
+    "variants": [
+     "lossless scaling 2026",
+     "heartchameleonneedle lossless scaling 2026"
+    ],
+    "repo": "heartchameleonneedle/Lossless-Scaling-2026",
+    "note": "GitHub breakout heartchameleonneedle/Lossless-Scaling-2026 ★1007 (1007/day)",
+    "examples": [
+     "heartchameleonneedle/Lossless-Scaling-2026: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+    ]
+   },
+   {
+    "term": "bob",
+    "recent": 1,
+    "variants": [
+     "bob",
+     "bndrwe bob",
+     "andrew bob"
+    ],
+    "repo": "Bndrwe/bob",
+    "note": "GitHub breakout Bndrwe/bob ★770 (770/day)",
+    "examples": [
+     "Bndrwe/bob: 3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender."
+    ]
+   }
+  ],
   "window_days": 14
  },
  "sitemap": {
@@ -234,7 +286,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 371,
+  "pending": 372,
   "window_days": 60
  },
  "keywords": {
