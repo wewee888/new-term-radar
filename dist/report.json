@@ -1,66 +1,40 @@
 {
  "leads": [
   {
-   "term": "mitnc",
+   "term": "krea2t revamped unrestricted",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout the-shop/mitnc ★3693 (3693/day)"
+    "Hugging Face Spaces: new at #32"
    ],
    "examples": [
-    "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+    "unisper/Krea2T-Revamped-unrestricted (gradio, ♥37)"
    ],
-   "variants": [
-    "mitnc",
-    "the-shop mitnc",
-    "the mitnc"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "the-shop/mitnc",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "swarmholler",
+   "term": "opentick",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout emberian/swarmholler ★1402 (418/day, +714 in a day)"
+    "GitHub breakout RitOnchain/opentick ★882 (882/day)"
    ],
    "examples": [
-    "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-a"
+    "RitOnchain/opentick: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 depende"
    ],
    "variants": [
-    "swarmholler",
-    "emberian swarmholler"
+    "opentick",
+    "ritonchain opentick",
+    "venus opentick"
    ],
    "posts": [],
-   "repo": "emberian/swarmholler",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "3ufpsync",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout khanhduytran0/3uFPSync ★692 (692/day)"
-   ],
-   "examples": [
-    "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
-   ],
-   "variants": [
-    "3ufpsync",
-    "khanhduytran0 3ufpsync",
-    "duy 3ufpsync"
-   ],
-   "posts": [],
-   "repo": "khanhduytran0/3uFPSync",
+   "repo": "RitOnchain/opentick",
    "known": "",
    "format": "text",
    "one_click": null
@@ -71,7 +45,18 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "krea2t revamped unrestricted",
+    "rank": 32,
+    "copies": 1,
+    "examples": [
+     "unisper/Krea2T-Revamped-unrestricted (gradio, ♥37)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #32"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -80,13 +65,24 @@
   "first_run": false,
   "repos": [
    {
+    "repo": "the-shop/mitnc",
+    "owner": "the-shop",
+    "name": "mitnc",
+    "stars": 10405,
+    "velocity": 8848,
+    "delta": 6712,
+    "age_days": 1.2,
+    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "new": false
+   },
+   {
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 21944,
-    "velocity": 8390,
-    "delta": 3155,
-    "age_days": 2.6,
+    "stars": 24699,
+    "velocity": 7961,
+    "delta": 2755,
+    "age_days": 3.1,
     "description": "",
     "new": false
    },
@@ -94,37 +90,21 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 34328,
-    "velocity": 6544,
-    "delta": 1159,
-    "age_days": 5.2,
+    "stars": 35657,
+    "velocity": 6220,
+    "delta": 1329,
+    "age_days": 5.7,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
-   },
-   {
-    "repo": "the-shop/mitnc",
-    "owner": "the-shop",
-    "name": "mitnc",
-    "stars": 3693,
-    "velocity": 3693,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "new": true,
-    "variants": [
-     "mitnc",
-     "the-shop mitnc",
-     "the mitnc"
-    ]
    },
    {
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 6015,
-    "velocity": 2089,
-    "delta": 1535,
-    "age_days": 2.9,
+    "stars": 7153,
+    "velocity": 2125,
+    "delta": 1138,
+    "age_days": 3.4,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
@@ -132,173 +112,142 @@
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 17210,
-    "velocity": 1607,
-    "delta": 291,
-    "age_days": 10.7,
+    "stars": 17587,
+    "velocity": 1571,
+    "delta": 377,
+    "age_days": 11.2,
     "description": "Open an app. You're in iOS.",
-    "new": false
-   },
-   {
-    "repo": "saadkamal/opensky",
-    "owner": "saadkamal",
-    "name": "opensky",
-    "stars": 6276,
-    "velocity": 1181,
-    "delta": 191,
-    "age_days": 5.3,
-    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
-    "new": false
-   },
-   {
-    "repo": "skuza-oss/vodka",
-    "owner": "skuza-oss",
-    "name": "vodka",
-    "stars": 15139,
-    "velocity": 1133,
-    "delta": 419,
-    "age_days": 13.4,
-    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
     "new": false
    },
    {
     "repo": "Bndrwe/bob",
     "owner": "Bndrwe",
     "name": "bob",
-    "stars": 1542,
+    "stars": 2215,
+    "velocity": 1189,
+    "delta": 673,
+    "age_days": 1.9,
+    "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+    "new": false
+   },
+   {
+    "repo": "skuza-oss/vodka",
+    "owner": "skuza-oss",
+    "name": "vodka",
+    "stars": 15729,
+    "velocity": 1136,
+    "delta": 590,
+    "age_days": 13.9,
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https:/",
+    "new": false
+   },
+   {
+    "repo": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "name": "opensky",
+    "stars": 6502,
     "velocity": 1121,
-    "delta": 772,
-    "age_days": 1.4,
-    "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+    "delta": 226,
+    "age_days": 5.8,
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+    "new": false
+   },
+   {
+    "repo": "khanhduytran0/3uFPSync",
+    "owner": "khanhduytran0",
+    "name": "3uFPSync",
+    "stars": 1413,
+    "velocity": 1076,
+    "delta": 721,
+    "age_days": 1.3,
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
     "new": false
    },
    {
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 4416,
-    "velocity": 965,
-    "delta": 597,
-    "age_days": 4.6,
+    "stars": 5209,
+    "velocity": 1029,
+    "delta": 793,
+    "age_days": 5.1,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
    },
    {
-    "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
-    "owner": "stefaniaeth2",
-    "name": "uncensored-ai-photo-video-generator",
-    "stars": 1442,
-    "velocity": 917,
-    "delta": 0,
-    "age_days": 1.6,
-    "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
+    "repo": "RitOnchain/opentick",
+    "owner": "RitOnchain",
+    "name": "opentick",
+    "stars": 882,
+    "velocity": 882,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 depende",
+    "new": true,
+    "variants": [
+     "opentick",
+     "ritonchain opentick",
+     "venus opentick"
+    ]
+   },
+   {
+    "repo": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "name": "DeskDive",
+    "stars": 4373,
+    "velocity": 821,
+    "delta": 269,
+    "age_days": 5.3,
+    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Li",
     "new": false
    },
    {
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 8162,
-    "velocity": 853,
-    "delta": 49,
-    "age_days": 9.6,
+    "stars": 8230,
+    "velocity": 819,
+    "delta": 68,
+    "age_days": 10.1,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
    {
-    "repo": "lymvista/DeskDive",
-    "owner": "lymvista",
-    "name": "DeskDive",
-    "stars": 4104,
-    "velocity": 848,
-    "delta": 233,
-    "age_days": 4.8,
-    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Li",
+    "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "owner": "stefaniaeth2",
+    "name": "uncensored-ai-photo-video-generator",
+    "stars": 1445,
+    "velocity": 701,
+    "delta": 3,
+    "age_days": 2.1,
+    "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it dai",
     "new": false
-   },
-   {
-    "repo": "emberian/swarmholler",
-    "owner": "emberian",
-    "name": "swarmholler",
-    "stars": 1402,
-    "velocity": 418,
-    "delta": 714,
-    "age_days": 3.4,
-    "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-a",
-    "new": true,
-    "variants": [
-     "swarmholler",
-     "emberian swarmholler"
-    ]
-   },
-   {
-    "repo": "khanhduytran0/3uFPSync",
-    "owner": "khanhduytran0",
-    "name": "3uFPSync",
-    "stars": 692,
-    "velocity": 692,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "new": true,
-    "variants": [
-     "3ufpsync",
-     "khanhduytran0 3ufpsync",
-     "duy 3ufpsync"
-    ]
    },
    {
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 5809,
-    "velocity": 641,
-    "delta": 424,
-    "age_days": 9.1,
+    "stars": 6215,
+    "velocity": 651,
+    "delta": 406,
+    "age_days": 9.6,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "mitnc",
+    "term": "opentick",
     "recent": 1,
     "variants": [
-     "mitnc",
-     "the-shop mitnc",
-     "the mitnc"
+     "opentick",
+     "ritonchain opentick",
+     "venus opentick"
     ],
-    "repo": "the-shop/mitnc",
-    "note": "GitHub breakout the-shop/mitnc ★3693 (3693/day)",
+    "repo": "RitOnchain/opentick",
+    "note": "GitHub breakout RitOnchain/opentick ★882 (882/day)",
     "examples": [
-     "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
-    ]
-   },
-   {
-    "term": "swarmholler",
-    "recent": 1,
-    "variants": [
-     "swarmholler",
-     "emberian swarmholler"
-    ],
-    "repo": "emberian/swarmholler",
-    "note": "GitHub breakout emberian/swarmholler ★1402 (418/day, +714 in a day)",
-    "examples": [
-     "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-a"
-    ]
-   },
-   {
-    "term": "3ufpsync",
-    "recent": 1,
-    "variants": [
-     "3ufpsync",
-     "khanhduytran0 3ufpsync",
-     "duy 3ufpsync"
-    ],
-    "repo": "khanhduytran0/3uFPSync",
-    "note": "GitHub breakout khanhduytran0/3uFPSync ★692 (692/day)",
-    "examples": [
-     "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
+     "RitOnchain/opentick: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 depende"
     ]
    }
   ],
@@ -327,7 +276,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 375,
+  "pending": 377,
   "window_days": 60
  },
  "keywords": {
