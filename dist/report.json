@@ -1,84 +1,46 @@
 {
  "leads": [
   {
-   "term": "actionmeshv2",
+   "term": "chipcell",
    "kinds": [
-    "hf"
+    "breakout"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #9"
+    "GitHub breakout whstudio123/ChipCell ★754 (754/day, +265 in a day)"
    ],
    "examples": [
-    "facebook/ActionMeshV2 (gradio, ♥62)"
+    "whstudio123/ChipCell: A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho"
    ],
-   "variants": [],
+   "variants": [
+    "chipcell",
+    "whstudio123 chipcell"
+   ],
    "posts": [],
+   "repo": "whstudio123/ChipCell",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "anime ai image video generator",
+   "term": "open ui",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout julianpatrick73/Anime-AI-Image-Video-Generator ★2297 (559/day, +1852 in a day)"
+    "GitHub breakout 21ar/open-ui ★615 (587/day)"
    ],
    "examples": [
-    "julianpatrick73/Anime-AI-Image-Video-Generator: Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the brow"
+    "21ar/open-ui: "
    ],
    "variants": [
-    "anime ai image video generator",
-    "julianpatrick73 anime ai image video generator"
+    "open ui",
+    "21ar open ui",
+    "ar open ui"
    ],
    "posts": [],
-   "repo": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "repo": "21ar/open-ui",
    "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "ai girlfriend photo video generator",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout jasersandi/AI-Girlfriend-Photo-Video-Generator ★1844 (297/day, +1414 in a day)"
-   ],
-   "examples": [
-    "jasersandi/AI-Girlfriend-Photo-Video-Generator: AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and s"
-   ],
-   "variants": [
-    "ai girlfriend photo video generator",
-    "jasersandi ai girlfriend photo video generator"
-   ],
-   "posts": [],
-   "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-   "known": "",
-   "format": "video",
-   "one_click": null
-  },
-  {
-   "term": "oppo pad mini macos release",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout GuangYiDing/OPPO-Pad-Mini-macOS-Release ★2561 (483/day, +1174 in a day)"
-   ],
-   "examples": [
-    "GuangYiDing/OPPO-Pad-Mini-macOS-Release: Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-bo"
-   ],
-   "variants": [
-    "oppo pad mini macos release",
-    "guangyiding oppo pad mini macos release",
-    "xiaodingsiren oppo pad mini macos release"
-   ],
-   "posts": [],
-   "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "known": "",
-   "format": "image",
+   "format": "text",
    "one_click": null
   }
  ],
@@ -87,18 +49,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "actionmeshv2",
-    "rank": 9,
-    "copies": 1,
-    "examples": [
-     "facebook/ActionMeshV2 (gradio, ♥62)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #9"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -110,10 +61,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 19262,
-    "velocity": 8240,
-    "delta": 3787,
-    "age_days": 2.3,
+    "stars": 20432,
+    "velocity": 7434,
+    "delta": 1170,
+    "age_days": 2.7,
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "new": false
    },
@@ -121,10 +72,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 29296,
-    "velocity": 6871,
-    "delta": 2334,
-    "age_days": 4.3,
+    "stars": 30383,
+    "velocity": 6499,
+    "delta": 1087,
+    "age_days": 4.7,
     "description": "",
     "new": false
    },
@@ -132,10 +83,10 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 38381,
-    "velocity": 5567,
-    "delta": 1496,
-    "age_days": 6.9,
+    "stars": 39038,
+    "velocity": 5344,
+    "delta": 657,
+    "age_days": 7.3,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
    },
@@ -143,89 +94,32 @@
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 9377,
-    "velocity": 2071,
-    "delta": 1229,
-    "age_days": 4.5,
+    "stars": 9932,
+    "velocity": 2011,
+    "delta": 555,
+    "age_days": 4.9,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
-   },
-   {
-    "repo": "julianpatrick73/Anime-AI-Image-Video-Generator",
-    "owner": "julianpatrick73",
-    "name": "Anime-AI-Image-Video-Generator",
-    "stars": 2297,
-    "velocity": 559,
-    "delta": 1852,
-    "age_days": 4.1,
-    "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the brow",
-    "new": true,
-    "variants": [
-     "anime ai image video generator",
-     "julianpatrick73 anime ai image video generator"
-    ]
    },
    {
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 18213,
-    "velocity": 1474,
-    "delta": 360,
-    "age_days": 12.4,
+    "stars": 18416,
+    "velocity": 1442,
+    "delta": 203,
+    "age_days": 12.8,
     "description": "Open an app. You're in iOS.",
     "new": false
-   },
-   {
-    "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-    "owner": "jasersandi",
-    "name": "AI-Girlfriend-Photo-Video-Generator",
-    "stars": 1844,
-    "velocity": 297,
-    "delta": 1414,
-    "age_days": 6.2,
-    "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and s",
-    "new": true,
-    "variants": [
-     "ai girlfriend photo video generator",
-     "jasersandi ai girlfriend photo video generator"
-    ]
-   },
-   {
-    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-    "owner": "kesnsandi",
-    "name": "Uncensored-AI-Image-Video-Generator",
-    "stars": 1898,
-    "velocity": 306,
-    "delta": 1409,
-    "age_days": 6.2,
-    "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short",
-    "new": false
-   },
-   {
-    "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "owner": "GuangYiDing",
-    "name": "OPPO-Pad-Mini-macOS-Release",
-    "stars": 2561,
-    "velocity": 483,
-    "delta": 1174,
-    "age_days": 5.3,
-    "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-bo",
-    "new": true,
-    "variants": [
-     "oppo pad mini macos release",
-     "guangyiding oppo pad mini macos release",
-     "xiaodingsiren oppo pad mini macos release"
-    ]
    },
    {
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 7025,
-    "velocity": 1009,
-    "delta": 284,
-    "age_days": 7.0,
+    "stars": 7179,
+    "velocity": 973,
+    "delta": 154,
+    "age_days": 7.4,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
@@ -233,97 +127,137 @@
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 6179,
-    "velocity": 993,
-    "delta": 516,
-    "age_days": 6.2,
+    "stars": 6421,
+    "velocity": 968,
+    "delta": 242,
+    "age_days": 6.6,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-    "new": false
-   },
-   {
-    "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
-    "owner": "erlansandi76",
-    "name": "AI-Futa-Manhwa-Generator",
-    "stars": 1440,
-    "velocity": 348,
-    "delta": 939,
-    "age_days": 4.1,
-    "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with c",
-    "new": false
-   },
-   {
-    "repo": "arkanapatrick/AI-Waifu-Generator",
-    "owner": "arkanapatrick",
-    "name": "AI-Waifu-Generator",
-    "stars": 1439,
-    "velocity": 348,
-    "delta": 936,
-    "age_days": 4.1,
-    "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streamin",
     "new": false
    },
    {
     "repo": "Bndrwe/bob",
     "owner": "Bndrwe",
     "name": "bob",
-    "stars": 2799,
-    "velocity": 926,
-    "delta": 263,
-    "age_days": 3.0,
+    "stars": 2901,
+    "velocity": 845,
+    "delta": 102,
+    "age_days": 3.4,
     "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One",
+    "new": false
+   },
+   {
+    "repo": "whstudio123/ChipCell",
+    "owner": "whstudio123",
+    "name": "ChipCell",
+    "stars": 754,
+    "velocity": 754,
+    "delta": 265,
+    "age_days": 1.0,
+    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho",
+    "new": true,
+    "variants": [
+     "chipcell",
+     "whstudio123 chipcell"
+    ]
+   },
+   {
+    "repo": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "name": "DeskDive",
+    "stars": 5054,
+    "velocity": 732,
+    "delta": 112,
+    "age_days": 6.9,
+    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Li",
+    "new": false
+   },
+   {
+    "repo": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "name": "all-uncensored-ai",
+    "stars": 8365,
+    "velocity": 720,
+    "delta": 21,
+    "age_days": 11.6,
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
    {
     "repo": "Sudhendra/pretrain-index",
     "owner": "Sudhendra",
     "name": "pretrain-index",
-    "stars": 1619,
-    "velocity": 805,
-    "delta": 378,
-    "age_days": 2.0,
+    "stars": 1692,
+    "velocity": 698,
+    "delta": 73,
+    "age_days": 2.4,
     "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-veri",
     "new": false
+   },
+   {
+    "repo": "khanhduytran0/3uFPSync",
+    "owner": "khanhduytran0",
+    "name": "3uFPSync",
+    "stars": 2010,
+    "velocity": 697,
+    "delta": 70,
+    "age_days": 2.9,
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "new": false
+   },
+   {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "name": "ACE-Music-V1-Flash",
+    "stars": 7568,
+    "velocity": 680,
+    "delta": 494,
+    "age_days": 11.1,
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+    "new": false
+   },
+   {
+    "repo": "21ar/open-ui",
+    "owner": "21ar",
+    "name": "open-ui",
+    "stars": 615,
+    "velocity": 587,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "",
+    "new": true,
+    "variants": [
+     "open ui",
+     "21ar open ui",
+     "ar open ui"
+    ]
    }
   ],
   "terms": [
    {
-    "term": "anime ai image video generator",
+    "term": "chipcell",
     "recent": 1,
     "variants": [
-     "anime ai image video generator",
-     "julianpatrick73 anime ai image video generator"
+     "chipcell",
+     "whstudio123 chipcell"
     ],
-    "repo": "julianpatrick73/Anime-AI-Image-Video-Generator",
-    "note": "GitHub breakout julianpatrick73/Anime-AI-Image-Video-Generator ★2297 (559/day, +1852 in a day)",
+    "repo": "whstudio123/ChipCell",
+    "note": "GitHub breakout whstudio123/ChipCell ★754 (754/day, +265 in a day)",
     "examples": [
-     "julianpatrick73/Anime-AI-Image-Video-Generator: Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the brow"
+     "whstudio123/ChipCell: A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho"
     ]
    },
    {
-    "term": "ai girlfriend photo video generator",
+    "term": "open ui",
     "recent": 1,
     "variants": [
-     "ai girlfriend photo video generator",
-     "jasersandi ai girlfriend photo video generator"
+     "open ui",
+     "21ar open ui",
+     "ar open ui"
     ],
-    "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-    "note": "GitHub breakout jasersandi/AI-Girlfriend-Photo-Video-Generator ★1844 (297/day, +1414 in a day)",
+    "repo": "21ar/open-ui",
+    "note": "GitHub breakout 21ar/open-ui ★615 (587/day)",
     "examples": [
-     "jasersandi/AI-Girlfriend-Photo-Video-Generator: AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and s"
-    ]
-   },
-   {
-    "term": "oppo pad mini macos release",
-    "recent": 1,
-    "variants": [
-     "oppo pad mini macos release",
-     "guangyiding oppo pad mini macos release",
-     "xiaodingsiren oppo pad mini macos release"
-    ],
-    "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "note": "GitHub breakout GuangYiDing/OPPO-Pad-Mini-macOS-Release ★2561 (483/day, +1174 in a day)",
-    "examples": [
-     "GuangYiDing/OPPO-Pad-Mini-macOS-Release: Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-bo"
+     "21ar/open-ui: "
     ]
    }
   ],
@@ -352,7 +286,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 384,
+  "pending": 386,
   "window_days": 60
  },
  "keywords": {
