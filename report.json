@@ -1,46 +1,42 @@
 {
  "leads": [
   {
-   "term": "chipcell",
+   "term": "krea2",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout whstudio123/ChipCell ★754 (754/day, +265 in a day)"
+    "Hugging Face Spaces: new at #18"
    ],
    "examples": [
-    "whstudio123/ChipCell: A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho"
+    "unisper/Krea2-Studio (gradio, ♥61)"
    ],
-   "variants": [
-    "chipcell",
-    "whstudio123 chipcell"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "whstudio123/ChipCell",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "open ui",
+   "term": "ai best video tool",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout 21ar/open-ui ★615 (587/day)"
+    "GitHub breakout IA-pour-adultes/ai-best-video-tool ★1854 (218/day, +617 in a day)"
    ],
    "examples": [
-    "21ar/open-ui: "
+    "IA-pour-adultes/ai-best-video-tool: Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions alread"
    ],
    "variants": [
-    "open ui",
-    "21ar open ui",
-    "ar open ui"
+    "ai best video tool",
+    "ia-pour-adultes ai best video tool",
+    "hue ai best video tool"
    ],
    "posts": [],
-   "repo": "21ar/open-ui",
+   "repo": "IA-pour-adultes/ai-best-video-tool",
    "known": "",
-   "format": "text",
+   "format": "video",
    "one_click": null
   }
  ],
@@ -49,7 +45,18 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "krea2",
+    "rank": 18,
+    "copies": 1,
+    "examples": [
+     "unisper/Krea2-Studio (gradio, ♥61)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #18"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -61,10 +68,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 20432,
-    "velocity": 7434,
-    "delta": 1170,
-    "age_days": 2.7,
+    "stars": 21729,
+    "velocity": 6649,
+    "delta": 1297,
+    "age_days": 3.3,
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "new": false
    },
@@ -72,10 +79,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 30383,
-    "velocity": 6499,
-    "delta": 1087,
-    "age_days": 4.7,
+    "stars": 31352,
+    "velocity": 6036,
+    "delta": 969,
+    "age_days": 5.2,
     "description": "",
     "new": false
    },
@@ -83,10 +90,10 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 39038,
-    "velocity": 5344,
-    "delta": 657,
-    "age_days": 7.3,
+    "stars": 40001,
+    "velocity": 5112,
+    "delta": 963,
+    "age_days": 7.8,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
    },
@@ -94,80 +101,76 @@
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 9932,
-    "velocity": 2011,
-    "delta": 555,
-    "age_days": 4.9,
+    "stars": 10477,
+    "velocity": 1920,
+    "delta": 545,
+    "age_days": 5.5,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+    "new": false
+   },
+   {
+    "repo": "21ar/open-ui",
+    "owner": "21ar",
+    "name": "open-ui",
+    "stars": 2437,
+    "velocity": 1556,
+    "delta": 1822,
+    "age_days": 1.6,
+    "description": "",
     "new": false
    },
    {
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 18416,
-    "velocity": 1442,
-    "delta": 203,
-    "age_days": 12.8,
-    "description": "Open an app. You're in iOS.",
-    "new": false
-   },
-   {
-    "repo": "saadkamal/opensky",
-    "owner": "saadkamal",
-    "name": "opensky",
-    "stars": 7179,
-    "velocity": 973,
-    "delta": 154,
-    "age_days": 7.4,
-    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+    "stars": 18816,
+    "velocity": 1416,
+    "delta": 400,
+    "age_days": 13.3,
+    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
     "new": false
    },
    {
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 6421,
-    "velocity": 968,
-    "delta": 242,
-    "age_days": 6.6,
+    "stars": 6741,
+    "velocity": 942,
+    "delta": 320,
+    "age_days": 7.2,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "new": false
+   },
+   {
+    "repo": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "name": "opensky",
+    "stars": 7384,
+    "velocity": 935,
+    "delta": 205,
+    "age_days": 7.9,
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
    {
     "repo": "Bndrwe/bob",
     "owner": "Bndrwe",
     "name": "bob",
-    "stars": 2901,
-    "velocity": 845,
-    "delta": 102,
-    "age_days": 3.4,
-    "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One",
+    "stars": 3015,
+    "velocity": 763,
+    "delta": 114,
+    "age_days": 4.0,
+    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "new": false
-   },
-   {
-    "repo": "whstudio123/ChipCell",
-    "owner": "whstudio123",
-    "name": "ChipCell",
-    "stars": 754,
-    "velocity": 754,
-    "delta": 265,
-    "age_days": 1.0,
-    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho",
-    "new": true,
-    "variants": [
-     "chipcell",
-     "whstudio123 chipcell"
-    ]
    },
    {
     "repo": "lymvista/DeskDive",
     "owner": "lymvista",
     "name": "DeskDive",
-    "stars": 5054,
-    "velocity": 732,
-    "delta": 112,
-    "age_days": 6.9,
+    "stars": 5342,
+    "velocity": 720,
+    "delta": 288,
+    "age_days": 7.4,
     "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Li",
     "new": false
    },
@@ -175,89 +178,76 @@
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 8365,
-    "velocity": 720,
-    "delta": 21,
-    "age_days": 11.6,
+    "stars": 8411,
+    "velocity": 693,
+    "delta": 46,
+    "age_days": 12.1,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
-    "new": false
-   },
-   {
-    "repo": "Sudhendra/pretrain-index",
-    "owner": "Sudhendra",
-    "name": "pretrain-index",
-    "stars": 1692,
-    "velocity": 698,
-    "delta": 73,
-    "age_days": 2.4,
-    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-veri",
-    "new": false
-   },
-   {
-    "repo": "khanhduytran0/3uFPSync",
-    "owner": "khanhduytran0",
-    "name": "3uFPSync",
-    "stars": 2010,
-    "velocity": 697,
-    "delta": 70,
-    "age_days": 2.9,
-    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
     "new": false
    },
    {
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 7568,
-    "velocity": 680,
-    "delta": 494,
-    "age_days": 11.1,
+    "stars": 7638,
+    "velocity": 656,
+    "delta": 70,
+    "age_days": 11.6,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
     "new": false
    },
    {
-    "repo": "21ar/open-ui",
-    "owner": "21ar",
-    "name": "open-ui",
-    "stars": 615,
-    "velocity": 587,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "",
+    "repo": "whstudio123/ChipCell",
+    "owner": "whstudio123",
+    "name": "ChipCell",
+    "stars": 899,
+    "velocity": 638,
+    "delta": 145,
+    "age_days": 1.4,
+    "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho",
+    "new": false
+   },
+   {
+    "repo": "IA-pour-adultes/ai-best-video-tool",
+    "owner": "IA-pour-adultes",
+    "name": "ai-best-video-tool",
+    "stars": 1854,
+    "velocity": 218,
+    "delta": 617,
+    "age_days": 8.5,
+    "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions alread",
     "new": true,
     "variants": [
-     "open ui",
-     "21ar open ui",
-     "ar open ui"
+     "ai best video tool",
+     "ia-pour-adultes ai best video tool",
+     "hue ai best video tool"
     ]
+   },
+   {
+    "repo": "khanhduytran0/3uFPSync",
+    "owner": "khanhduytran0",
+    "name": "3uFPSync",
+    "stars": 2033,
+    "velocity": 597,
+    "delta": 23,
+    "age_days": 3.4,
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "new": false
    }
   ],
   "terms": [
    {
-    "term": "chipcell",
+    "term": "ai best video tool",
     "recent": 1,
     "variants": [
-     "chipcell",
-     "whstudio123 chipcell"
+     "ai best video tool",
+     "ia-pour-adultes ai best video tool",
+     "hue ai best video tool"
     ],
-    "repo": "whstudio123/ChipCell",
-    "note": "GitHub breakout whstudio123/ChipCell ★754 (754/day, +265 in a day)",
+    "repo": "IA-pour-adultes/ai-best-video-tool",
+    "note": "GitHub breakout IA-pour-adultes/ai-best-video-tool ★1854 (218/day, +617 in a day)",
     "examples": [
-     "whstudio123/ChipCell: A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho"
-    ]
-   },
-   {
-    "term": "open ui",
-    "recent": 1,
-    "variants": [
-     "open ui",
-     "21ar open ui",
-     "ar open ui"
-    ],
-    "repo": "21ar/open-ui",
-    "note": "GitHub breakout 21ar/open-ui ★615 (587/day)",
-    "examples": [
-     "21ar/open-ui: "
+     "IA-pour-adultes/ai-best-video-tool: Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions alread"
     ]
    }
   ],
@@ -286,7 +276,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 386,
+  "pending": 388,
   "window_days": 60
  },
  "keywords": {
