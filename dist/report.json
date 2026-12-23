@@ -1,62 +1,11 @@
 {
- "leads": [
-  {
-   "term": "krea2",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #18"
-   ],
-   "examples": [
-    "unisper/Krea2-Studio (gradio, ♥61)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "ai best video tool",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout IA-pour-adultes/ai-best-video-tool ★1854 (218/day, +617 in a day)"
-   ],
-   "examples": [
-    "IA-pour-adultes/ai-best-video-tool: Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions alread"
-   ],
-   "variants": [
-    "ai best video tool",
-    "ia-pour-adultes ai best video tool",
-    "hue ai best video tool"
-   ],
-   "posts": [],
-   "repo": "IA-pour-adultes/ai-best-video-tool",
-   "known": "",
-   "format": "video",
-   "one_click": null
-  }
- ],
+ "leads": [],
  "x": {
   "skipped": true
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "krea2",
-    "rank": 18,
-    "copies": 1,
-    "examples": [
-     "unisper/Krea2-Studio (gradio, ♥61)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #18"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -68,10 +17,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 21729,
-    "velocity": 6649,
-    "delta": 1297,
-    "age_days": 3.3,
+    "stars": 22518,
+    "velocity": 6036,
+    "delta": 789,
+    "age_days": 3.7,
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "new": false
    },
@@ -79,10 +28,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 31352,
-    "velocity": 6036,
-    "delta": 969,
-    "age_days": 5.2,
+    "stars": 31795,
+    "velocity": 5621,
+    "delta": 443,
+    "age_days": 5.7,
     "description": "",
     "new": false
    },
@@ -90,21 +39,32 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 40001,
-    "velocity": 5112,
-    "delta": 963,
-    "age_days": 7.8,
+    "stars": 40646,
+    "velocity": 4905,
+    "delta": 645,
+    "age_days": 8.3,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+    "new": false
+   },
+   {
+    "repo": "anomalyco/blood",
+    "owner": "anomalyco",
+    "name": "blood",
+    "stars": 4724,
+    "velocity": 421,
+    "delta": 1870,
+    "age_days": 11.2,
+    "description": "A stupidly fast language for building anything.",
     "new": false
    },
    {
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 10477,
-    "velocity": 1920,
-    "delta": 545,
-    "age_days": 5.5,
+    "stars": 10721,
+    "velocity": 1811,
+    "delta": 244,
+    "age_days": 5.9,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
@@ -112,21 +72,21 @@
     "repo": "21ar/open-ui",
     "owner": "21ar",
     "name": "open-ui",
-    "stars": 2437,
-    "velocity": 1556,
-    "delta": 1822,
-    "age_days": 1.6,
-    "description": "",
+    "stars": 2912,
+    "velocity": 1435,
+    "delta": 475,
+    "age_days": 2.0,
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "new": false
    },
    {
     "repo": "tiann/iDroid",
     "owner": "tiann",
     "name": "iDroid",
-    "stars": 18816,
-    "velocity": 1416,
-    "delta": 400,
-    "age_days": 13.3,
+    "stars": 19290,
+    "velocity": 1403,
+    "delta": 474,
+    "age_days": 13.8,
     "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
     "new": false
    },
@@ -134,10 +94,10 @@
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 6741,
-    "velocity": 942,
-    "delta": 320,
-    "age_days": 7.2,
+    "stars": 6946,
+    "velocity": 912,
+    "delta": 205,
+    "age_days": 7.6,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
    },
@@ -145,10 +105,10 @@
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 7384,
-    "velocity": 935,
-    "delta": 205,
-    "age_days": 7.9,
+    "stars": 7559,
+    "velocity": 905,
+    "delta": 175,
+    "age_days": 8.4,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
@@ -156,10 +116,10 @@
     "repo": "Bndrwe/bob",
     "owner": "Bndrwe",
     "name": "bob",
-    "stars": 3015,
-    "velocity": 763,
-    "delta": 114,
-    "age_days": 4.0,
+    "stars": 3201,
+    "velocity": 725,
+    "delta": 186,
+    "age_days": 4.4,
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "new": false
    },
@@ -167,10 +127,10 @@
     "repo": "lymvista/DeskDive",
     "owner": "lymvista",
     "name": "DeskDive",
-    "stars": 5342,
-    "velocity": 720,
-    "delta": 288,
-    "age_days": 7.4,
+    "stars": 5561,
+    "velocity": 705,
+    "delta": 219,
+    "age_days": 7.9,
     "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Li",
     "new": false
    },
@@ -178,10 +138,10 @@
     "repo": "51bodila/all-uncensored-ai",
     "owner": "51bodila",
     "name": "all-uncensored-ai",
-    "stars": 8411,
-    "velocity": 693,
-    "delta": 46,
-    "age_days": 12.1,
+    "stars": 8437,
+    "velocity": 669,
+    "delta": 26,
+    "age_days": 12.6,
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
     "new": false
    },
@@ -189,68 +149,37 @@
     "repo": "ACE-Music/ACE-Music-V1-Flash",
     "owner": "ACE-Music",
     "name": "ACE-Music-V1-Flash",
-    "stars": 7638,
-    "velocity": 656,
-    "delta": 70,
-    "age_days": 11.6,
+    "stars": 7838,
+    "velocity": 647,
+    "delta": 200,
+    "age_days": 12.1,
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+    "new": false
+   },
+   {
+    "repo": "khanhduytran0/3uFPSync",
+    "owner": "khanhduytran0",
+    "name": "3uFPSync",
+    "stars": 2061,
+    "velocity": 533,
+    "delta": 28,
+    "age_days": 3.9,
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
     "new": false
    },
    {
     "repo": "whstudio123/ChipCell",
     "owner": "whstudio123",
     "name": "ChipCell",
-    "stars": 899,
-    "velocity": 638,
-    "delta": 145,
-    "age_days": 1.4,
+    "stars": 979,
+    "velocity": 523,
+    "delta": 80,
+    "age_days": 1.9,
     "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a pho",
     "new": false
-   },
-   {
-    "repo": "IA-pour-adultes/ai-best-video-tool",
-    "owner": "IA-pour-adultes",
-    "name": "ai-best-video-tool",
-    "stars": 1854,
-    "velocity": 218,
-    "delta": 617,
-    "age_days": 8.5,
-    "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions alread",
-    "new": true,
-    "variants": [
-     "ai best video tool",
-     "ia-pour-adultes ai best video tool",
-     "hue ai best video tool"
-    ]
-   },
-   {
-    "repo": "khanhduytran0/3uFPSync",
-    "owner": "khanhduytran0",
-    "name": "3uFPSync",
-    "stars": 2033,
-    "velocity": 597,
-    "delta": 23,
-    "age_days": 3.4,
-    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "new": false
    }
   ],
-  "terms": [
-   {
-    "term": "ai best video tool",
-    "recent": 1,
-    "variants": [
-     "ai best video tool",
-     "ia-pour-adultes ai best video tool",
-     "hue ai best video tool"
-    ],
-    "repo": "IA-pour-adultes/ai-best-video-tool",
-    "note": "GitHub breakout IA-pour-adultes/ai-best-video-tool ★1854 (218/day, +617 in a day)",
-    "examples": [
-     "IA-pour-adultes/ai-best-video-tool: Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions alread"
-    ]
-   }
-  ],
+  "terms": [],
   "window_days": 14
  },
  "sitemap": {
