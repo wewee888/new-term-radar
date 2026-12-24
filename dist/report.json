@@ -1,44 +1,109 @@
 {
  "leads": [
   {
-   "term": "lossless scaling desktop",
+   "term": "uncensored ai photo video generators",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout southforemancrack/Lossless-Scaling-Desktop ★729 (729/day)"
+    "GitHub breakout cvhris144/uncensored-ai-photo-video-generators ★1885 (1885/day)"
    ],
    "examples": [
-    "southforemancrack/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+    "cvhris144/uncensored-ai-photo-video-generators: Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator"
    ],
    "variants": [
-    "lossless scaling desktop",
-    "southforemancrack lossless scaling desktop"
+    "uncensored ai photo video generators",
+    "cvhris144 uncensored ai photo video generators"
    ],
    "posts": [],
-   "repo": "southforemancrack/Lossless-Scaling-Desktop",
+   "repo": "cvhris144/uncensored-ai-photo-video-generators",
    "known": "",
    "format": "video",
    "one_click": null
   },
   {
-   "term": "harmonic reasoning",
+   "term": "omega",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout houlong-xiong/Harmonic-Reasoning ★547 (547/day, +83 in a day)"
+    "GitHub breakout future-agi/omega ★4556 (314/day, +1439 in a day)"
    ],
    "examples": [
-    "houlong-xiong/Harmonic-Reasoning: Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies."
+    "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
    ],
    "variants": [
-    "harmonic reasoning",
-    "houlong-xiong harmonic reasoning",
-    "houlong harmonic reasoning"
+    "omega",
+    "future-agi omega",
+    "future omega"
    ],
    "posts": [],
-   "repo": "houlong-xiong/Harmonic-Reasoning",
+   "repo": "future-agi/omega",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "zdtaichu5 1 4b",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout Taichu-AI/ZDTaichu5.1-4B ★2517 (407/day, +1243 in a day)"
+   ],
+   "examples": [
+    "Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
+   ],
+   "variants": [
+    "zdtaichu5 1 4b",
+    "taichu-ai zdtaichu5 1 4b"
+   ],
+   "posts": [],
+   "repo": "Taichu-AI/ZDTaichu5.1-4B",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "paywall expert",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout adaptyteam/paywall-expert ★1012 (1012/day)"
+   ],
+   "examples": [
+    "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+   ],
+   "variants": [
+    "paywall expert",
+    "adaptyteam paywall expert",
+    "adapty paywall expert"
+   ],
+   "posts": [],
+   "repo": "adaptyteam/paywall-expert",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "pectin",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout Cosmo/pectin ★1514 (175/day, +756 in a day)"
+   ],
+   "examples": [
+    "Cosmo/pectin: Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an"
+   ],
+   "variants": [
+    "pectin",
+    "cosmo pectin",
+    "devran pectin"
+   ],
+   "posts": [],
+   "repo": "Cosmo/pectin",
    "known": "",
    "format": "text",
    "one_click": null
@@ -58,79 +123,163 @@
   "first_run": false,
   "repos": [
    {
-    "repo": "the-shop/mitnc",
-    "owner": "the-shop",
-    "name": "mitnc",
-    "stars": 23684,
-    "velocity": 4998,
-    "delta": 343,
-    "age_days": 4.7,
-    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-    "new": false
-   },
-   {
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 32592,
-    "velocity": 4890,
-    "delta": 307,
-    "age_days": 6.7,
+    "stars": 32879,
+    "velocity": 4581,
+    "delta": 287,
+    "age_days": 7.2,
     "description": "",
+    "new": false
+   },
+   {
+    "repo": "the-shop/mitnc",
+    "owner": "the-shop",
+    "name": "mitnc",
+    "stars": 24029,
+    "velocity": 4576,
+    "delta": 345,
+    "age_days": 5.3,
+    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "new": false
    },
    {
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 41964,
-    "velocity": 4515,
-    "delta": 516,
-    "age_days": 9.3,
+    "stars": 42579,
+    "velocity": 4341,
+    "delta": 615,
+    "age_days": 9.8,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
+   },
+   {
+    "repo": "cvhris144/uncensored-ai-photo-video-generators",
+    "owner": "cvhris144",
+    "name": "uncensored-ai-photo-video-generators",
+    "stars": 1885,
+    "velocity": 1885,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator",
+    "new": true,
+    "variants": [
+     "uncensored ai photo video generators",
+     "cvhris144 uncensored ai photo video generators"
+    ]
    },
    {
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 11100,
-    "velocity": 1602,
-    "delta": 123,
-    "age_days": 6.9,
+    "stars": 11249,
+    "velocity": 1512,
+    "delta": 149,
+    "age_days": 7.4,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
+   },
+   {
+    "repo": "future-agi/omega",
+    "owner": "future-agi",
+    "name": "omega",
+    "stars": 4556,
+    "velocity": 314,
+    "delta": 1439,
+    "age_days": 14.5,
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "new": true,
+    "variants": [
+     "omega",
+     "future-agi omega",
+     "future omega"
+    ]
    },
    {
     "repo": "anomalyco/blood",
     "owner": "anomalyco",
     "name": "blood",
-    "stars": 7999,
-    "velocity": 654,
-    "delta": 1323,
-    "age_days": 12.2,
+    "stars": 9346,
+    "velocity": 733,
+    "delta": 1347,
+    "age_days": 12.7,
     "description": "A stupidly fast language for building anything.",
     "new": false
+   },
+   {
+    "repo": "Taichu-AI/ZDTaichu5.1-4B",
+    "owner": "Taichu-AI",
+    "name": "ZDTaichu5.1-4B",
+    "stars": 2517,
+    "velocity": 407,
+    "delta": 1243,
+    "age_days": 6.2,
+    "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "new": true,
+    "variants": [
+     "zdtaichu5 1 4b",
+     "taichu-ai zdtaichu5 1 4b"
+    ]
    },
    {
     "repo": "21ar/open-ui",
     "owner": "21ar",
     "name": "open-ui",
-    "stars": 3799,
-    "velocity": 1251,
-    "delta": 332,
-    "age_days": 3.0,
+    "stars": 4135,
+    "velocity": 1165,
+    "delta": 336,
+    "age_days": 3.5,
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "new": false
+   },
+   {
+    "repo": "adaptyteam/paywall-expert",
+    "owner": "adaptyteam",
+    "name": "paywall-expert",
+    "stars": 1012,
+    "velocity": 1012,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "new": true,
+    "variants": [
+     "paywall expert",
+     "adaptyteam paywall expert",
+     "adapty paywall expert"
+    ]
+   },
+   {
+    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+    "owner": "kesnsandi",
+    "name": "Uncensored-AI-Image-Video-Generator",
+    "stars": 2282,
+    "velocity": 250,
+    "delta": 852,
+    "age_days": 9.1,
+    "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short",
+    "new": false
+   },
+   {
+    "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+    "owner": "jasersandi",
+    "name": "AI-Girlfriend-Photo-Video-Generator",
+    "stars": 2253,
+    "velocity": 247,
+    "delta": 829,
+    "age_days": 9.1,
+    "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and s",
     "new": false
    },
    {
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 7325,
-    "velocity": 849,
-    "delta": 156,
-    "age_days": 8.6,
+    "stars": 7541,
+    "velocity": 825,
+    "delta": 216,
+    "age_days": 9.1,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
    },
@@ -138,126 +287,97 @@
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 7936,
-    "velocity": 847,
-    "delta": 133,
-    "age_days": 9.4,
+    "stars": 8097,
+    "velocity": 820,
+    "delta": 161,
+    "age_days": 9.9,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
    {
-    "repo": "southforemancrack/Lossless-Scaling-Desktop",
-    "owner": "southforemancrack",
-    "name": "Lossless-Scaling-Desktop",
-    "stars": 729,
-    "velocity": 729,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+    "repo": "Cosmo/pectin",
+    "owner": "Cosmo",
+    "name": "pectin",
+    "stars": 1514,
+    "velocity": 175,
+    "delta": 756,
+    "age_days": 8.7,
+    "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an",
     "new": true,
     "variants": [
-     "lossless scaling desktop",
-     "southforemancrack lossless scaling desktop"
-    ]
-   },
-   {
-    "repo": "lymvista/DeskDive",
-    "owner": "lymvista",
-    "name": "DeskDive",
-    "stars": 5948,
-    "velocity": 669,
-    "delta": 160,
-    "age_days": 8.9,
-    "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero ",
-    "new": false
-   },
-   {
-    "repo": "Bndrwe/bob",
-    "owner": "Bndrwe",
-    "name": "bob",
-    "stars": 3598,
-    "velocity": 663,
-    "delta": 184,
-    "age_days": 5.4,
-    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-    "new": false
-   },
-   {
-    "repo": "PycKamil/skyfall",
-    "owner": "PycKamil",
-    "name": "skyfall",
-    "stars": 2211,
-    "velocity": 508,
-    "delta": 651,
-    "age_days": 4.3,
-    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actio",
-    "new": false
-   },
-   {
-    "repo": "51bodila/all-uncensored-ai",
-    "owner": "51bodila",
-    "name": "all-uncensored-ai",
-    "stars": 8557,
-    "velocity": 629,
-    "delta": 49,
-    "age_days": 13.6,
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
-    "new": false
-   },
-   {
-    "repo": "ACE-Music/ACE-Music-V1-Flash",
-    "owner": "ACE-Music",
-    "name": "ACE-Music-V1-Flash",
-    "stars": 7780,
-    "velocity": 593,
-    "delta": -124,
-    "age_days": 13.1,
-    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
-    "new": false
-   },
-   {
-    "repo": "houlong-xiong/Harmonic-Reasoning",
-    "owner": "houlong-xiong",
-    "name": "Harmonic-Reasoning",
-    "stars": 547,
-    "velocity": 547,
-    "delta": 83,
-    "age_days": 1.0,
-    "description": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
-    "new": true,
-    "variants": [
-     "harmonic reasoning",
-     "houlong-xiong harmonic reasoning",
-     "houlong harmonic reasoning"
+     "pectin",
+     "cosmo pectin",
+     "devran pectin"
     ]
    }
   ],
   "terms": [
    {
-    "term": "lossless scaling desktop",
+    "term": "uncensored ai photo video generators",
     "recent": 1,
     "variants": [
-     "lossless scaling desktop",
-     "southforemancrack lossless scaling desktop"
+     "uncensored ai photo video generators",
+     "cvhris144 uncensored ai photo video generators"
     ],
-    "repo": "southforemancrack/Lossless-Scaling-Desktop",
-    "note": "GitHub breakout southforemancrack/Lossless-Scaling-Desktop ★729 (729/day)",
+    "repo": "cvhris144/uncensored-ai-photo-video-generators",
+    "note": "GitHub breakout cvhris144/uncensored-ai-photo-video-generators ★1885 (1885/day)",
     "examples": [
-     "southforemancrack/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+     "cvhris144/uncensored-ai-photo-video-generators: Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator"
     ]
    },
    {
-    "term": "harmonic reasoning",
+    "term": "omega",
     "recent": 1,
     "variants": [
-     "harmonic reasoning",
-     "houlong-xiong harmonic reasoning",
-     "houlong harmonic reasoning"
+     "omega",
+     "future-agi omega",
+     "future omega"
     ],
-    "repo": "houlong-xiong/Harmonic-Reasoning",
-    "note": "GitHub breakout houlong-xiong/Harmonic-Reasoning ★547 (547/day, +83 in a day)",
+    "repo": "future-agi/omega",
+    "note": "GitHub breakout future-agi/omega ★4556 (314/day, +1439 in a day)",
     "examples": [
-     "houlong-xiong/Harmonic-Reasoning: Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies."
+     "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
+    ]
+   },
+   {
+    "term": "zdtaichu5 1 4b",
+    "recent": 1,
+    "variants": [
+     "zdtaichu5 1 4b",
+     "taichu-ai zdtaichu5 1 4b"
+    ],
+    "repo": "Taichu-AI/ZDTaichu5.1-4B",
+    "note": "GitHub breakout Taichu-AI/ZDTaichu5.1-4B ★2517 (407/day, +1243 in a day)",
+    "examples": [
+     "Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
+    ]
+   },
+   {
+    "term": "paywall expert",
+    "recent": 1,
+    "variants": [
+     "paywall expert",
+     "adaptyteam paywall expert",
+     "adapty paywall expert"
+    ],
+    "repo": "adaptyteam/paywall-expert",
+    "note": "GitHub breakout adaptyteam/paywall-expert ★1012 (1012/day)",
+    "examples": [
+     "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+    ]
+   },
+   {
+    "term": "pectin",
+    "recent": 1,
+    "variants": [
+     "pectin",
+     "cosmo pectin",
+     "devran pectin"
+    ],
+    "repo": "Cosmo/pectin",
+    "note": "GitHub breakout Cosmo/pectin ★1514 (175/day, +756 in a day)",
+    "examples": [
+     "Cosmo/pectin: Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an"
     ]
    }
   ],
@@ -286,7 +406,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 391,
+  "pending": 396,
   "window_days": 60
  },
  "keywords": {
