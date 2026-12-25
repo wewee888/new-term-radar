@@ -1,109 +1,82 @@
 {
  "leads": [
   {
-   "term": "uncensored ai photo video generators",
+   "term": "deepfake detection image video face liveness",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout cvhris144/uncensored-ai-photo-video-generators ★1885 (1885/day)"
+    "Hugging Face Spaces: new at #20"
    ],
    "examples": [
-    "cvhris144/uncensored-ai-photo-video-generators: Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator"
+    "DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness (static, ♥52)"
    ],
-   "variants": [
-    "uncensored ai photo video generators",
-    "cvhris144 uncensored ai photo video generators"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "cvhris144/uncensored-ai-photo-video-generators",
    "known": "",
    "format": "video",
    "one_click": null
   },
   {
-   "term": "omega",
+   "term": "alma",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout future-agi/omega ★4556 (314/day, +1439 in a day)"
+    "GitHub breakout yetone/alma ★2777 (2777/day, +2223 in a day)"
    ],
    "examples": [
-    "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
+    "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
    ],
    "variants": [
-    "omega",
-    "future-agi omega",
-    "future omega"
+    "alma",
+    "yetone alma"
    ],
    "posts": [],
-   "repo": "future-agi/omega",
+   "repo": "yetone/alma",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "zdtaichu5 1 4b",
+   "term": "cyber museum zihan meng",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout Taichu-AI/ZDTaichu5.1-4B ★2517 (407/day, +1243 in a day)"
+    "GitHub breakout farmerjiang/Cyber-Museum-Zihan-Meng ★1117 (1117/day)"
    ],
    "examples": [
-    "Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
+    "farmerjiang/Cyber-Museum-Zihan-Meng: 赛博博物馆展品——孟子涵"
    ],
    "variants": [
-    "zdtaichu5 1 4b",
-    "taichu-ai zdtaichu5 1 4b"
+    "cyber museum zihan meng",
+    "farmerjiang cyber museum zihan meng"
    ],
    "posts": [],
-   "repo": "Taichu-AI/ZDTaichu5.1-4B",
+   "repo": "farmerjiang/Cyber-Museum-Zihan-Meng",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "paywall expert",
+   "term": "lokospace ai desktop",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout adaptyteam/paywall-expert ★1012 (1012/day)"
+    "GitHub breakout xingrui7878-crypto/LokoSpace-AI-Desktop ★1295 (444/day, +815 in a day)"
    ],
    "examples": [
-    "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+    "xingrui7878-crypto/LokoSpace-AI-Desktop: LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketpl"
    ],
    "variants": [
-    "paywall expert",
-    "adaptyteam paywall expert",
-    "adapty paywall expert"
+    "lokospace ai desktop",
+    "xingrui7878-crypto lokospace ai desktop",
+    "lokospace lokospace ai desktop"
    ],
    "posts": [],
-   "repo": "adaptyteam/paywall-expert",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "pectin",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout Cosmo/pectin ★1514 (175/day, +756 in a day)"
-   ],
-   "examples": [
-    "Cosmo/pectin: Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an"
-   ],
-   "variants": [
-    "pectin",
-    "cosmo pectin",
-    "devran pectin"
-   ],
-   "posts": [],
-   "repo": "Cosmo/pectin",
+   "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
    "known": "",
    "format": "text",
    "one_click": null
@@ -114,7 +87,18 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "deepfake detection image video face liveness",
+    "rank": 20,
+    "copies": 1,
+    "examples": [
+     "DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness (static, ♥52)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #20"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -126,10 +110,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 32879,
-    "velocity": 4581,
-    "delta": 287,
-    "age_days": 7.2,
+    "stars": 33072,
+    "velocity": 4307,
+    "delta": 193,
+    "age_days": 7.7,
     "description": "",
     "new": false
    },
@@ -137,10 +121,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 24029,
-    "velocity": 4576,
-    "delta": 345,
-    "age_days": 5.3,
+    "stars": 24343,
+    "velocity": 4231,
+    "delta": 314,
+    "age_days": 5.8,
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "new": false
    },
@@ -148,89 +132,73 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 42579,
-    "velocity": 4341,
-    "delta": 615,
-    "age_days": 9.8,
+    "stars": 43020,
+    "velocity": 4173,
+    "delta": 441,
+    "age_days": 10.3,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
+   },
+   {
+    "repo": "yetone/alma",
+    "owner": "yetone",
+    "name": "alma",
+    "stars": 2777,
+    "velocity": 2777,
+    "delta": 2223,
+    "age_days": 1.0,
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "new": true,
+    "variants": [
+     "alma",
+     "yetone alma"
+    ]
    },
    {
     "repo": "cvhris144/uncensored-ai-photo-video-generators",
     "owner": "cvhris144",
     "name": "uncensored-ai-photo-video-generators",
-    "stars": 1885,
-    "velocity": 1885,
-    "delta": null,
+    "stars": 2210,
+    "velocity": 2210,
+    "delta": 325,
     "age_days": 1.0,
     "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator",
-    "new": true,
-    "variants": [
-     "uncensored ai photo video generators",
-     "cvhris144 uncensored ai photo video generators"
-    ]
+    "new": false
    },
    {
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 11249,
-    "velocity": 1512,
-    "delta": 149,
-    "age_days": 7.4,
+    "stars": 11419,
+    "velocity": 1438,
+    "delta": 170,
+    "age_days": 7.9,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
    {
-    "repo": "future-agi/omega",
-    "owner": "future-agi",
-    "name": "omega",
-    "stars": 4556,
-    "velocity": 314,
-    "delta": 1439,
-    "age_days": 14.5,
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "repo": "farmerjiang/Cyber-Museum-Zihan-Meng",
+    "owner": "farmerjiang",
+    "name": "Cyber-Museum-Zihan-Meng",
+    "stars": 1117,
+    "velocity": 1117,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "赛博博物馆展品——孟子涵",
     "new": true,
     "variants": [
-     "omega",
-     "future-agi omega",
-     "future omega"
-    ]
-   },
-   {
-    "repo": "anomalyco/blood",
-    "owner": "anomalyco",
-    "name": "blood",
-    "stars": 9346,
-    "velocity": 733,
-    "delta": 1347,
-    "age_days": 12.7,
-    "description": "A stupidly fast language for building anything.",
-    "new": false
-   },
-   {
-    "repo": "Taichu-AI/ZDTaichu5.1-4B",
-    "owner": "Taichu-AI",
-    "name": "ZDTaichu5.1-4B",
-    "stars": 2517,
-    "velocity": 407,
-    "delta": 1243,
-    "age_days": 6.2,
-    "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-    "new": true,
-    "variants": [
-     "zdtaichu5 1 4b",
-     "taichu-ai zdtaichu5 1 4b"
+     "cyber museum zihan meng",
+     "farmerjiang cyber museum zihan meng"
     ]
    },
    {
     "repo": "21ar/open-ui",
     "owner": "21ar",
     "name": "open-ui",
-    "stars": 4135,
-    "velocity": 1165,
-    "delta": 336,
-    "age_days": 3.5,
+    "stars": 4356,
+    "velocity": 1075,
+    "delta": 221,
+    "age_days": 4.1,
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "new": false
    },
@@ -238,146 +206,124 @@
     "repo": "adaptyteam/paywall-expert",
     "owner": "adaptyteam",
     "name": "paywall-expert",
-    "stars": 1012,
-    "velocity": 1012,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 1146,
+    "velocity": 911,
+    "delta": 134,
+    "age_days": 1.3,
     "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "new": false
+   },
+   {
+    "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "owner": "xingrui7878-crypto",
+    "name": "LokoSpace-AI-Desktop",
+    "stars": 1295,
+    "velocity": 444,
+    "delta": 815,
+    "age_days": 2.9,
+    "description": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketpl",
     "new": true,
     "variants": [
-     "paywall expert",
-     "adaptyteam paywall expert",
-     "adapty paywall expert"
+     "lokospace ai desktop",
+     "xingrui7878-crypto lokospace ai desktop",
+     "lokospace lokospace ai desktop"
     ]
    },
    {
-    "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-    "owner": "kesnsandi",
-    "name": "Uncensored-AI-Image-Video-Generator",
-    "stars": 2282,
-    "velocity": 250,
-    "delta": 852,
-    "age_days": 9.1,
-    "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short",
-    "new": false
-   },
-   {
-    "repo": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-    "owner": "jasersandi",
-    "name": "AI-Girlfriend-Photo-Video-Generator",
-    "stars": 2253,
-    "velocity": 247,
-    "delta": 829,
-    "age_days": 9.1,
-    "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and s",
-    "new": false
-   },
-   {
-    "repo": "azakhary/humanoit",
-    "owner": "azakhary",
-    "name": "humanoit",
-    "stars": 7541,
-    "velocity": 825,
-    "delta": 216,
-    "age_days": 9.1,
-    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "repo": "anomalyco/blood",
+    "owner": "anomalyco",
+    "name": "blood",
+    "stars": 10155,
+    "velocity": 766,
+    "delta": 809,
+    "age_days": 13.3,
+    "description": "A stupidly fast language for building anything.",
     "new": false
    },
    {
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 8097,
-    "velocity": 820,
+    "stars": 8258,
+    "velocity": 796,
     "delta": 161,
-    "age_days": 9.9,
+    "age_days": 10.4,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
    {
-    "repo": "Cosmo/pectin",
-    "owner": "Cosmo",
-    "name": "pectin",
-    "stars": 1514,
-    "velocity": 175,
-    "delta": 756,
-    "age_days": 8.7,
-    "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an",
-    "new": true,
-    "variants": [
-     "pectin",
-     "cosmo pectin",
-     "devran pectin"
-    ]
+    "repo": "azakhary/humanoit",
+    "owner": "azakhary",
+    "name": "humanoit",
+    "stars": 7654,
+    "velocity": 794,
+    "delta": 113,
+    "age_days": 9.6,
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "new": false
+   },
+   {
+    "repo": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "name": "DeskDive",
+    "stars": 6196,
+    "velocity": 626,
+    "delta": 110,
+    "age_days": 9.9,
+    "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero ",
+    "new": false
+   },
+   {
+    "repo": "Bndrwe/bob",
+    "owner": "Bndrwe",
+    "name": "bob",
+    "stars": 3933,
+    "velocity": 611,
+    "delta": 133,
+    "age_days": 6.4,
+    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+    "new": false
    }
   ],
   "terms": [
    {
-    "term": "uncensored ai photo video generators",
+    "term": "alma",
     "recent": 1,
     "variants": [
-     "uncensored ai photo video generators",
-     "cvhris144 uncensored ai photo video generators"
+     "alma",
+     "yetone alma"
     ],
-    "repo": "cvhris144/uncensored-ai-photo-video-generators",
-    "note": "GitHub breakout cvhris144/uncensored-ai-photo-video-generators ★1885 (1885/day)",
+    "repo": "yetone/alma",
+    "note": "GitHub breakout yetone/alma ★2777 (2777/day, +2223 in a day)",
     "examples": [
-     "cvhris144/uncensored-ai-photo-video-generators: Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator"
+     "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     ]
    },
    {
-    "term": "omega",
+    "term": "cyber museum zihan meng",
     "recent": 1,
     "variants": [
-     "omega",
-     "future-agi omega",
-     "future omega"
+     "cyber museum zihan meng",
+     "farmerjiang cyber museum zihan meng"
     ],
-    "repo": "future-agi/omega",
-    "note": "GitHub breakout future-agi/omega ★4556 (314/day, +1439 in a day)",
+    "repo": "farmerjiang/Cyber-Museum-Zihan-Meng",
+    "note": "GitHub breakout farmerjiang/Cyber-Museum-Zihan-Meng ★1117 (1117/day)",
     "examples": [
-     "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
+     "farmerjiang/Cyber-Museum-Zihan-Meng: 赛博博物馆展品——孟子涵"
     ]
    },
    {
-    "term": "zdtaichu5 1 4b",
+    "term": "lokospace ai desktop",
     "recent": 1,
     "variants": [
-     "zdtaichu5 1 4b",
-     "taichu-ai zdtaichu5 1 4b"
+     "lokospace ai desktop",
+     "xingrui7878-crypto lokospace ai desktop",
+     "lokospace lokospace ai desktop"
     ],
-    "repo": "Taichu-AI/ZDTaichu5.1-4B",
-    "note": "GitHub breakout Taichu-AI/ZDTaichu5.1-4B ★2517 (407/day, +1243 in a day)",
+    "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "note": "GitHub breakout xingrui7878-crypto/LokoSpace-AI-Desktop ★1295 (444/day, +815 in a day)",
     "examples": [
-     "Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
-    ]
-   },
-   {
-    "term": "paywall expert",
-    "recent": 1,
-    "variants": [
-     "paywall expert",
-     "adaptyteam paywall expert",
-     "adapty paywall expert"
-    ],
-    "repo": "adaptyteam/paywall-expert",
-    "note": "GitHub breakout adaptyteam/paywall-expert ★1012 (1012/day)",
-    "examples": [
-     "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
-    ]
-   },
-   {
-    "term": "pectin",
-    "recent": 1,
-    "variants": [
-     "pectin",
-     "cosmo pectin",
-     "devran pectin"
-    ],
-    "repo": "Cosmo/pectin",
-    "note": "GitHub breakout Cosmo/pectin ★1514 (175/day, +756 in a day)",
-    "examples": [
-     "Cosmo/pectin: Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics an"
+     "xingrui7878-crypto/LokoSpace-AI-Desktop: LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketpl"
     ]
    }
   ],
@@ -406,7 +352,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 396,
+  "pending": 400,
   "window_days": 60
  },
  "keywords": {
