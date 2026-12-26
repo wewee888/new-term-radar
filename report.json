@@ -1,15 +1,15 @@
 {
  "leads": [
   {
-   "term": "ling 3.3 flash",
+   "term": "portrait acting",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face: new at #39"
+    "Hugging Face Spaces: new at #39"
    ],
    "examples": [
-    "inclusionAI/Ling-3.3-flash (image-text-to-text, ♥144)"
+    "rafaelcaricio/portrait-acting-studio (static, ♥16)"
    ],
    "variants": [],
    "posts": [],
@@ -18,45 +18,44 @@
    "one_click": null
   },
   {
-   "term": "smooth",
+   "term": "bloodshot",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout fursonek/smooth ★1700 (1700/day)"
+    "GitHub breakout anomalyco/bloodshot ★865 (865/day)"
    ],
    "examples": [
-    "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+    "anomalyco/bloodshot: A code-first film studio written in Blood"
    ],
    "variants": [
-    "smooth",
-    "fursonek smooth",
-    "szymon smooth"
+    "bloodshot",
+    "anomalyco bloodshot",
+    "anomaly bloodshot"
    ],
    "posts": [],
-   "repo": "fursonek/smooth",
+   "repo": "anomalyco/bloodshot",
    "known": "",
-   "format": "text",
+   "format": "video",
    "one_click": null
   },
   {
-   "term": "hybrid cls v2",
+   "term": "blood browser",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout Symbolia-Assurance/hybrid-cls-v2 ★860 (860/day)"
+    "GitHub breakout context-dot-dev/blood-browser ★692 (692/day)"
    ],
    "examples": [
-    "Symbolia-Assurance/hybrid-cls-v2: Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+    "context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i"
    ],
    "variants": [
-    "hybrid cls v2",
-    "symbolia-assurance hybrid cls v2",
-    "symbolia hybrid cls v2"
+    "blood browser",
+    "context-dot-dev blood browser"
    ],
    "posts": [],
-   "repo": "Symbolia-Assurance/hybrid-cls-v2",
+   "repo": "context-dot-dev/blood-browser",
    "known": "",
    "format": "text",
    "one_click": null
@@ -69,14 +68,14 @@
   "first_run": false,
   "terms": [
    {
-    "term": "ling 3.3 flash",
+    "term": "portrait acting",
     "rank": 39,
     "copies": 1,
     "examples": [
-     "inclusionAI/Ling-3.3-flash (image-text-to-text, ♥144)"
+     "rafaelcaricio/portrait-acting-studio (static, ♥16)"
     ],
     "recent": 1,
-    "note": "Hugging Face: new at #39"
+    "note": "Hugging Face Spaces: new at #39"
    }
   ],
   "models": 100,
@@ -87,35 +86,35 @@
   "first_run": false,
   "repos": [
    {
-    "repo": "anthropics/rattle",
-    "owner": "anthropics",
-    "name": "rattle",
-    "stars": 33213,
-    "velocity": 4066,
-    "delta": 141,
-    "age_days": 8.2,
-    "description": "",
-    "new": false
-   },
-   {
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 43528,
-    "velocity": 4031,
-    "delta": 508,
-    "age_days": 10.8,
+    "stars": 43845,
+    "velocity": 3883,
+    "delta": 317,
+    "age_days": 11.3,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+    "new": false
+   },
+   {
+    "repo": "anthropics/rattle",
+    "owner": "anthropics",
+    "name": "rattle",
+    "stars": 33323,
+    "velocity": 3848,
+    "delta": 110,
+    "age_days": 8.7,
+    "description": "",
     "new": false
    },
    {
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 24653,
-    "velocity": 3949,
-    "delta": 310,
-    "age_days": 6.2,
+    "stars": 24846,
+    "velocity": 3689,
+    "delta": 193,
+    "age_days": 6.7,
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "new": false
    },
@@ -123,48 +122,43 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 4649,
-    "velocity": 3590,
-    "delta": 1872,
-    "age_days": 1.3,
+    "stars": 5417,
+    "velocity": 3032,
+    "delta": 768,
+    "age_days": 1.8,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-    "new": false
-   },
-   {
-    "repo": "cvhris144/uncensored-ai-photo-video-generators",
-    "owner": "cvhris144",
-    "name": "uncensored-ai-photo-video-generators",
-    "stars": 2509,
-    "velocity": 1730,
-    "delta": 299,
-    "age_days": 1.5,
-    "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator",
     "new": false
    },
    {
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 1700,
-    "velocity": 1700,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 3600,
+    "velocity": 2654,
+    "delta": 1900,
+    "age_days": 1.4,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-    "new": true,
-    "variants": [
-     "smooth",
-     "fursonek smooth",
-     "szymon smooth"
-    ]
+    "new": false
+   },
+   {
+    "repo": "cvhris144/uncensored-ai-photo-video-generators",
+    "owner": "cvhris144",
+    "name": "uncensored-ai-photo-video-generators",
+    "stars": 2653,
+    "velocity": 1366,
+    "delta": 144,
+    "age_days": 1.9,
+    "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator",
+    "new": false
    },
    {
     "repo": "jonathanmuller/NoModem",
     "owner": "jonathanmuller",
     "name": "NoModem",
-    "stars": 11607,
-    "velocity": 1377,
-    "delta": 188,
-    "age_days": 8.4,
+    "stars": 11741,
+    "velocity": 1316,
+    "delta": 134,
+    "age_days": 8.9,
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
@@ -172,10 +166,10 @@
     "repo": "anomalyco/blood",
     "owner": "anomalyco",
     "name": "blood",
-    "stars": 11218,
-    "velocity": 816,
-    "delta": 1063,
-    "age_days": 13.7,
+    "stars": 12194,
+    "velocity": 857,
+    "delta": 976,
+    "age_days": 14.2,
     "description": "A stupidly fast language for building anything.",
     "new": false
    },
@@ -183,37 +177,48 @@
     "repo": "21ar/open-ui",
     "owner": "21ar",
     "name": "open-ui",
-    "stars": 4543,
-    "velocity": 1000,
-    "delta": 187,
-    "age_days": 4.5,
+    "stars": 4745,
+    "velocity": 943,
+    "delta": 202,
+    "age_days": 5.0,
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "new": false
+   },
+   {
+    "repo": "anomalyco/bloodshot",
+    "owner": "anomalyco",
+    "name": "bloodshot",
+    "stars": 865,
+    "velocity": 865,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "A code-first film studio written in Blood",
+    "new": true,
+    "variants": [
+     "bloodshot",
+     "anomalyco bloodshot",
+     "anomaly bloodshot"
+    ]
    },
    {
     "repo": "Symbolia-Assurance/hybrid-cls-v2",
     "owner": "Symbolia-Assurance",
     "name": "hybrid-cls-v2",
-    "stars": 860,
-    "velocity": 860,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 960,
+    "velocity": 791,
+    "delta": 100,
+    "age_days": 1.2,
     "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-    "new": true,
-    "variants": [
-     "hybrid cls v2",
-     "symbolia-assurance hybrid cls v2",
-     "symbolia hybrid cls v2"
-    ]
+    "new": false
    },
    {
     "repo": "saadkamal/opensky",
     "owner": "saadkamal",
     "name": "opensky",
-    "stars": 8452,
-    "velocity": 778,
-    "delta": 194,
-    "age_days": 10.9,
+    "stars": 8598,
+    "velocity": 757,
+    "delta": 146,
+    "age_days": 11.4,
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
@@ -221,74 +226,66 @@
     "repo": "azakhary/humanoit",
     "owner": "azakhary",
     "name": "humanoit",
-    "stars": 7773,
-    "velocity": 767,
-    "delta": 119,
-    "age_days": 10.1,
+    "stars": 7878,
+    "velocity": 742,
+    "delta": 105,
+    "age_days": 10.6,
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
    },
    {
-    "repo": "adaptyteam/paywall-expert",
-    "owner": "adaptyteam",
-    "name": "paywall-expert",
-    "stars": 1193,
-    "velocity": 683,
-    "delta": 47,
-    "age_days": 1.7,
-    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-    "new": false
+    "repo": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "name": "blood-browser",
+    "stars": 692,
+    "velocity": 692,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
+    "new": true,
+    "variants": [
+     "blood browser",
+     "context-dot-dev blood browser"
+    ]
    },
    {
     "repo": "lymvista/DeskDive",
     "owner": "lymvista",
     "name": "DeskDive",
-    "stars": 6326,
-    "velocity": 609,
-    "delta": 130,
-    "age_days": 10.4,
+    "stars": 6400,
+    "velocity": 588,
+    "delta": 74,
+    "age_days": 10.9,
     "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero ",
-    "new": false
-   },
-   {
-    "repo": "Bndrwe/bob",
-    "owner": "Bndrwe",
-    "name": "bob",
-    "stars": 4046,
-    "velocity": 584,
-    "delta": 113,
-    "age_days": 6.9,
-    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "smooth",
+    "term": "bloodshot",
     "recent": 1,
     "variants": [
-     "smooth",
-     "fursonek smooth",
-     "szymon smooth"
+     "bloodshot",
+     "anomalyco bloodshot",
+     "anomaly bloodshot"
     ],
-    "repo": "fursonek/smooth",
-    "note": "GitHub breakout fursonek/smooth ★1700 (1700/day)",
+    "repo": "anomalyco/bloodshot",
+    "note": "GitHub breakout anomalyco/bloodshot ★865 (865/day)",
     "examples": [
-     "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+     "anomalyco/bloodshot: A code-first film studio written in Blood"
     ]
    },
    {
-    "term": "hybrid cls v2",
+    "term": "blood browser",
     "recent": 1,
     "variants": [
-     "hybrid cls v2",
-     "symbolia-assurance hybrid cls v2",
-     "symbolia hybrid cls v2"
+     "blood browser",
+     "context-dot-dev blood browser"
     ],
-    "repo": "Symbolia-Assurance/hybrid-cls-v2",
-    "note": "GitHub breakout Symbolia-Assurance/hybrid-cls-v2 ★860 (860/day)",
+    "repo": "context-dot-dev/blood-browser",
+    "note": "GitHub breakout context-dot-dev/blood-browser ★692 (692/day)",
     "examples": [
-     "Symbolia-Assurance/hybrid-cls-v2: Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+     "context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i"
     ]
    }
   ],
@@ -317,7 +314,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 403,
+  "pending": 406,
   "window_days": 60
  },
  "keywords": {
