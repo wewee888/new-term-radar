@@ -1,179 +1,45 @@
 {
  "leads": [
   {
-   "term": "qwen image 21",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #40"
-   ],
-   "examples": [
-    "maltabarbearia1/qwen-image-21-studio (static, ♥21)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "image",
-   "one_click": null
-  },
-  {
-   "term": "my photo check",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #45"
-   ],
-   "examples": [
-    "Moullbac2027sm/My-Photo-Check (static, ♥19)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "image",
-   "one_click": null
-  },
-  {
-   "term": "ai image deepfake detector",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #46"
-   ],
-   "examples": [
-    "barlu1980/ai-image-deepfake-detector (static, ♥19)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "image",
-   "one_click": null
-  },
-  {
-   "term": "catfish check",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #44"
-   ],
-   "examples": [
-    "gugugagaXsemicolon/Catfish-Check (static, ♥19)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "safe deal check",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #47"
-   ],
-   "examples": [
-    "gracie1234/Safe-Deal-Check (static, ♥19)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "face recognition",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #48"
-   ],
-   "examples": [
-    "selam22/face-recognition (static, ♥19)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "face recognition search",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #49"
-   ],
-   "examples": [
-    "Scourged/face-recognition-search (static, ♥19)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "face search service",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #50"
-   ],
-   "examples": [
-    "4475nagga/online-face-search-service (static, ♥19)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "nsfw ai image video generator",
+   "term": "ftlc",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout User-fpj/-NSFW-AI-Image-Video-Generator ★1683 (1683/day)"
+    "GitHub breakout rysana-os/ftlc ★1504 (717/day, +393 in a day)"
    ],
    "examples": [
-    "User-fpj/-NSFW-AI-Image-Video-Generator:  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur"
+    "rysana-os/ftlc: FTLC is a C and C++ compiler"
    ],
    "variants": [
-    "nsfw ai image video generator",
-    "user-fpj nsfw ai image video generator"
+    "ftlc",
+    "rysana-os ftlc",
+    "rysana ftlc"
    ],
    "posts": [],
-   "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+   "repo": "rysana-os/ftlc",
    "known": "",
-   "format": "video",
+   "format": "text",
    "one_click": null
   },
   {
-   "term": "rob",
+   "term": "pocketnt",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout jualatikah/rob ★1630 (441/day, +982 in a day)"
+    "GitHub breakout everettjf/PocketNT ★1173 (681/day, +425 in a day)"
    ],
    "examples": [
-    "jualatikah/rob: "
+    "everettjf/PocketNT: A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT."
    ],
    "variants": [
-    "rob",
-    "jualatikah rob"
+    "pocketnt",
+    "everettjf pocketnt",
+    "everett pocketnt"
    ],
    "posts": [],
-   "repo": "jualatikah/rob",
+   "repo": "everettjf/PocketNT",
    "known": "",
    "format": "text",
    "one_click": null
@@ -184,88 +50,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "qwen image 21",
-    "rank": 40,
-    "copies": 1,
-    "examples": [
-     "maltabarbearia1/qwen-image-21-studio (static, ♥21)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #40"
-   },
-   {
-    "term": "catfish check",
-    "rank": 44,
-    "copies": 1,
-    "examples": [
-     "gugugagaXsemicolon/Catfish-Check (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #44"
-   },
-   {
-    "term": "my photo check",
-    "rank": 45,
-    "copies": 1,
-    "examples": [
-     "Moullbac2027sm/My-Photo-Check (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #45"
-   },
-   {
-    "term": "ai image deepfake detector",
-    "rank": 46,
-    "copies": 1,
-    "examples": [
-     "barlu1980/ai-image-deepfake-detector (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #46"
-   },
-   {
-    "term": "safe deal check",
-    "rank": 47,
-    "copies": 1,
-    "examples": [
-     "gracie1234/Safe-Deal-Check (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #47"
-   },
-   {
-    "term": "face recognition",
-    "rank": 48,
-    "copies": 1,
-    "examples": [
-     "selam22/face-recognition (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #48"
-   },
-   {
-    "term": "face recognition search",
-    "rank": 49,
-    "copies": 1,
-    "examples": [
-     "Scourged/face-recognition-search (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #49"
-   },
-   {
-    "term": "face search service",
-    "rank": 50,
-    "copies": 1,
-    "examples": [
-     "4475nagga/online-face-search-service (static, ♥19)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #50"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -277,10 +62,10 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 44785,
-    "velocity": 3645,
-    "delta": 505,
-    "age_days": 12.3,
+    "stars": 45237,
+    "velocity": 3544,
+    "delta": 452,
+    "age_days": 12.8,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
    },
@@ -288,10 +73,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 33618,
-    "velocity": 3482,
-    "delta": 144,
-    "age_days": 9.7,
+    "stars": 33750,
+    "velocity": 3331,
+    "delta": 132,
+    "age_days": 10.1,
     "description": "",
     "new": false
    },
@@ -299,10 +84,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 25281,
-    "velocity": 3271,
+    "stars": 25452,
+    "velocity": 3101,
     "delta": 171,
-    "age_days": 7.7,
+    "age_days": 8.2,
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "new": false
    },
@@ -310,21 +95,32 @@
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 6839,
-    "velocity": 2909,
-    "delta": 1248,
-    "age_days": 2.4,
+    "stars": 8273,
+    "velocity": 2924,
+    "delta": 1434,
+    "age_days": 2.8,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "new": false
+   },
+   {
+    "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "owner": "User-fpj",
+    "name": "-NSFW-AI-Image-Video-Generator",
+    "stars": 2452,
+    "velocity": 2452,
+    "delta": 769,
+    "age_days": 1.0,
+    "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur",
     "new": false
    },
    {
     "repo": "anomalyco/bloodshot",
     "owner": "anomalyco",
     "name": "bloodshot",
-    "stars": 3345,
-    "velocity": 2457,
-    "delta": 992,
-    "age_days": 1.4,
+    "stars": 4208,
+    "velocity": 2287,
+    "delta": 863,
+    "age_days": 1.8,
     "description": "A code-first film studio written in Blood",
     "new": false
    },
@@ -332,10 +128,10 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 6323,
-    "velocity": 2273,
-    "delta": 248,
-    "age_days": 2.8,
+    "stars": 6757,
+    "velocity": 2073,
+    "delta": 434,
+    "age_days": 3.3,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "new": false
    },
@@ -343,135 +139,128 @@
     "repo": "context-dot-dev/blood-browser",
     "owner": "context-dot-dev",
     "name": "blood-browser",
-    "stars": 2391,
-    "velocity": 1777,
-    "delta": 727,
-    "age_days": 1.3,
+    "stars": 3058,
+    "velocity": 1677,
+    "delta": 667,
+    "age_days": 1.8,
     "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
-    "new": false
-   },
-   {
-    "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
-    "owner": "User-fpj",
-    "name": "-NSFW-AI-Image-Video-Generator",
-    "stars": 1683,
-    "velocity": 1683,
-    "delta": null,
-    "age_days": 1.0,
-    "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur",
-    "new": true,
-    "variants": [
-     "nsfw ai image video generator",
-     "user-fpj nsfw ai image video generator"
-    ]
-   },
-   {
-    "repo": "jonathanmuller/NoModem",
-    "owner": "jonathanmuller",
-    "name": "NoModem",
-    "stars": 11948,
-    "velocity": 1205,
-    "delta": 108,
-    "age_days": 9.9,
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
-    "new": false
-   },
-   {
-    "repo": "jualatikah/rob",
-    "owner": "jualatikah",
-    "name": "rob",
-    "stars": 1630,
-    "velocity": 441,
-    "delta": 982,
-    "age_days": 3.7,
-    "description": "",
-    "new": true,
-    "variants": [
-     "rob",
-     "jualatikah rob"
-    ]
-   },
-   {
-    "repo": "21ar/open-ui",
-    "owner": "21ar",
-    "name": "open-ui",
-    "stars": 5054,
-    "velocity": 839,
-    "delta": 139,
-    "age_days": 6.0,
-    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-    "new": false
-   },
-   {
-    "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-    "owner": "arezoumarita2-spec",
-    "name": "ai-image-video-generators-no-filter",
-    "stars": 2337,
-    "velocity": 801,
-    "delta": 588,
-    "age_days": 2.9,
-    "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full revie",
-    "new": false
-   },
-   {
-    "repo": "saadkamal/opensky",
-    "owner": "saadkamal",
-    "name": "opensky",
-    "stars": 8960,
-    "velocity": 725,
-    "delta": 191,
-    "age_days": 12.4,
-    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
     "new": false
    },
    {
     "repo": "ThornMinister31/Lossless-Scaling-Desktop",
     "owner": "ThornMinister31",
     "name": "Lossless-Scaling-Desktop",
-    "stars": 713,
-    "velocity": 713,
-    "delta": 87,
-    "age_days": 1.0,
+    "stars": 1639,
+    "velocity": 1166,
+    "delta": 926,
+    "age_days": 1.4,
     "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
     "new": false
    },
    {
-    "repo": "azakhary/humanoit",
-    "owner": "azakhary",
-    "name": "humanoit",
-    "stars": 8100,
-    "velocity": 697,
-    "delta": 84,
-    "age_days": 11.6,
-    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "repo": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "name": "NoModem",
+    "stars": 12041,
+    "velocity": 1158,
+    "delta": 93,
+    "age_days": 10.4,
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
+   },
+   {
+    "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "owner": "arezoumarita2-spec",
+    "name": "ai-image-video-generators-no-filter",
+    "stars": 2820,
+    "velocity": 830,
+    "delta": 483,
+    "age_days": 3.4,
+    "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full revie",
+    "new": false
+   },
+   {
+    "repo": "21ar/open-ui",
+    "owner": "21ar",
+    "name": "open-ui",
+    "stars": 5361,
+    "velocity": 824,
+    "delta": 307,
+    "age_days": 6.5,
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "new": false
+   },
+   {
+    "repo": "rysana-os/ftlc",
+    "owner": "rysana-os",
+    "name": "ftlc",
+    "stars": 1504,
+    "velocity": 717,
+    "delta": 393,
+    "age_days": 2.1,
+    "description": "FTLC is a C and C++ compiler",
+    "new": true,
+    "variants": [
+     "ftlc",
+     "rysana-os ftlc",
+     "rysana ftlc"
+    ]
+   },
+   {
+    "repo": "saadkamal/opensky",
+    "owner": "saadkamal",
+    "name": "opensky",
+    "stars": 9122,
+    "velocity": 711,
+    "delta": 162,
+    "age_days": 12.8,
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+    "new": false
+   },
+   {
+    "repo": "everettjf/PocketNT",
+    "owner": "everettjf",
+    "name": "PocketNT",
+    "stars": 1173,
+    "velocity": 681,
+    "delta": 425,
+    "age_days": 1.7,
+    "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+    "new": true,
+    "variants": [
+     "pocketnt",
+     "everettjf pocketnt",
+     "everett pocketnt"
+    ]
    }
   ],
   "terms": [
    {
-    "term": "nsfw ai image video generator",
+    "term": "ftlc",
     "recent": 1,
     "variants": [
-     "nsfw ai image video generator",
-     "user-fpj nsfw ai image video generator"
+     "ftlc",
+     "rysana-os ftlc",
+     "rysana ftlc"
     ],
-    "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
-    "note": "GitHub breakout User-fpj/-NSFW-AI-Image-Video-Generator ★1683 (1683/day)",
+    "repo": "rysana-os/ftlc",
+    "note": "GitHub breakout rysana-os/ftlc ★1504 (717/day, +393 in a day)",
     "examples": [
-     "User-fpj/-NSFW-AI-Image-Video-Generator:  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur"
+     "rysana-os/ftlc: FTLC is a C and C++ compiler"
     ]
    },
    {
-    "term": "rob",
+    "term": "pocketnt",
     "recent": 1,
     "variants": [
-     "rob",
-     "jualatikah rob"
+     "pocketnt",
+     "everettjf pocketnt",
+     "everett pocketnt"
     ],
-    "repo": "jualatikah/rob",
-    "note": "GitHub breakout jualatikah/rob ★1630 (441/day, +982 in a day)",
+    "repo": "everettjf/PocketNT",
+    "note": "GitHub breakout everettjf/PocketNT ★1173 (681/day, +425 in a day)",
     "examples": [
-     "jualatikah/rob: "
+     "everettjf/PocketNT: A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT."
     ]
    }
   ],
@@ -500,7 +289,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 418,
+  "pending": 420,
   "window_days": 60
  },
  "keywords": {
