@@ -1,66 +1,116 @@
 {
  "leads": [
   {
-   "term": "tinydroid",
+   "term": "stem fission",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout zhinea/tinydroid ★1015 (883/day)"
+    "Hugging Face: new at #42"
    ],
    "examples": [
-    "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, "
+    "facebook/stem-fission (audio-to-audio, ♥139)"
    ],
-   "variants": [
-    "tinydroid",
-    "zhinea tinydroid"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "zhinea/tinydroid",
+   "known": "",
+   "format": "voice",
+   "one_click": null
+  },
+  {
+   "term": "minicpm o 5 5",
+   "kinds": [
+    "hf"
+   ],
+   "signals": [
+    "Hugging Face: new at #26"
+   ],
+   "examples": [
+    "openbmb/MiniCPM-o-5_5 (any-to-any, ♥203)"
+   ],
+   "variants": [],
+   "posts": [],
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "droidmony",
+   "term": "ai study guide maker",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout NarYuki/Droidmony ★666 (666/day)"
+    "Hugging Face Spaces: new at #26"
    ],
    "examples": [
-    "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+    "Lynote/ai-study-guide-maker (static, ♥162)"
    ],
-   "variants": [
-    "droidmony",
-    "naryuki droidmony",
-    "narito droidmony"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "NarYuki/Droidmony",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "not just x",
+   "term": "lossless scaling desktop",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout farrashaykar/not-just-x ★640 (620/day)"
+    "GitHub breakout ApexAdmiralSwitch/Lossless-Scaling-Desktop ★1108 (1108/day)"
    ],
    "examples": [
-    "farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits,"
+    "ApexAdmiralSwitch/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
    ],
    "variants": [
-    "not just x",
-    "farrashaykar not just x",
-    "farras not just x"
+    "lossless scaling desktop",
+    "apexadmiralswitch lossless scaling desktop"
    ],
    "posts": [],
-   "repo": "farrashaykar/not-just-x",
+   "repo": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+   "known": "",
+   "format": "video",
+   "one_click": null
+  },
+  {
+   "term": "gflow4ai",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout andrew-babo/gflow4ai ★2062 (2062/day)"
+   ],
+   "examples": [
+    "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create "
+   ],
+   "variants": [
+    "gflow4ai",
+    "andrew-babo gflow4ai",
+    "andrew gflow4ai"
+   ],
+   "posts": [],
+   "repo": "andrew-babo/gflow4ai",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "gln",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout constantterm/gln ★1019 (1019/day)"
+   ],
+   "examples": [
+    "constantterm/gln: "
+   ],
+   "variants": [
+    "gln",
+    "constantterm gln"
+   ],
+   "posts": [],
+   "repo": "constantterm/gln",
    "known": "",
    "format": "text",
    "one_click": null
@@ -71,7 +121,38 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "minicpm o 5 5",
+    "rank": 26,
+    "copies": 1,
+    "examples": [
+     "openbmb/MiniCPM-o-5_5 (any-to-any, ♥203)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #26"
+   },
+   {
+    "term": "stem fission",
+    "rank": 42,
+    "copies": 1,
+    "examples": [
+     "facebook/stem-fission (audio-to-audio, ♥139)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face: new at #42"
+   },
+   {
+    "term": "ai study guide maker",
+    "rank": 26,
+    "copies": 1,
+    "examples": [
+     "Lynote/ai-study-guide-maker (static, ♥162)"
+    ],
+    "recent": 1,
+    "note": "Hugging Face Spaces: new at #26"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -83,10 +164,10 @@
     "repo": "walidboulanouar/freefall",
     "owner": "walidboulanouar",
     "name": "freefall",
-    "stars": 46523,
-    "velocity": 3247,
-    "delta": 268,
-    "age_days": 14.3,
+    "stars": 46956,
+    "velocity": 3160,
+    "delta": 433,
+    "age_days": 14.9,
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
     "new": false
    },
@@ -94,10 +175,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 34182,
-    "velocity": 2922,
-    "delta": 77,
-    "age_days": 11.7,
+    "stars": 34328,
+    "velocity": 2807,
+    "delta": 146,
+    "age_days": 12.2,
     "description": "",
     "new": false
    },
@@ -105,10 +186,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 25922,
-    "velocity": 2653,
-    "delta": 104,
-    "age_days": 9.8,
+    "stars": 26086,
+    "velocity": 2532,
+    "delta": 164,
+    "age_days": 10.3,
     "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
     "new": false
    },
@@ -116,21 +197,37 @@
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 11148,
-    "velocity": 2537,
-    "delta": 560,
-    "age_days": 4.4,
+    "stars": 11918,
+    "velocity": 2420,
+    "delta": 770,
+    "age_days": 4.9,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "new": false
+   },
+   {
+    "repo": "andrew-babo/gflow4ai",
+    "owner": "andrew-babo",
+    "name": "gflow4ai",
+    "stars": 2062,
+    "velocity": 2062,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ",
+    "new": true,
+    "variants": [
+     "gflow4ai",
+     "andrew-babo gflow4ai",
+     "andrew gflow4ai"
+    ]
    },
    {
     "repo": "anomalyco/bloodshot",
     "owner": "anomalyco",
     "name": "bloodshot",
-    "stars": 6255,
-    "velocity": 1837,
-    "delta": 406,
-    "age_days": 3.4,
+    "stars": 6762,
+    "velocity": 1718,
+    "delta": 507,
+    "age_days": 3.9,
     "description": "A code-first film studio written in Blood",
     "new": false
    },
@@ -138,10 +235,10 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 7871,
-    "velocity": 1632,
-    "delta": 212,
-    "age_days": 4.8,
+    "stars": 8025,
+    "velocity": 1499,
+    "delta": 154,
+    "age_days": 5.4,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "new": false
    },
@@ -149,156 +246,138 @@
     "repo": "context-dot-dev/blood-browser",
     "owner": "context-dot-dev",
     "name": "blood-browser",
-    "stars": 4481,
-    "velocity": 1322,
-    "delta": 246,
-    "age_days": 3.4,
+    "stars": 4874,
+    "velocity": 1244,
+    "delta": 393,
+    "age_days": 3.9,
     "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
-    "new": false
-   },
-   {
-    "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
-    "owner": "User-fpj",
-    "name": "-NSFW-AI-Image-Video-Generator",
-    "stars": 3003,
-    "velocity": 1172,
-    "delta": 390,
-    "age_days": 2.6,
-    "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur",
-    "new": false
-   },
-   {
-    "repo": "Lavenderbytreat/Lossless-Scaling-Desktop",
-    "owner": "Lavenderbytreat",
-    "name": "Lossless-Scaling-Desktop",
-    "stars": 1043,
-    "velocity": 1043,
-    "delta": 0,
-    "age_days": 1.0,
-    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
-    "new": false
-   },
-   {
-    "repo": "jonathanmuller/NoModem",
-    "owner": "jonathanmuller",
-    "name": "NoModem",
-    "stars": 12273,
-    "velocity": 1026,
-    "delta": 44,
-    "age_days": 12.0,
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
    {
     "repo": "zhinea/tinydroid",
     "owner": "zhinea",
     "name": "tinydroid",
-    "stars": 1015,
-    "velocity": 883,
-    "delta": null,
-    "age_days": 1.1,
+    "stars": 2081,
+    "velocity": 1239,
+    "delta": 1066,
+    "age_days": 1.7,
     "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
+    "new": false
+   },
+   {
+    "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "owner": "User-fpj",
+    "name": "-NSFW-AI-Image-Video-Generator",
+    "stars": 3517,
+    "velocity": 1137,
+    "delta": 514,
+    "age_days": 3.1,
+    "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur",
+    "new": false
+   },
+   {
+    "repo": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+    "owner": "ApexAdmiralSwitch",
+    "name": "Lossless-Scaling-Desktop",
+    "stars": 1108,
+    "velocity": 1108,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
     "new": true,
     "variants": [
-     "tinydroid",
-     "zhinea tinydroid"
+     "lossless scaling desktop",
+     "apexadmiralswitch lossless scaling desktop"
     ]
    },
    {
-    "repo": "21ar/open-ui",
-    "owner": "21ar",
-    "name": "open-ui",
-    "stars": 6173,
-    "velocity": 765,
-    "delta": 117,
-    "age_days": 8.1,
-    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "repo": "constantterm/gln",
+    "owner": "constantterm",
+    "name": "gln",
+    "stars": 1019,
+    "velocity": 1019,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "",
+    "new": true,
+    "variants": [
+     "gln",
+     "constantterm gln"
+    ]
+   },
+   {
+    "repo": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "name": "NoModem",
+    "stars": 12334,
+    "velocity": 987,
+    "delta": 61,
+    "age_days": 12.5,
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
    {
     "repo": "NarYuki/Droidmony",
     "owner": "NarYuki",
     "name": "Droidmony",
-    "stars": 666,
-    "velocity": 666,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 1395,
+    "velocity": 915,
+    "delta": 729,
+    "age_days": 1.5,
     "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-    "new": true,
-    "variants": [
-     "droidmony",
-     "naryuki droidmony",
-     "narito droidmony"
-    ]
-   },
-   {
-    "repo": "azakhary/humanoit",
-    "owner": "azakhary",
-    "name": "humanoit",
-    "stars": 8669,
-    "velocity": 635,
-    "delta": 107,
-    "age_days": 13.7,
-    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "new": false
    },
    {
-    "repo": "farrashaykar/not-just-x",
-    "owner": "farrashaykar",
-    "name": "not-just-x",
-    "stars": 640,
-    "velocity": 620,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits,",
-    "new": true,
-    "variants": [
-     "not just x",
-     "farrashaykar not just x",
-     "farras not just x"
-    ]
+    "repo": "21ar/open-ui",
+    "owner": "21ar",
+    "name": "open-ui",
+    "stars": 6360,
+    "velocity": 739,
+    "delta": 187,
+    "age_days": 8.6,
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "new": false
    }
   ],
   "terms": [
    {
-    "term": "tinydroid",
+    "term": "gflow4ai",
     "recent": 1,
     "variants": [
-     "tinydroid",
-     "zhinea tinydroid"
+     "gflow4ai",
+     "andrew-babo gflow4ai",
+     "andrew gflow4ai"
     ],
-    "repo": "zhinea/tinydroid",
-    "note": "GitHub breakout zhinea/tinydroid ★1015 (883/day)",
+    "repo": "andrew-babo/gflow4ai",
+    "note": "GitHub breakout andrew-babo/gflow4ai ★2062 (2062/day)",
     "examples": [
-     "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, "
+     "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create "
     ]
    },
    {
-    "term": "droidmony",
+    "term": "lossless scaling desktop",
     "recent": 1,
     "variants": [
-     "droidmony",
-     "naryuki droidmony",
-     "narito droidmony"
+     "lossless scaling desktop",
+     "apexadmiralswitch lossless scaling desktop"
     ],
-    "repo": "NarYuki/Droidmony",
-    "note": "GitHub breakout NarYuki/Droidmony ★666 (666/day)",
+    "repo": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+    "note": "GitHub breakout ApexAdmiralSwitch/Lossless-Scaling-Desktop ★1108 (1108/day)",
     "examples": [
-     "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+     "ApexAdmiralSwitch/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
     ]
    },
    {
-    "term": "not just x",
+    "term": "gln",
     "recent": 1,
     "variants": [
-     "not just x",
-     "farrashaykar not just x",
-     "farras not just x"
+     "gln",
+     "constantterm gln"
     ],
-    "repo": "farrashaykar/not-just-x",
-    "note": "GitHub breakout farrashaykar/not-just-x ★640 (620/day)",
+    "repo": "constantterm/gln",
+    "note": "GitHub breakout constantterm/gln ★1019 (1019/day)",
     "examples": [
-     "farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits,"
+     "constantterm/gln: "
     ]
    }
   ],
@@ -327,7 +406,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 427,
+  "pending": 432,
   "window_days": 60
  },
  "keywords": {
