@@ -1,116 +1,43 @@
 {
  "leads": [
   {
-   "term": "stem fission",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #42"
-   ],
-   "examples": [
-    "facebook/stem-fission (audio-to-audio, ♥139)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "voice",
-   "one_click": null
-  },
-  {
-   "term": "minicpm o 5 5",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #26"
-   ],
-   "examples": [
-    "openbmb/MiniCPM-o-5_5 (any-to-any, ♥203)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "ai study guide maker",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #26"
-   ],
-   "examples": [
-    "Lynote/ai-study-guide-maker (static, ♥162)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
    "term": "lossless scaling desktop",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout ApexAdmiralSwitch/Lossless-Scaling-Desktop ★1108 (1108/day)"
+    "GitHub breakout FogTsuchikage/Lossless-Scaling-Desktop ★1108 (1108/day)"
    ],
    "examples": [
-    "ApexAdmiralSwitch/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+    "FogTsuchikage/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
    ],
    "variants": [
     "lossless scaling desktop",
-    "apexadmiralswitch lossless scaling desktop"
+    "fogtsuchikage lossless scaling desktop"
    ],
    "posts": [],
-   "repo": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+   "repo": "FogTsuchikage/Lossless-Scaling-Desktop",
    "known": "",
    "format": "video",
    "one_click": null
   },
   {
-   "term": "gflow4ai",
+   "term": "test",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout andrew-babo/gflow4ai ★2062 (2062/day)"
+    "GitHub breakout Hyori14/Test ★689 (689/day, +144 in a day)"
    ],
    "examples": [
-    "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create "
+    "Hyori14/Test: "
    ],
    "variants": [
-    "gflow4ai",
-    "andrew-babo gflow4ai",
-    "andrew gflow4ai"
+    "test",
+    "hyori14 test"
    ],
    "posts": [],
-   "repo": "andrew-babo/gflow4ai",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "gln",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout constantterm/gln ★1019 (1019/day)"
-   ],
-   "examples": [
-    "constantterm/gln: "
-   ],
-   "variants": [
-    "gln",
-    "constantterm gln"
-   ],
-   "posts": [],
-   "repo": "constantterm/gln",
+   "repo": "Hyori14/Test",
    "known": "",
    "format": "text",
    "one_click": null
@@ -121,38 +48,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "minicpm o 5 5",
-    "rank": 26,
-    "copies": 1,
-    "examples": [
-     "openbmb/MiniCPM-o-5_5 (any-to-any, ♥203)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #26"
-   },
-   {
-    "term": "stem fission",
-    "rank": 42,
-    "copies": 1,
-    "examples": [
-     "facebook/stem-fission (audio-to-audio, ♥139)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #42"
-   },
-   {
-    "term": "ai study guide maker",
-    "rank": 26,
-    "copies": 1,
-    "examples": [
-     "Lynote/ai-study-guide-maker (static, ♥162)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #26"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -161,24 +57,13 @@
   "first_run": false,
   "repos": [
    {
-    "repo": "walidboulanouar/freefall",
-    "owner": "walidboulanouar",
-    "name": "freefall",
-    "stars": 46956,
-    "velocity": 3160,
-    "delta": 433,
-    "age_days": 14.9,
-    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-    "new": false
-   },
-   {
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 34328,
-    "velocity": 2807,
-    "delta": 146,
-    "age_days": 12.2,
+    "stars": 34422,
+    "velocity": 2713,
+    "delta": 94,
+    "age_days": 12.7,
     "description": "",
     "new": false
    },
@@ -186,10 +71,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 26086,
-    "velocity": 2532,
-    "delta": 164,
-    "age_days": 10.3,
+    "stars": 26185,
+    "velocity": 2433,
+    "delta": 99,
+    "age_days": 10.8,
     "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
     "new": false
    },
@@ -197,10 +82,10 @@
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 11918,
-    "velocity": 2420,
-    "delta": 770,
-    "age_days": 4.9,
+    "stars": 12470,
+    "velocity": 2316,
+    "delta": 552,
+    "age_days": 5.4,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "new": false
    },
@@ -208,26 +93,32 @@
     "repo": "andrew-babo/gflow4ai",
     "owner": "andrew-babo",
     "name": "gflow4ai",
-    "stars": 2062,
-    "velocity": 2062,
-    "delta": null,
+    "stars": 2095,
+    "velocity": 2095,
+    "delta": 33,
     "age_days": 1.0,
     "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ",
-    "new": true,
-    "variants": [
-     "gflow4ai",
-     "andrew-babo gflow4ai",
-     "andrew gflow4ai"
-    ]
+    "new": false
+   },
+   {
+    "repo": "constantterm/gln",
+    "owner": "constantterm",
+    "name": "gln",
+    "stars": 1807,
+    "velocity": 1698,
+    "delta": 788,
+    "age_days": 1.1,
+    "description": "",
+    "new": false
    },
    {
     "repo": "anomalyco/bloodshot",
     "owner": "anomalyco",
     "name": "bloodshot",
-    "stars": 6762,
-    "velocity": 1718,
-    "delta": 507,
-    "age_days": 3.9,
+    "stars": 7128,
+    "velocity": 1622,
+    "delta": 366,
+    "age_days": 4.4,
     "description": "A code-first film studio written in Blood",
     "new": false
    },
@@ -235,49 +126,38 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 8025,
-    "velocity": 1499,
-    "delta": 154,
-    "age_days": 5.4,
+    "stars": 8152,
+    "velocity": 1402,
+    "delta": 127,
+    "age_days": 5.8,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-    "new": false
-   },
-   {
-    "repo": "context-dot-dev/blood-browser",
-    "owner": "context-dot-dev",
-    "name": "blood-browser",
-    "stars": 4874,
-    "velocity": 1244,
-    "delta": 393,
-    "age_days": 3.9,
-    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
     "new": false
    },
    {
     "repo": "zhinea/tinydroid",
     "owner": "zhinea",
     "name": "tinydroid",
-    "stars": 2081,
-    "velocity": 1239,
-    "delta": 1066,
-    "age_days": 1.7,
+    "stars": 2806,
+    "velocity": 1311,
+    "delta": 725,
+    "age_days": 2.1,
     "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
     "new": false
    },
    {
-    "repo": "User-fpj/-NSFW-AI-Image-Video-Generator",
-    "owner": "User-fpj",
-    "name": "-NSFW-AI-Image-Video-Generator",
-    "stars": 3517,
-    "velocity": 1137,
-    "delta": 514,
-    "age_days": 3.1,
-    "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore featur",
+    "repo": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "name": "blood-browser",
+    "stars": 5120,
+    "velocity": 1169,
+    "delta": 246,
+    "age_days": 4.4,
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
     "new": false
    },
    {
-    "repo": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
-    "owner": "ApexAdmiralSwitch",
+    "repo": "FogTsuchikage/Lossless-Scaling-Desktop",
+    "owner": "FogTsuchikage",
     "name": "Lossless-Scaling-Desktop",
     "stars": 1108,
     "velocity": 1108,
@@ -287,97 +167,94 @@
     "new": true,
     "variants": [
      "lossless scaling desktop",
-     "apexadmiralswitch lossless scaling desktop"
+     "fogtsuchikage lossless scaling desktop"
     ]
-   },
-   {
-    "repo": "constantterm/gln",
-    "owner": "constantterm",
-    "name": "gln",
-    "stars": 1019,
-    "velocity": 1019,
-    "delta": null,
-    "age_days": 1.0,
-    "description": "",
-    "new": true,
-    "variants": [
-     "gln",
-     "constantterm gln"
-    ]
-   },
-   {
-    "repo": "jonathanmuller/NoModem",
-    "owner": "jonathanmuller",
-    "name": "NoModem",
-    "stars": 12334,
-    "velocity": 987,
-    "delta": 61,
-    "age_days": 12.5,
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
-    "new": false
    },
    {
     "repo": "NarYuki/Droidmony",
     "owner": "NarYuki",
     "name": "Droidmony",
-    "stars": 1395,
-    "velocity": 915,
-    "delta": 729,
-    "age_days": 1.5,
+    "stars": 1969,
+    "velocity": 992,
+    "delta": 574,
+    "age_days": 2.0,
     "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "new": false
+   },
+   {
+    "repo": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "name": "NoModem",
+    "stars": 12383,
+    "velocity": 956,
+    "delta": 49,
+    "age_days": 13.0,
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
     "new": false
    },
    {
     "repo": "21ar/open-ui",
     "owner": "21ar",
     "name": "open-ui",
-    "stars": 6360,
-    "velocity": 739,
-    "delta": 187,
-    "age_days": 8.6,
+    "stars": 6438,
+    "velocity": 711,
+    "delta": 78,
+    "age_days": 9.1,
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "new": false
+   },
+   {
+    "repo": "Hyori14/Test",
+    "owner": "Hyori14",
+    "name": "Test",
+    "stars": 689,
+    "velocity": 689,
+    "delta": 144,
+    "age_days": 1.0,
+    "description": "",
+    "new": true,
+    "variants": [
+     "test",
+     "hyori14 test"
+    ]
+   },
+   {
+    "repo": "everettjf/PocketNT",
+    "owner": "everettjf",
+    "name": "PocketNT",
+    "stars": 2711,
+    "velocity": 634,
+    "delta": 387,
+    "age_days": 4.3,
+    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translat",
     "new": false
    }
   ],
   "terms": [
    {
-    "term": "gflow4ai",
-    "recent": 1,
-    "variants": [
-     "gflow4ai",
-     "andrew-babo gflow4ai",
-     "andrew gflow4ai"
-    ],
-    "repo": "andrew-babo/gflow4ai",
-    "note": "GitHub breakout andrew-babo/gflow4ai ★2062 (2062/day)",
-    "examples": [
-     "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create "
-    ]
-   },
-   {
     "term": "lossless scaling desktop",
     "recent": 1,
     "variants": [
      "lossless scaling desktop",
-     "apexadmiralswitch lossless scaling desktop"
+     "fogtsuchikage lossless scaling desktop"
     ],
-    "repo": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
-    "note": "GitHub breakout ApexAdmiralSwitch/Lossless-Scaling-Desktop ★1108 (1108/day)",
+    "repo": "FogTsuchikage/Lossless-Scaling-Desktop",
+    "note": "GitHub breakout FogTsuchikage/Lossless-Scaling-Desktop ★1108 (1108/day)",
     "examples": [
-     "ApexAdmiralSwitch/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
+     "FogTsuchikage/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
     ]
    },
    {
-    "term": "gln",
+    "term": "test",
     "recent": 1,
     "variants": [
-     "gln",
-     "constantterm gln"
+     "test",
+     "hyori14 test"
     ],
-    "repo": "constantterm/gln",
-    "note": "GitHub breakout constantterm/gln ★1019 (1019/day)",
+    "repo": "Hyori14/Test",
+    "note": "GitHub breakout Hyori14/Test ★689 (689/day, +144 in a day)",
     "examples": [
-     "constantterm/gln: "
+     "Hyori14/Test: "
     ]
    }
   ],
@@ -406,7 +283,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 432,
+  "pending": 433,
   "window_days": 60
  },
  "keywords": {
