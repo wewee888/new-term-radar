@@ -1,115 +1,37 @@
 {
  "leads": [
   {
-   "term": "zero human video rsi",
+   "term": "agnes 3.1 flash",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #37"
+    "Hugging Face: new at #34"
    ],
    "examples": [
-    "theja07/zero-human-video-rsi (static, ♥34)"
+    "Agnes-AI/Agnes-3.1-Flash (image-text-to-text, ♥144)"
    ],
    "variants": [],
    "posts": [],
    "known": "",
-   "format": "video",
+   "format": "image",
    "one_click": null
   },
   {
-   "term": "blip 3d",
+   "term": "dreamlite2",
    "kinds": [
     "hf"
    ],
    "signals": [
-    "Hugging Face Spaces: new at #41"
+    "Hugging Face: new at #46"
    ],
    "examples": [
-    "mantes/BLIP-3D (static, ♥33)"
+    "ByteDance/DreamLite2 (text-to-image, ♥107)"
    ],
    "variants": [],
    "posts": [],
    "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "face search service",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #42"
-   ],
-   "examples": [
-    "4475nagga/online-face-search-service (static, ♥27)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "golden ratio face",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face Spaces: new at #48"
-   ],
-   "examples": [
-    "DevOwais/golden-ratio-face (static, ♥30)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "kaban",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout AffPapa/Kaban ★902 (902/day, +259 in a day)"
-   ],
-   "examples": [
-    "AffPapa/Kaban: Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, prox"
-   ],
-   "variants": [
-    "kaban",
-    "affpapa kaban",
-    "mrdumay kaban"
-   ],
-   "posts": [],
-   "repo": "AffPapa/Kaban",
-   "known": "",
-   "format": "text",
-   "one_click": null
-  },
-  {
-   "term": "shrooms md",
-   "kinds": [
-    "breakout"
-   ],
-   "signals": [
-    "GitHub breakout xraymemory/shrooms.md ★716 (716/day)"
-   ],
-   "examples": [
-    "xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT"
-   ],
-   "variants": [
-    "shrooms md",
-    "xraymemory shrooms md",
-    "m shrooms md"
-   ],
-   "posts": [],
-   "repo": "xraymemory/shrooms.md",
-   "known": "",
-   "format": "text",
+   "format": "image",
    "one_click": null
   }
  ],
@@ -120,44 +42,24 @@
   "first_run": false,
   "terms": [
    {
-    "term": "zero human video rsi",
-    "rank": 37,
+    "term": "agnes 3.1 flash",
+    "rank": 34,
     "copies": 1,
     "examples": [
-     "theja07/zero-human-video-rsi (static, ♥34)"
+     "Agnes-AI/Agnes-3.1-Flash (image-text-to-text, ♥144)"
     ],
     "recent": 1,
-    "note": "Hugging Face Spaces: new at #37"
+    "note": "Hugging Face: new at #34"
    },
    {
-    "term": "blip 3d",
-    "rank": 41,
+    "term": "dreamlite2",
+    "rank": 46,
     "copies": 1,
     "examples": [
-     "mantes/BLIP-3D (static, ♥33)"
+     "ByteDance/DreamLite2 (text-to-image, ♥107)"
     ],
     "recent": 1,
-    "note": "Hugging Face Spaces: new at #41"
-   },
-   {
-    "term": "face search service",
-    "rank": 42,
-    "copies": 1,
-    "examples": [
-     "4475nagga/online-face-search-service (static, ♥27)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #42"
-   },
-   {
-    "term": "golden ratio face",
-    "rank": 48,
-    "copies": 1,
-    "examples": [
-     "DevOwais/golden-ratio-face (static, ♥30)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face Spaces: new at #48"
+    "note": "Hugging Face: new at #46"
    }
   ],
   "models": 100,
@@ -171,10 +73,10 @@
     "repo": "DeadInternetStudios/wet-pixels",
     "owner": "DeadInternetStudios",
     "name": "wet-pixels",
-    "stars": 2811,
-    "velocity": 2811,
-    "delta": 1444,
-    "age_days": 1.0,
+    "stars": 3691,
+    "velocity": 3271,
+    "delta": 880,
+    "age_days": 1.1,
     "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D li",
     "new": false
    },
@@ -182,10 +84,10 @@
     "repo": "anthropics/rattle",
     "owner": "anthropics",
     "name": "rattle",
-    "stars": 34637,
-    "velocity": 2530,
-    "delta": 94,
-    "age_days": 13.7,
+    "stars": 34727,
+    "velocity": 2442,
+    "delta": 90,
+    "age_days": 14.2,
     "description": "",
     "new": false
    },
@@ -193,10 +95,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 26489,
-    "velocity": 2252,
-    "delta": 181,
-    "age_days": 11.8,
+    "stars": 26642,
+    "velocity": 2167,
+    "delta": 153,
+    "age_days": 12.3,
     "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
     "new": false
    },
@@ -204,10 +106,10 @@
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 13594,
-    "velocity": 2129,
-    "delta": 501,
-    "age_days": 6.4,
+    "stars": 14178,
+    "velocity": 2050,
+    "delta": 584,
+    "age_days": 6.9,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "new": false
    },
@@ -215,32 +117,21 @@
     "repo": "anomalyco/bloodshot",
     "owner": "anomalyco",
     "name": "bloodshot",
-    "stars": 7939,
-    "velocity": 1471,
-    "delta": 353,
-    "age_days": 5.4,
+    "stars": 8391,
+    "velocity": 1416,
+    "delta": 452,
+    "age_days": 5.9,
     "description": "A code-first film studio written in Blood",
-    "new": false
-   },
-   {
-    "repo": "constantterm/gln",
-    "owner": "constantterm",
-    "name": "gln",
-    "stars": 2654,
-    "velocity": 1285,
-    "delta": 300,
-    "age_days": 2.1,
-    "description": "",
     "new": false
    },
    {
     "repo": "zhinea/tinydroid",
     "owner": "zhinea",
     "name": "tinydroid",
-    "stars": 3959,
-    "velocity": 1260,
-    "delta": 430,
-    "age_days": 3.1,
+    "stars": 4313,
+    "velocity": 1175,
+    "delta": 354,
+    "age_days": 3.7,
     "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
     "new": false
    },
@@ -248,43 +139,43 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 8364,
-    "velocity": 1227,
-    "delta": 104,
-    "age_days": 6.8,
+    "stars": 8467,
+    "velocity": 1153,
+    "delta": 103,
+    "age_days": 7.3,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "new": false
+   },
+   {
+    "repo": "constantterm/gln",
+    "owner": "constantterm",
+    "name": "gln",
+    "stars": 2916,
+    "velocity": 1124,
+    "delta": 262,
+    "age_days": 2.6,
+    "description": "",
     "new": false
    },
    {
     "repo": "Spynovastaple/Lossless-Scaling-Desktop",
     "owner": "Spynovastaple",
     "name": "Lossless-Scaling-Desktop",
-    "stars": 1154,
-    "velocity": 1154,
-    "delta": 0,
-    "age_days": 1.0,
+    "stars": 1156,
+    "velocity": 1076,
+    "delta": 2,
+    "age_days": 1.1,
     "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
-    "new": false
-   },
-   {
-    "repo": "andrew-babo/gflow4ai",
-    "owner": "andrew-babo",
-    "name": "gflow4ai",
-    "stars": 2138,
-    "velocity": 1116,
-    "delta": 8,
-    "age_days": 1.9,
-    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ",
     "new": false
    },
    {
     "repo": "context-dot-dev/blood-browser",
     "owner": "context-dot-dev",
     "name": "blood-browser",
-    "stars": 5659,
-    "velocity": 1052,
-    "delta": 211,
-    "age_days": 5.4,
+    "stars": 5856,
+    "velocity": 991,
+    "delta": 197,
+    "age_days": 5.9,
     "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
     "new": false
    },
@@ -292,87 +183,59 @@
     "repo": "NarYuki/Droidmony",
     "owner": "NarYuki",
     "name": "Droidmony",
-    "stars": 2915,
-    "velocity": 976,
-    "delta": 306,
-    "age_days": 3.0,
+    "stars": 3225,
+    "velocity": 917,
+    "delta": 310,
+    "age_days": 3.5,
     "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
     "new": false
    },
    {
-    "repo": "AffPapa/Kaban",
-    "owner": "AffPapa",
-    "name": "Kaban",
-    "stars": 902,
-    "velocity": 902,
-    "delta": 259,
-    "age_days": 1.0,
-    "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, prox",
-    "new": true,
-    "variants": [
-     "kaban",
-     "affpapa kaban",
-     "mrdumay kaban"
-    ]
-   },
-   {
-    "repo": "jonathanmuller/NoModem",
-    "owner": "jonathanmuller",
-    "name": "NoModem",
-    "stars": 12486,
-    "velocity": 895,
-    "delta": 55,
-    "age_days": 14.0,
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+    "repo": "andrew-babo/gflow4ai",
+    "owner": "andrew-babo",
+    "name": "gflow4ai",
+    "stars": 2156,
+    "velocity": 882,
+    "delta": 18,
+    "age_days": 2.4,
+    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ",
     "new": false
    },
    {
     "repo": "xraymemory/shrooms.md",
     "owner": "xraymemory",
     "name": "shrooms.md",
-    "stars": 716,
-    "velocity": 716,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 1040,
+    "velocity": 870,
+    "delta": 324,
+    "age_days": 1.2,
     "description": "LOG IN, TURN ON, FREAK OUT",
-    "new": true,
-    "variants": [
-     "shrooms md",
-     "xraymemory shrooms md",
-     "m shrooms md"
-    ]
-   }
-  ],
-  "terms": [
-   {
-    "term": "kaban",
-    "recent": 1,
-    "variants": [
-     "kaban",
-     "affpapa kaban",
-     "mrdumay kaban"
-    ],
-    "repo": "AffPapa/Kaban",
-    "note": "GitHub breakout AffPapa/Kaban ★902 (902/day, +259 in a day)",
-    "examples": [
-     "AffPapa/Kaban: Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, prox"
-    ]
+    "new": false
    },
    {
-    "term": "shrooms md",
-    "recent": 1,
-    "variants": [
-     "shrooms md",
-     "xraymemory shrooms md",
-     "m shrooms md"
-    ],
-    "repo": "xraymemory/shrooms.md",
-    "note": "GitHub breakout xraymemory/shrooms.md ★716 (716/day)",
-    "examples": [
-     "xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT"
-    ]
+    "repo": "jonathanmuller/NoModem",
+    "owner": "jonathanmuller",
+    "name": "NoModem",
+    "stars": 12530,
+    "velocity": 865,
+    "delta": 44,
+    "age_days": 14.5,
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
+    "new": false
+   },
+   {
+    "repo": "AffPapa/Kaban",
+    "owner": "AffPapa",
+    "name": "Kaban",
+    "stars": 1058,
+    "velocity": 747,
+    "delta": 156,
+    "age_days": 1.4,
+    "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, prox",
+    "new": false
    }
   ],
+  "terms": [],
   "window_days": 14
  },
  "sitemap": {
@@ -398,7 +261,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 440,
+  "pending": 442,
   "window_days": 60
  },
  "keywords": {
