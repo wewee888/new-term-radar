@@ -1,37 +1,45 @@
 {
  "leads": [
   {
-   "term": "agnes 3.1 flash",
+   "term": "wan motion review",
    "kinds": [
-    "hf"
+    "breakout"
    ],
    "signals": [
-    "Hugging Face: new at #34"
+    "GitHub breakout destacalestari56/wan-motion-review ★996 (996/day)"
    ],
    "examples": [
-    "Agnes-AI/Agnes-3.1-Flash (image-text-to-text, ♥144)"
+    "destacalestari56/wan-motion-review: Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/"
    ],
-   "variants": [],
+   "variants": [
+    "wan motion review",
+    "destacalestari56 wan motion review"
+   ],
    "posts": [],
+   "repo": "destacalestari56/wan-motion-review",
    "known": "",
-   "format": "image",
+   "format": "video",
    "one_click": null
   },
   {
-   "term": "dreamlite2",
+   "term": "wan video cost comparison",
    "kinds": [
-    "hf"
+    "breakout"
    ],
    "signals": [
-    "Hugging Face: new at #46"
+    "GitHub breakout indahcajames65/wan-video-cost-comparison ★863 (863/day)"
    ],
    "examples": [
-    "ByteDance/DreamLite2 (text-to-image, ♥107)"
+    "indahcajames65/wan-video-cost-comparison: Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video"
    ],
-   "variants": [],
+   "variants": [
+    "wan video cost comparison",
+    "indahcajames65 wan video cost comparison"
+   ],
    "posts": [],
+   "repo": "indahcajames65/wan-video-cost-comparison",
    "known": "",
-   "format": "image",
+   "format": "video",
    "one_click": null
   }
  ],
@@ -40,28 +48,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "agnes 3.1 flash",
-    "rank": 34,
-    "copies": 1,
-    "examples": [
-     "Agnes-AI/Agnes-3.1-Flash (image-text-to-text, ♥144)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #34"
-   },
-   {
-    "term": "dreamlite2",
-    "rank": 46,
-    "copies": 1,
-    "examples": [
-     "ByteDance/DreamLite2 (text-to-image, ♥107)"
-    ],
-    "recent": 1,
-    "note": "Hugging Face: new at #46"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -73,32 +60,21 @@
     "repo": "DeadInternetStudios/wet-pixels",
     "owner": "DeadInternetStudios",
     "name": "wet-pixels",
-    "stars": 3691,
-    "velocity": 3271,
-    "delta": 880,
-    "age_days": 1.1,
+    "stars": 4322,
+    "velocity": 2689,
+    "delta": 631,
+    "age_days": 1.6,
     "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D li",
-    "new": false
-   },
-   {
-    "repo": "anthropics/rattle",
-    "owner": "anthropics",
-    "name": "rattle",
-    "stars": 34727,
-    "velocity": 2442,
-    "delta": 90,
-    "age_days": 14.2,
-    "description": "",
     "new": false
    },
    {
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 26642,
-    "velocity": 2167,
-    "delta": 153,
-    "age_days": 12.3,
+    "stars": 26703,
+    "velocity": 2091,
+    "delta": 61,
+    "age_days": 12.8,
     "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
     "new": false
    },
@@ -106,10 +82,10 @@
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 14178,
-    "velocity": 2050,
-    "delta": 584,
-    "age_days": 6.9,
+    "stars": 14419,
+    "velocity": 1950,
+    "delta": 241,
+    "age_days": 7.4,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "new": false
    },
@@ -117,10 +93,10 @@
     "repo": "anomalyco/bloodshot",
     "owner": "anomalyco",
     "name": "bloodshot",
-    "stars": 8391,
-    "velocity": 1416,
-    "delta": 452,
-    "age_days": 5.9,
+    "stars": 8604,
+    "velocity": 1343,
+    "delta": 213,
+    "age_days": 6.4,
     "description": "A code-first film studio written in Blood",
     "new": false
    },
@@ -128,10 +104,10 @@
     "repo": "zhinea/tinydroid",
     "owner": "zhinea",
     "name": "tinydroid",
-    "stars": 4313,
-    "velocity": 1175,
-    "delta": 354,
-    "age_days": 3.7,
+    "stars": 4659,
+    "velocity": 1123,
+    "delta": 346,
+    "age_days": 4.1,
     "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
     "new": false
    },
@@ -139,22 +115,74 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 8467,
-    "velocity": 1153,
-    "delta": 103,
-    "age_days": 7.3,
+    "stars": 8517,
+    "velocity": 1089,
+    "delta": 50,
+    "age_days": 7.8,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "new": false
+   },
+   {
+    "repo": "destacalestari56/wan-motion-review",
+    "owner": "destacalestari56",
+    "name": "wan-motion-review",
+    "stars": 996,
+    "velocity": 996,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+    "new": true,
+    "variants": [
+     "wan motion review",
+     "destacalestari56 wan motion review"
+    ]
    },
    {
     "repo": "constantterm/gln",
     "owner": "constantterm",
     "name": "gln",
-    "stars": 2916,
-    "velocity": 1124,
-    "delta": 262,
-    "age_days": 2.6,
+    "stars": 3044,
+    "velocity": 990,
+    "delta": 128,
+    "age_days": 3.1,
     "description": "",
+    "new": false
+   },
+   {
+    "repo": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "name": "blood-browser",
+    "stars": 6012,
+    "velocity": 941,
+    "delta": 156,
+    "age_days": 6.4,
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
+    "new": false
+   },
+   {
+    "repo": "indahcajames65/wan-video-cost-comparison",
+    "owner": "indahcajames65",
+    "name": "wan-video-cost-comparison",
+    "stars": 863,
+    "velocity": 863,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video",
+    "new": true,
+    "variants": [
+     "wan video cost comparison",
+     "indahcajames65 wan video cost comparison"
+    ]
+   },
+   {
+    "repo": "NarYuki/Droidmony",
+    "owner": "NarYuki",
+    "name": "Droidmony",
+    "stars": 3420,
+    "velocity": 856,
+    "delta": 195,
+    "age_days": 4.0,
+    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
     "new": false
    },
    {
@@ -162,80 +190,74 @@
     "owner": "Spynovastaple",
     "name": "Lossless-Scaling-Desktop",
     "stars": 1156,
-    "velocity": 1076,
-    "delta": 2,
-    "age_days": 1.1,
+    "velocity": 744,
+    "delta": 0,
+    "age_days": 1.6,
     "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
-    "new": false
-   },
-   {
-    "repo": "context-dot-dev/blood-browser",
-    "owner": "context-dot-dev",
-    "name": "blood-browser",
-    "stars": 5856,
-    "velocity": 991,
-    "delta": 197,
-    "age_days": 5.9,
-    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
-    "new": false
-   },
-   {
-    "repo": "NarYuki/Droidmony",
-    "owner": "NarYuki",
-    "name": "Droidmony",
-    "stars": 3225,
-    "velocity": 917,
-    "delta": 310,
-    "age_days": 3.5,
-    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
     "new": false
    },
    {
     "repo": "andrew-babo/gflow4ai",
     "owner": "andrew-babo",
     "name": "gflow4ai",
-    "stars": 2156,
-    "velocity": 882,
-    "delta": 18,
-    "age_days": 2.4,
+    "stars": 2164,
+    "velocity": 740,
+    "delta": 8,
+    "age_days": 2.9,
     "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ",
+    "new": false
+   },
+   {
+    "repo": "everettjf/PocketNT",
+    "owner": "everettjf",
+    "name": "PocketNT",
+    "stars": 4643,
+    "velocity": 738,
+    "delta": 424,
+    "age_days": 6.3,
+    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translat",
     "new": false
    },
    {
     "repo": "xraymemory/shrooms.md",
     "owner": "xraymemory",
     "name": "shrooms.md",
-    "stars": 1040,
-    "velocity": 870,
-    "delta": 324,
-    "age_days": 1.2,
+    "stars": 1103,
+    "velocity": 659,
+    "delta": 63,
+    "age_days": 1.7,
     "description": "LOG IN, TURN ON, FREAK OUT",
-    "new": false
-   },
-   {
-    "repo": "jonathanmuller/NoModem",
-    "owner": "jonathanmuller",
-    "name": "NoModem",
-    "stars": 12530,
-    "velocity": 865,
-    "delta": 44,
-    "age_days": 14.5,
-    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, r",
-    "new": false
-   },
-   {
-    "repo": "AffPapa/Kaban",
-    "owner": "AffPapa",
-    "name": "Kaban",
-    "stars": 1058,
-    "velocity": 747,
-    "delta": 156,
-    "age_days": 1.4,
-    "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, prox",
     "new": false
    }
   ],
-  "terms": [],
+  "terms": [
+   {
+    "term": "wan motion review",
+    "recent": 1,
+    "variants": [
+     "wan motion review",
+     "destacalestari56 wan motion review"
+    ],
+    "repo": "destacalestari56/wan-motion-review",
+    "note": "GitHub breakout destacalestari56/wan-motion-review ★996 (996/day)",
+    "examples": [
+     "destacalestari56/wan-motion-review: Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/"
+    ]
+   },
+   {
+    "term": "wan video cost comparison",
+    "recent": 1,
+    "variants": [
+     "wan video cost comparison",
+     "indahcajames65 wan video cost comparison"
+    ],
+    "repo": "indahcajames65/wan-video-cost-comparison",
+    "note": "GitHub breakout indahcajames65/wan-video-cost-comparison ★863 (863/day)",
+    "examples": [
+     "indahcajames65/wan-video-cost-comparison: Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video"
+    ]
+   }
+  ],
   "window_days": 14
  },
  "sitemap": {
@@ -261,7 +283,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 442,
+  "pending": 444,
   "window_days": 60
  },
  "keywords": {
