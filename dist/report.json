@@ -1,45 +1,86 @@
 {
  "leads": [
   {
-   "term": "wan motion review",
+   "term": "ajax",
    "kinds": [
-    "breakout"
+    "hf"
    ],
    "signals": [
-    "GitHub breakout destacalestari56/wan-motion-review ★996 (996/day)"
+    "Hugging Face: new at #23, 2 versions"
    ],
    "examples": [
-    "destacalestari56/wan-motion-review: Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/"
+    "pewdsiepie/Ajax-9B-GGUF (?, ♥236)",
+    "pewdsiepie/Ajax-9B (image-text-to-text, ♥147)"
    ],
-   "variants": [
-    "wan motion review",
-    "destacalestari56 wan motion review"
-   ],
+   "variants": [],
    "posts": [],
-   "repo": "destacalestari56/wan-motion-review",
    "known": "",
-   "format": "video",
+   "format": "image",
    "one_click": null
   },
   {
-   "term": "wan video cost comparison",
+   "term": "bleed",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout indahcajames65/wan-video-cost-comparison ★863 (863/day)"
+    "GitHub breakout anomalyco/bleed ★1988 (612/day, +711 in a day)"
    ],
    "examples": [
-    "indahcajames65/wan-video-cost-comparison: Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video"
+    "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free,"
    ],
    "variants": [
-    "wan video cost comparison",
-    "indahcajames65 wan video cost comparison"
+    "bleed",
+    "anomalyco bleed",
+    "anomaly bleed"
    ],
    "posts": [],
-   "repo": "indahcajames65/wan-video-cost-comparison",
+   "repo": "anomalyco/bleed",
    "known": "",
-   "format": "video",
+   "format": "image",
+   "one_click": null
+  },
+  {
+   "term": "superdream",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout achimala/superdream ★722 (722/day)"
+   ],
+   "examples": [
+    "achimala/superdream: An iOS emulator that gives classic games modern graphics."
+   ],
+   "variants": [
+    "superdream",
+    "achimala superdream",
+    "anshu superdream"
+   ],
+   "posts": [],
+   "repo": "achimala/superdream",
+   "known": "",
+   "format": "text",
+   "one_click": null
+  },
+  {
+   "term": "natupy",
+   "kinds": [
+    "breakout"
+   ],
+   "signals": [
+    "GitHub breakout mino-minomushi/NatuPy ★2439 (686/day, +604 in a day)"
+   ],
+   "examples": [
+    "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+   ],
+   "variants": [
+    "natupy",
+    "mino-minomushi natupy"
+   ],
+   "posts": [],
+   "repo": "mino-minomushi/NatuPy",
+   "known": "",
+   "format": "text",
    "one_click": null
   }
  ],
@@ -48,7 +89,19 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [],
+  "terms": [
+   {
+    "term": "ajax",
+    "rank": 23,
+    "copies": 2,
+    "examples": [
+     "pewdsiepie/Ajax-9B-GGUF (?, ♥236)",
+     "pewdsiepie/Ajax-9B (image-text-to-text, ♥147)"
+    ],
+    "recent": 2,
+    "note": "Hugging Face: new at #23, 2 versions"
+   }
+  ],
   "models": 100,
   "spaces": 100
  },
@@ -60,10 +113,10 @@
     "repo": "DeadInternetStudios/wet-pixels",
     "owner": "DeadInternetStudios",
     "name": "wet-pixels",
-    "stars": 4322,
-    "velocity": 2689,
-    "delta": 631,
-    "age_days": 1.6,
+    "stars": 5115,
+    "velocity": 2391,
+    "delta": 793,
+    "age_days": 2.1,
     "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D li",
     "new": false
    },
@@ -71,10 +124,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 26703,
-    "velocity": 2091,
-    "delta": 61,
-    "age_days": 12.8,
+    "stars": 26782,
+    "velocity": 2013,
+    "delta": 79,
+    "age_days": 13.3,
     "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
     "new": false
    },
@@ -82,10 +135,10 @@
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 14419,
-    "velocity": 1950,
-    "delta": 241,
-    "age_days": 7.4,
+    "stars": 15237,
+    "velocity": 1922,
+    "delta": 818,
+    "age_days": 7.9,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "new": false
    },
@@ -93,10 +146,10 @@
     "repo": "anomalyco/bloodshot",
     "owner": "anomalyco",
     "name": "bloodshot",
-    "stars": 8604,
-    "velocity": 1343,
-    "delta": 213,
-    "age_days": 6.4,
+    "stars": 9006,
+    "velocity": 1298,
+    "delta": 402,
+    "age_days": 6.9,
     "description": "A code-first film studio written in Blood",
     "new": false
    },
@@ -104,10 +157,10 @@
     "repo": "zhinea/tinydroid",
     "owner": "zhinea",
     "name": "tinydroid",
-    "stars": 4659,
-    "velocity": 1123,
-    "delta": 346,
-    "age_days": 4.1,
+    "stars": 5241,
+    "velocity": 1119,
+    "delta": 582,
+    "age_days": 4.7,
     "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
     "new": false
    },
@@ -115,10 +168,10 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 8517,
-    "velocity": 1089,
-    "delta": 50,
-    "age_days": 7.8,
+    "stars": 8598,
+    "velocity": 1029,
+    "delta": 81,
+    "age_days": 8.4,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "new": false
    },
@@ -126,135 +179,156 @@
     "repo": "destacalestari56/wan-motion-review",
     "owner": "destacalestari56",
     "name": "wan-motion-review",
-    "stars": 996,
-    "velocity": 996,
-    "delta": null,
+    "stars": 978,
+    "velocity": 978,
+    "delta": -18,
     "age_days": 1.0,
     "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
-    "new": true,
-    "variants": [
-     "wan motion review",
-     "destacalestari56 wan motion review"
-    ]
-   },
-   {
-    "repo": "constantterm/gln",
-    "owner": "constantterm",
-    "name": "gln",
-    "stars": 3044,
-    "velocity": 990,
-    "delta": 128,
-    "age_days": 3.1,
-    "description": "",
     "new": false
    },
    {
     "repo": "context-dot-dev/blood-browser",
     "owner": "context-dot-dev",
     "name": "blood-browser",
-    "stars": 6012,
-    "velocity": 941,
-    "delta": 156,
-    "age_days": 6.4,
+    "stars": 6295,
+    "velocity": 910,
+    "delta": 283,
+    "age_days": 6.9,
     "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
+    "new": false
+   },
+   {
+    "repo": "constantterm/gln",
+    "owner": "constantterm",
+    "name": "gln",
+    "stars": 3124,
+    "velocity": 866,
+    "delta": 80,
+    "age_days": 3.6,
+    "description": "",
     "new": false
    },
    {
     "repo": "indahcajames65/wan-video-cost-comparison",
     "owner": "indahcajames65",
     "name": "wan-video-cost-comparison",
-    "stars": 863,
-    "velocity": 863,
-    "delta": null,
+    "stars": 857,
+    "velocity": 857,
+    "delta": -6,
     "age_days": 1.0,
     "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video",
-    "new": true,
-    "variants": [
-     "wan video cost comparison",
-     "indahcajames65 wan video cost comparison"
-    ]
+    "new": false
    },
    {
     "repo": "NarYuki/Droidmony",
     "owner": "NarYuki",
     "name": "Droidmony",
-    "stars": 3420,
-    "velocity": 856,
-    "delta": 195,
-    "age_days": 4.0,
+    "stars": 3612,
+    "velocity": 798,
+    "delta": 192,
+    "age_days": 4.5,
     "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-    "new": false
-   },
-   {
-    "repo": "Spynovastaple/Lossless-Scaling-Desktop",
-    "owner": "Spynovastaple",
-    "name": "Lossless-Scaling-Desktop",
-    "stars": 1156,
-    "velocity": 744,
-    "delta": 0,
-    "age_days": 1.6,
-    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
-    "new": false
-   },
-   {
-    "repo": "andrew-babo/gflow4ai",
-    "owner": "andrew-babo",
-    "name": "gflow4ai",
-    "stars": 2164,
-    "velocity": 740,
-    "delta": 8,
-    "age_days": 2.9,
-    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create ",
     "new": false
    },
    {
     "repo": "everettjf/PocketNT",
     "owner": "everettjf",
     "name": "PocketNT",
-    "stars": 4643,
-    "velocity": 738,
-    "delta": 424,
-    "age_days": 6.3,
+    "stars": 5145,
+    "velocity": 754,
+    "delta": 502,
+    "age_days": 6.8,
     "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translat",
     "new": false
    },
    {
-    "repo": "xraymemory/shrooms.md",
-    "owner": "xraymemory",
-    "name": "shrooms.md",
-    "stars": 1103,
-    "velocity": 659,
-    "delta": 63,
-    "age_days": 1.7,
-    "description": "LOG IN, TURN ON, FREAK OUT",
-    "new": false
+    "repo": "achimala/superdream",
+    "owner": "achimala",
+    "name": "superdream",
+    "stars": 722,
+    "velocity": 722,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "An iOS emulator that gives classic games modern graphics.",
+    "new": true,
+    "variants": [
+     "superdream",
+     "achimala superdream",
+     "anshu superdream"
+    ]
+   },
+   {
+    "repo": "anomalyco/bleed",
+    "owner": "anomalyco",
+    "name": "bleed",
+    "stars": 1988,
+    "velocity": 612,
+    "delta": 711,
+    "age_days": 3.2,
+    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free,",
+    "new": true,
+    "variants": [
+     "bleed",
+     "anomalyco bleed",
+     "anomaly bleed"
+    ]
+   },
+   {
+    "repo": "mino-minomushi/NatuPy",
+    "owner": "mino-minomushi",
+    "name": "NatuPy",
+    "stars": 2439,
+    "velocity": 686,
+    "delta": 604,
+    "age_days": 3.6,
+    "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+    "new": true,
+    "variants": [
+     "natupy",
+     "mino-minomushi natupy"
+    ]
    }
   ],
   "terms": [
    {
-    "term": "wan motion review",
+    "term": "superdream",
     "recent": 1,
     "variants": [
-     "wan motion review",
-     "destacalestari56 wan motion review"
+     "superdream",
+     "achimala superdream",
+     "anshu superdream"
     ],
-    "repo": "destacalestari56/wan-motion-review",
-    "note": "GitHub breakout destacalestari56/wan-motion-review ★996 (996/day)",
+    "repo": "achimala/superdream",
+    "note": "GitHub breakout achimala/superdream ★722 (722/day)",
     "examples": [
-     "destacalestari56/wan-motion-review: Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/"
+     "achimala/superdream: An iOS emulator that gives classic games modern graphics."
     ]
    },
    {
-    "term": "wan video cost comparison",
+    "term": "bleed",
     "recent": 1,
     "variants": [
-     "wan video cost comparison",
-     "indahcajames65 wan video cost comparison"
+     "bleed",
+     "anomalyco bleed",
+     "anomaly bleed"
     ],
-    "repo": "indahcajames65/wan-video-cost-comparison",
-    "note": "GitHub breakout indahcajames65/wan-video-cost-comparison ★863 (863/day)",
+    "repo": "anomalyco/bleed",
+    "note": "GitHub breakout anomalyco/bleed ★1988 (612/day, +711 in a day)",
     "examples": [
-     "indahcajames65/wan-video-cost-comparison: Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video"
+     "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free,"
+    ]
+   },
+   {
+    "term": "natupy",
+    "recent": 1,
+    "variants": [
+     "natupy",
+     "mino-minomushi natupy"
+    ],
+    "repo": "mino-minomushi/NatuPy",
+    "note": "GitHub breakout mino-minomushi/NatuPy ★2439 (686/day, +604 in a day)",
+    "examples": [
+     "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
     ]
    }
   ],
@@ -283,7 +357,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 444,
+  "pending": 448,
   "window_days": 60
  },
  "keywords": {
