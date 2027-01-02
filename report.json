@@ -1,84 +1,64 @@
 {
  "leads": [
   {
-   "term": "ajax",
-   "kinds": [
-    "hf"
-   ],
-   "signals": [
-    "Hugging Face: new at #23, 2 versions"
-   ],
-   "examples": [
-    "pewdsiepie/Ajax-9B-GGUF (?, ♥236)",
-    "pewdsiepie/Ajax-9B (image-text-to-text, ♥147)"
-   ],
-   "variants": [],
-   "posts": [],
-   "known": "",
-   "format": "image",
-   "one_click": null
-  },
-  {
-   "term": "bleed",
+   "term": "lossless scaling desktop",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout anomalyco/bleed ★1988 (612/day, +711 in a day)"
+    "GitHub breakout Momentumicompact/Lossless-Scaling-Desktop ★1150 (1150/day)"
    ],
    "examples": [
-    "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free,"
+    "Momentumicompact/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
    ],
    "variants": [
-    "bleed",
-    "anomalyco bleed",
-    "anomaly bleed"
+    "lossless scaling desktop",
+    "momentumicompact lossless scaling desktop"
    ],
    "posts": [],
-   "repo": "anomalyco/bleed",
+   "repo": "Momentumicompact/Lossless-Scaling-Desktop",
    "known": "",
-   "format": "image",
+   "format": "video",
    "one_click": null
   },
   {
-   "term": "superdream",
+   "term": "valengine",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout achimala/superdream ★722 (722/day)"
+    "GitHub breakout koalabrezo/ValEngine ★972 (826/day)"
    ],
    "examples": [
-    "achimala/superdream: An iOS emulator that gives classic games modern graphics."
+    "koalabrezo/ValEngine: Free, open-source, fan-made VALORANT trainer with its own engine."
    ],
    "variants": [
-    "superdream",
-    "achimala superdream",
-    "anshu superdream"
+    "valengine",
+    "koalabrezo valengine"
    ],
    "posts": [],
-   "repo": "achimala/superdream",
+   "repo": "koalabrezo/ValEngine",
    "known": "",
    "format": "text",
    "one_click": null
   },
   {
-   "term": "natupy",
+   "term": "unslop dashboard",
    "kinds": [
     "breakout"
    ],
    "signals": [
-    "GitHub breakout mino-minomushi/NatuPy ★2439 (686/day, +604 in a day)"
+    "GitHub breakout yasirnoori/unslop-dashboard ★1451 (717/day, +458 in a day)"
    ],
    "examples": [
-    "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+    "yasirnoori/unslop-dashboard: A Claude skill that turns a vibecoded dashboard into one that looks designed."
    ],
    "variants": [
-    "natupy",
-    "mino-minomushi natupy"
+    "unslop dashboard",
+    "yasirnoori unslop dashboard"
    ],
    "posts": [],
-   "repo": "mino-minomushi/NatuPy",
+   "repo": "yasirnoori/unslop-dashboard",
    "known": "",
    "format": "text",
    "one_click": null
@@ -89,19 +69,7 @@
  },
  "hf": {
   "first_run": false,
-  "terms": [
-   {
-    "term": "ajax",
-    "rank": 23,
-    "copies": 2,
-    "examples": [
-     "pewdsiepie/Ajax-9B-GGUF (?, ♥236)",
-     "pewdsiepie/Ajax-9B (image-text-to-text, ♥147)"
-    ],
-    "recent": 2,
-    "note": "Hugging Face: new at #23, 2 versions"
-   }
-  ],
+  "terms": [],
   "models": 100,
   "spaces": 100
  },
@@ -113,10 +81,10 @@
     "repo": "DeadInternetStudios/wet-pixels",
     "owner": "DeadInternetStudios",
     "name": "wet-pixels",
-    "stars": 5115,
-    "velocity": 2391,
-    "delta": 793,
-    "age_days": 2.1,
+    "stars": 5555,
+    "velocity": 2142,
+    "delta": 440,
+    "age_days": 2.6,
     "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D li",
     "new": false
    },
@@ -124,10 +92,10 @@
     "repo": "the-shop/mitnc",
     "owner": "the-shop",
     "name": "mitnc",
-    "stars": 26782,
-    "velocity": 2013,
-    "delta": 79,
-    "age_days": 13.3,
+    "stars": 26825,
+    "velocity": 1950,
+    "delta": 43,
+    "age_days": 13.8,
     "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI",
     "new": false
    },
@@ -135,10 +103,10 @@
     "repo": "fursonek/smooth",
     "owner": "fursonek",
     "name": "smooth",
-    "stars": 15237,
-    "velocity": 1922,
-    "delta": 818,
-    "age_days": 7.9,
+    "stars": 15814,
+    "velocity": 1887,
+    "delta": 577,
+    "age_days": 8.4,
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "new": false
    },
@@ -146,21 +114,36 @@
     "repo": "anomalyco/bloodshot",
     "owner": "anomalyco",
     "name": "bloodshot",
-    "stars": 9006,
-    "velocity": 1298,
-    "delta": 402,
-    "age_days": 6.9,
+    "stars": 9303,
+    "velocity": 1259,
+    "delta": 297,
+    "age_days": 7.4,
     "description": "A code-first film studio written in Blood",
     "new": false
+   },
+   {
+    "repo": "Momentumicompact/Lossless-Scaling-Desktop",
+    "owner": "Momentumicompact",
+    "name": "Lossless-Scaling-Desktop",
+    "stars": 1150,
+    "velocity": 1150,
+    "delta": null,
+    "age_days": 1.0,
+    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+    "new": true,
+    "variants": [
+     "lossless scaling desktop",
+     "momentumicompact lossless scaling desktop"
+    ]
    },
    {
     "repo": "zhinea/tinydroid",
     "owner": "zhinea",
     "name": "tinydroid",
-    "stars": 5241,
-    "velocity": 1119,
-    "delta": 582,
-    "age_days": 4.7,
+    "stars": 5692,
+    "velocity": 1108,
+    "delta": 451,
+    "age_days": 5.1,
     "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, ",
     "new": false
    },
@@ -168,167 +151,148 @@
     "repo": "yetone/alma",
     "owner": "yetone",
     "name": "alma",
-    "stars": 8598,
-    "velocity": 1029,
-    "delta": 81,
-    "age_days": 8.4,
+    "stars": 8646,
+    "velocity": 981,
+    "delta": 48,
+    "age_days": 8.8,
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-    "new": false
-   },
-   {
-    "repo": "destacalestari56/wan-motion-review",
-    "owner": "destacalestari56",
-    "name": "wan-motion-review",
-    "stars": 978,
-    "velocity": 978,
-    "delta": -18,
-    "age_days": 1.0,
-    "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
-    "new": false
-   },
-   {
-    "repo": "context-dot-dev/blood-browser",
-    "owner": "context-dot-dev",
-    "name": "blood-browser",
-    "stars": 6295,
-    "velocity": 910,
-    "delta": 283,
-    "age_days": 6.9,
-    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
-    "new": false
-   },
-   {
-    "repo": "constantterm/gln",
-    "owner": "constantterm",
-    "name": "gln",
-    "stars": 3124,
-    "velocity": 866,
-    "delta": 80,
-    "age_days": 3.6,
-    "description": "",
-    "new": false
-   },
-   {
-    "repo": "indahcajames65/wan-video-cost-comparison",
-    "owner": "indahcajames65",
-    "name": "wan-video-cost-comparison",
-    "stars": 857,
-    "velocity": 857,
-    "delta": -6,
-    "age_days": 1.0,
-    "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video",
-    "new": false
-   },
-   {
-    "repo": "NarYuki/Droidmony",
-    "owner": "NarYuki",
-    "name": "Droidmony",
-    "stars": 3612,
-    "velocity": 798,
-    "delta": 192,
-    "age_days": 4.5,
-    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-    "new": false
-   },
-   {
-    "repo": "everettjf/PocketNT",
-    "owner": "everettjf",
-    "name": "PocketNT",
-    "stars": 5145,
-    "velocity": 754,
-    "delta": 502,
-    "age_days": 6.8,
-    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translat",
     "new": false
    },
    {
     "repo": "achimala/superdream",
     "owner": "achimala",
     "name": "superdream",
-    "stars": 722,
-    "velocity": 722,
-    "delta": null,
-    "age_days": 1.0,
+    "stars": 1000,
+    "velocity": 904,
+    "delta": 278,
+    "age_days": 1.1,
     "description": "An iOS emulator that gives classic games modern graphics.",
+    "new": false
+   },
+   {
+    "repo": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "name": "blood-browser",
+    "stars": 6462,
+    "velocity": 876,
+    "delta": 167,
+    "age_days": 7.4,
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP i",
+    "new": false
+   },
+   {
+    "repo": "koalabrezo/ValEngine",
+    "owner": "koalabrezo",
+    "name": "ValEngine",
+    "stars": 972,
+    "velocity": 826,
+    "delta": null,
+    "age_days": 1.2,
+    "description": "Free, open-source, fan-made VALORANT trainer with its own engine.",
     "new": true,
     "variants": [
-     "superdream",
-     "achimala superdream",
-     "anshu superdream"
+     "valengine",
+     "koalabrezo valengine"
     ]
    },
    {
-    "repo": "anomalyco/bleed",
-    "owner": "anomalyco",
-    "name": "bleed",
-    "stars": 1988,
-    "velocity": 612,
-    "delta": 711,
-    "age_days": 3.2,
-    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free,",
+    "repo": "constantterm/gln",
+    "owner": "constantterm",
+    "name": "gln",
+    "stars": 3164,
+    "velocity": 779,
+    "delta": 40,
+    "age_days": 4.1,
+    "description": "",
+    "new": false
+   },
+   {
+    "repo": "everettjf/PocketNT",
+    "owner": "everettjf",
+    "name": "PocketNT",
+    "stars": 5502,
+    "velocity": 756,
+    "delta": 357,
+    "age_days": 7.3,
+    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translat",
+    "new": false
+   },
+   {
+    "repo": "NarYuki/Droidmony",
+    "owner": "NarYuki",
+    "name": "Droidmony",
+    "stars": 3710,
+    "velocity": 745,
+    "delta": 98,
+    "age_days": 5.0,
+    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "new": false
+   },
+   {
+    "repo": "yasirnoori/unslop-dashboard",
+    "owner": "yasirnoori",
+    "name": "unslop-dashboard",
+    "stars": 1451,
+    "velocity": 717,
+    "delta": 458,
+    "age_days": 2.0,
+    "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
     "new": true,
     "variants": [
-     "bleed",
-     "anomalyco bleed",
-     "anomaly bleed"
+     "unslop dashboard",
+     "yasirnoori unslop dashboard"
     ]
    },
    {
     "repo": "mino-minomushi/NatuPy",
     "owner": "mino-minomushi",
     "name": "NatuPy",
-    "stars": 2439,
-    "velocity": 686,
-    "delta": 604,
-    "age_days": 3.6,
+    "stars": 2734,
+    "velocity": 682,
+    "delta": 295,
+    "age_days": 4.0,
     "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-    "new": true,
-    "variants": [
-     "natupy",
-     "mino-minomushi natupy"
-    ]
+    "new": false
    }
   ],
   "terms": [
    {
-    "term": "superdream",
+    "term": "lossless scaling desktop",
     "recent": 1,
     "variants": [
-     "superdream",
-     "achimala superdream",
-     "anshu superdream"
+     "lossless scaling desktop",
+     "momentumicompact lossless scaling desktop"
     ],
-    "repo": "achimala/superdream",
-    "note": "GitHub breakout achimala/superdream ★722 (722/day)",
+    "repo": "Momentumicompact/Lossless-Scaling-Desktop",
+    "note": "GitHub breakout Momentumicompact/Lossless-Scaling-Desktop ★1150 (1150/day)",
     "examples": [
-     "achimala/superdream: An iOS emulator that gives classic games modern graphics."
+     "Momentumicompact/Lossless-Scaling-Desktop: Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for"
     ]
    },
    {
-    "term": "bleed",
+    "term": "valengine",
     "recent": 1,
     "variants": [
-     "bleed",
-     "anomalyco bleed",
-     "anomaly bleed"
+     "valengine",
+     "koalabrezo valengine"
     ],
-    "repo": "anomalyco/bleed",
-    "note": "GitHub breakout anomalyco/bleed ★1988 (612/day, +711 in a day)",
+    "repo": "koalabrezo/ValEngine",
+    "note": "GitHub breakout koalabrezo/ValEngine ★972 (826/day)",
     "examples": [
-     "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free,"
+     "koalabrezo/ValEngine: Free, open-source, fan-made VALORANT trainer with its own engine."
     ]
    },
    {
-    "term": "natupy",
+    "term": "unslop dashboard",
     "recent": 1,
     "variants": [
-     "natupy",
-     "mino-minomushi natupy"
+     "unslop dashboard",
+     "yasirnoori unslop dashboard"
     ],
-    "repo": "mino-minomushi/NatuPy",
-    "note": "GitHub breakout mino-minomushi/NatuPy ★2439 (686/day, +604 in a day)",
+    "repo": "yasirnoori/unslop-dashboard",
+    "note": "GitHub breakout yasirnoori/unslop-dashboard ★1451 (717/day, +458 in a day)",
     "examples": [
-     "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+     "yasirnoori/unslop-dashboard: A Claude skill that turns a vibecoded dashboard into one that looks designed."
     ]
    }
   ],
@@ -357,7 +321,7 @@
  },
  "summary": {
   "by_signal": {},
-  "pending": 448,
+  "pending": 450,
   "window_days": 60
  },
  "keywords": {
